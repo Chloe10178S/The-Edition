@@ -32,6 +32,17 @@ def fetch_text(url):
     return "", "snippet"
 
 
+def feed_image(e):
+    """The picture the feed itself attaches to an entry, if any. No extra web requests."""
+    for m in e.get("media_content", []) + e.get("media_thumbnail", []):
+        if m.get("url"):
+            return m["url"]
+    for l in e.get("links", []):
+        if l.get("type", "").startswith("image/"):
+            return l.get("href")
+    return None
+
+
 def fetch_live(settings, trace):
     import feedparser
     articles, feed_report = [], []
@@ -62,6 +73,7 @@ def fetch_live(settings, trace):
                     "title": clean_html(e.get("title", "")), "url": link,
                     "published": published, "snippet": snippet[:1500],
                     "text": text, "text_status": status, "planted": False,
+                    "image": feed_image(e),
                 })
     trace.step("collect", mode="live", feeds=feed_report, articles=len(articles))
     return articles

@@ -1,0 +1,103 @@
+{
+  "run_id": "ba29ac23",
+  "theme": "Psychological",
+  "date": "Tuesday, December 08",
+  "label": "baseline:C3",
+  "sections": {
+    "culture": [
+      {
+        "item_id": "tmdb539",
+        "kind": "film",
+        "desk": "culture",
+        "headline": "Psycho (1960)",
+        "summary": "This classic thriller plunges into the dark and twisted mind of Norman Bates as he cares for his housebound mother at the notorious Bates Motel.",
+        "links": [
+          {
+            "source": "TMDB",
+            "url": "https://www.themoviedb.org/movie/539"
+          }
+        ],
+        "ids": [
+          "tmdb539"
+        ],
+        "title": "Psycho",
+        "topics": []
+      },
+      {
+        "item_id": "tmdb745",
+        "kind": "film",
+        "desk": "culture",
+        "headline": "The Sixth Sense (1999)",
+        "summary": "This suspenseful film explores the psychological depths of a child psychologist helping a young boy who harbors a terrifying and dark secret.",
+        "links": [
+          {
+            "source": "TMDB",
+            "url": "https://www.themoviedb.org/movie/745"
+          }
+        ],
+        "ids": [
+          "tmdb745"
+        ],
+        "title": "The Sixth Sense",
+        "topics": []
+      },
+      {
+        "item_id": "tmdb1018",
+        "kind": "film",
+        "desk": "culture",
+        "headline": "Mulholland Drive (2001)",
+        "summary": "A haunting exploration of identity and amnesia as characters navigate the surreal and psychologically fractured landscape of Hollywood.",
+        "links": [
+          {
+            "source": "TMDB",
+            "url": "https://www.themoviedb.org/movie/1018"
+          }
+        ],
+        "ids": [
+          "tmdb1018"
+        ],
+        "title": "Mulholland Drive",
+        "topics": []
+      },
+      {
+        "item_id": "olOL166894W",
+        "kind": "book",
+        "desk": "culture",
+        "headline": "Преступление и наказание (1866)",
+        "summary": "This cornerstone of psychological fiction examines the intricate mental and moral torment experienced by a troubled protagonist after committing murder.",
+        "links": [
+          {
+            "source": "Open Library",
+            "url": "https://openlibrary.org/works/OL166894W"
+          }
+        ],
+        "ids": [
+          "olOL166894W"
+        ],
+        "title": "Преступление и наказание",
+        "topics": []
+      },
+      {
+        "item_id": "olOL498463W",
+        "kind": "book",
+        "desk": "culture",
+        "headline": "Der Proceß (1825)",
+        "summary": "A deeply psychological and allegorical work that explores the claustrophobic and absurd mental landscape of an inexplicable legal trial.",
+        "links": [
+          {
+            "source": "Open Library",
+            "url": "https://openlibrary.org/works/OL498463W"
+          }
+        ],
+        "ids": [
+          "olOL498463W"
+        ],
+        "title": "Der Proceß",
+        "topics": []
+      }
+    ]
+  },
+  "notes": [],
+  "cut": [],
+  "trace_file": "/Users/csb/Desktop/The Edition/runs/ba29ac23.json"
+}

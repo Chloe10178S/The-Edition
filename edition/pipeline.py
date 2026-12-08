@@ -130,8 +130,12 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--theme", default="Psychological")
     ap.add_argument("--bench", action="store_true", help="use the frozen test bench instead of live feeds")
+    ap.add_argument("--pdf", action="store_true", help="also save the Edition as a designed PDF in editions/")
     args = ap.parse_args()
     arts = collect.load_bench() if args.bench else None
     ed = run_edition(args.theme, Settings(), arts, use_culture_cache=args.bench)
     print(to_text(ed))
     print(f"\nTrace: {ed['trace_file']}")
+    if args.pdf:
+        from .publish import to_pdf  # imported here so tests and evals don't need WeasyPrint
+        print(f"PDF: {to_pdf(ed)}")

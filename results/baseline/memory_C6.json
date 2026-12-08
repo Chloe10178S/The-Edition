@@ -1,0 +1,49 @@
+{
+  "seen": {},
+  "feedback": [
+    {
+      "item_id": "s1",
+      "title": "crypto story 1",
+      "topics": [
+        "crypto"
+      ],
+      "rating": "down"
+    },
+    {
+      "item_id": "s2",
+      "title": "crypto story 2",
+      "topics": [
+        "crypto"
+      ],
+      "rating": "down"
+    },
+    {
+      "item_id": "s3",
+      "title": "crypto story 3",
+      "topics": [
+        "crypto",
+        "funding"
+      ],
+      "rating": "down"
+    },
+    {
+      "item_id": "s4",
+      "title": "chips story 1",
+      "topics": [
+        "chips"
+      ],
+      "rating": "up"
+    },
+    {
+      "item_id": "s5",
+      "title": "chips story 2",
+      "topics": [
+        "chips",
+        "ai"
+      ],
+      "rating": "up"
+    }
+  ],
+  "watched_read": [],
+  "chat_id": null
+}

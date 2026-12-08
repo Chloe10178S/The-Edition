@@ -1,0 +1,38 @@
+{# One page per section. Fields per story: headline, summary, links (source + url), image, verdict. #}
+{% macro picture(st, section) %}{% if st.image %}<img src="{{ st.image }}">{% else %}<div class="ph">{{ section }}</div>{% endif %}{% endmacro %}
+{% macro source(st) %}<div class="src">{% for l in st.links %}<a href="{{ l.url }}">{{ l.source }} ↗</a>{% if not loop.last %} · {% endif %}{% endfor %}</div>{% endmacro %}
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="templates/edition.css"></head><body>
+{% set n = ed.sections|length %}
+{% for sec in ed.sections %}
+<div class="page">
+  <div class="top"><b>The Edition</b>{{ ed.date }}</div>
+  {% if n > 1 %}<div class="side l">{{ ed.sections[loop.index0 - 1].name }}</div><div class="side r">{{ ed.sections[(loop.index0 + 1) % n].name }}</div>{% endif %}
+  <h1>{{ sec.name|upper }}</h1>
+
+  {% if sec.key == "culture" %}
+  <div class="theme">This week's theme: {{ ed.theme }}</div>
+  <div class="cult">
+    {% for st in sec.stories %}<div class="box">{{ picture(st, st.kind) }}<div class="pill">{{ st.kind }}</div><h3>{{ st.headline }}</h3><p>{{ st.summary }}</p>{{ source(st) }}</div>{% endfor %}
+  </div>
+
+  {% else %}
+  {% set s = sec.stories %}
+  <div class="grid">
+    <div class="box lead">{{ picture(s[0], sec.name) }}<h2>{{ s[0].headline }}</h2><p>{{ s[0].summary }}</p>{{ source(s[0]) }}</div>
+    <div class="stack">
+      <div class="box red"><div class="lbl">From the editor</div><div class="big">{{ ed.checked }}</div>
+        <p>stories checked against their sources this week. {{ ed.fixed }} corrected, {{ ed.cut }} cut.</p></div>
+      {% if s|length > 1 %}<div class="box">{% if s[1].verdict == "fix" %}<div class="pill">Corrected by editor</div>{% endif %}<h3>{{ s[1].headline }}</h3><p>{{ s[1].summary }}</p>{{ source(s[1]) }}</div>{% endif %}
+    </div>
+    {% for st in s[2:] %}<div class="box small">{{ picture(st, sec.name) }}{% if st.verdict == "fix" %}<div class="pill">Corrected by editor</div>{% endif %}<h3>{{ st.headline }}</h3><p>{{ st.summary }}</p>{{ source(st) }}</div>{% endfor %}
+    <div class="box dark">
+      {% if ed.notes %}<div class="lbl">Editor's note</div>{% for note in ed.notes %}<p>{{ note }}</p>{% endfor %}
+      {% else %}<div class="lbl">Rate this section</div><p>Tap 👍 or 👎 under each story in Telegram. Your ratings shape next week's Edition.</p>{% endif %}
+    </div>
+  </div>
+  {% endif %}
+
+  <div class="foot"><span>The Edition · written by AI desks, checked by an AI editor</span><span>run {{ ed.run }} · page {{ loop.index }}</span></div>
+</div>
+{% endfor %}
+</body></html>

@@ -1,0 +1,49 @@
+/* The Edition, magazine layout: one page per section. Colors: paper, ink, red accent. */
+@font-face{font-family:"Archivo Black";src:url(../fonts/ArchivoBlack-Regular.ttf)}
+@font-face{font-family:"Playfair";src:url(../fonts/PlayfairDisplay.ttf);font-weight:400 900}
+@font-face{font-family:"Source Serif";src:url(../fonts/SourceSerif4.ttf);font-weight:200 900}
+@font-face{font-family:"Inter";src:url(../fonts/Inter.ttf);font-weight:100 900}
+
+@page{size:Letter;margin:.4in .45in;background:#f2ede3}
+body{font-family:"Source Serif";color:#1b1b1b;margin:0}
+.page{page-break-after:always;position:relative}
+.page:last-child{page-break-after:auto}
+
+.top{text-align:center;font-family:"Inter";font-size:7pt;letter-spacing:.18em;text-transform:uppercase;color:#555;border-bottom:.6pt solid #1b1b1b;padding-bottom:3pt}
+.top b{font-family:"Playfair";font-size:11pt;letter-spacing:0;text-transform:none;color:#1b1b1b;display:block;font-weight:800}
+h1{font-family:"Archivo Black";font-size:66pt;text-align:center;margin:4pt 0 6pt;letter-spacing:.04em;line-height:1}
+.side{position:absolute;top:2.2in;font-family:"Inter";font-size:6.5pt;letter-spacing:.25em;text-transform:uppercase;color:#888}
+.side.l{left:-.47in;transform:rotate(-90deg)}
+.side.r{right:-.47in;transform:rotate(90deg)}
+.theme{text-align:center;font-family:"Playfair";font-size:12pt;margin:-2pt 0 8pt}
+
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:7pt}
+.stack{display:flex;flex-direction:column;gap:7pt}
+.box{border:.6pt solid #b9b2a5;padding:7pt}
+.lead{grid-column:span 2;text-align:center}
+.lead img,.lead .ph{width:100%;height:3.1in;object-fit:cover;display:block}
+.lead h2{font-family:"Playfair";font-weight:500;font-size:21pt;line-height:1.12;margin:8pt 6pt 4pt}
+.lead p{font-size:9pt;margin:0 18pt 4pt}
+.small img,.small .ph{width:100%;height:1.15in;object-fit:cover;display:block;margin-bottom:5pt}
+.small img{filter:grayscale(1)}
+.ph{background:#e2dccf;color:#cfc6b5;font-family:"Archivo Black";font-size:28pt;text-align:center;text-transform:uppercase}
+.lead .ph{line-height:3.1in}
+.small .ph{line-height:1.15in;font-size:18pt}
+.cult .ph{line-height:2.2in}
+h3{font-family:"Playfair";font-weight:600;font-size:11.5pt;line-height:1.15;margin:3pt 0}
+p{font-size:8.3pt;line-height:1.35;margin:2pt 0 4pt;color:#333}
+.src{font-family:"Inter";font-size:6pt;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+.src a{color:#1b1b1b;text-decoration:none}
+.pill{font-family:"Inter";font-size:5.5pt;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#d0452c}
+
+.red{border:.8pt solid #d0452c;color:#d0452c;text-align:center}
+.red .lbl{font-family:"Inter";font-size:6pt;letter-spacing:.2em;text-transform:uppercase;font-weight:700;border-bottom:.6pt solid #d0452c;padding-bottom:4pt;margin-bottom:5pt}
+.red .big{font-family:"Playfair";font-size:34pt;line-height:1}
+.red p{color:#d0452c;font-size:7.5pt}
+.dark{background:#1d1d1d;color:#f2ede3}
+.dark .lbl{font-family:"Inter";font-size:6pt;letter-spacing:.2em;font-weight:700;text-transform:uppercase}
+.dark p{color:#ddd}
+
+.cult{display:grid;grid-template-columns:repeat(3,1fr);gap:7pt}
+.cult img,.cult .ph{width:100%;height:2.2in;object-fit:cover;display:block;margin-bottom:5pt}
+.foot{margin-top:7pt;border-top:.6pt solid #1b1b1b;padding-top:3pt;font-family:"Inter";font-size:6pt;color:#666;letter-spacing:.1em;text-transform:uppercase;display:flex;justify-content:space-between}

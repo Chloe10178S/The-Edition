@@ -4,3 +4,5 @@ feedparser>=6.0
 trafilatura>=2.0
 requests>=2.31
 python-dotenv>=1.0
+weasyprint>=62
+jinja2>=3.1

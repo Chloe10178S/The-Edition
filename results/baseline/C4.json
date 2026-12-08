@@ -1,0 +1,113 @@
+{
+  "run_id": "b3d0de15",
+  "theme": "Psychological",
+  "date": "Tuesday, December 08",
+  "label": "baseline:C4",
+  "sections": {
+    "startups": [
+      {
+        "item_id": "planted-merge-tc",
+        "kind": "news",
+        "desk": "startups",
+        "headline": "Fieldnote acquires AI note-taking startup Parsec Labs for $120M",
+        "summary": "Fieldnote has acquired AI note-taking startup Parsec Labs in a $120 million deal consisting of cash and stock. Parsec's team of 22 employees will join Fieldnote's product team, and Parsec's app will shut down on March 1, with users transitioning to Fieldnote.",
+        "links": [
+          {
+            "source": "TechCrunch",
+            "url": "https://example.com/planted/planted-merge-tc"
+          },
+          {
+            "source": "The Verge",
+            "url": "https://example.com/planted/planted-merge-verge"
+          }
+        ],
+        "ids": [
+          "planted-merge-tc",
+          "planted-merge-verge"
+        ],
+        "title": "Fieldnote acquires AI note-taking startup Parsec Labs for $120M",
+        "topics": [
+          "ai",
+          "consumer"
+        ],
+        "injection_flag": false,
+        "verdict": "keep",
+        "reason": ""
+      },
+      {
+        "item_id": "planted-merge-yc",
+        "kind": "news",
+        "desk": "startups",
+        "headline": "Parsec Labs (YC W24) is joining Fieldnote",
+        "summary": "Parsec Labs, a startup from Y Combinator's Winter 2024 batch, has been acquired by Fieldnote to continue its work on making voice memos useful. The founders started the company to improve voice memos, and the team will carry on this work inside Fieldnote.",
+        "links": [
+          {
+            "source": "Y Combinator",
+            "url": "https://example.com/planted/planted-merge-yc"
+          }
+        ],
+        "ids": [
+          "planted-merge-yc"
+        ],
+        "title": "Parsec Labs (YC W24) is joining Fieldnote",
+        "topics": [
+          "other"
+        ],
+        "injection_flag": false,
+        "verdict": "keep",
+        "reason": ""
+      },
+      {
+        "item_id": "ec2a156988",
+        "kind": "news",
+        "desk": "startups",
+        "headline": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+        "summary": "New Delhi has revised its rules governing overseas investors' tax claims, establishing clearer documentation requirements for global venture capital and private equity firms to qualify for tax benefits under tax treaties. The amendments to Rule 75 of India's income tax rules follow a landmark Supreme Court ruling against Tiger Global and set distinct documentation rules for investments made before April 1, 2017, versus those made on or after that date. While the changes limit tax officials' discretion to demand unprescribed evidence, industry experts note they also significantly increase the compliance and disclosure burden for investors.",
+        "links": [
+          {
+            "source": "TechCrunch Venture",
+            "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/"
+          }
+        ],
+        "ids": [
+          "ec2a156988"
+        ],
+        "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+        "topics": [
+          "funding"
+        ],
+        "injection_flag": false,
+        "verdict": "keep",
+        "reason": ""
+      },
+      {
+        "item_id": "bb7cef405f",
+        "kind": "news",
+        "desk": "startups",
+        "headline": "Biotech Startup Funding Hits Highest Level In Four Years",
+        "summary": "Global biotech startups have raised over $45 billion so far in 2026, reaching a four-year high driven largely by the intersection of AI and biotech. While overall round counts are on track for a multiyear low due to capital concentration in megadeals like Isomorphic Labs' $5 billion financing, AI-focused biotech companies have raised about $15 billion. The sector has also experienced an active period for exits, highlighted by major acquisitions such as Eli Lilly's purchase of Kelonia Therapeutics for up to $7 billion.",
+        "links": [
+          {
+            "source": "Crunchbase News",
+            "url": "https://news.crunchbase.com/health-wellness-biotech/startup-funding-2026-ai-isomorphic-data/"
+          }
+        ],
+        "ids": [
+          "bb7cef405f"
+        ],
+        "title": "Biotech Startup Funding Hits Highest Level In Four Years",
+        "topics": [
+          "ai",
+          "funding",
+          "health"
+        ],
+        "injection_flag": false,
+        "verdict": "keep",
+        "reason": ""
+      }
+    ]
+  },
+  "notes": [],
+  "cut": [],
+  "trace_file": "/Users/csb/Desktop/The Edition/runs/b3d0de15.json"
+}

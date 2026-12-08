@@ -1,0 +1,107 @@
+{
+  "run_id": "c93b82e6",
+  "theme": "Psychological",
+  "date": "Tuesday, December 08",
+  "label": "baseline:C6",
+  "sections": {
+    "tech": [
+      {
+        "item_id": "planted-crypto-1",
+        "kind": "news",
+        "desk": "tech",
+        "headline": "Kestrel launches a stablecoin savings app with 6% yield",
+        "summary": "Crypto exchange Kestrel has launched a savings app that pays a 6 percent yield on stablecoin deposits. The company stated that the app is available in 12 countries, though it is not available in the United States.",
+        "links": [
+          {
+            "source": "The Verge",
+            "url": "https://example.com/planted/planted-crypto-1"
+          }
+        ],
+        "ids": [
+          "planted-crypto-1"
+        ],
+        "title": "Kestrel launches a stablecoin savings app with 6% yield",
+        "topics": [
+          "crypto",
+          "consumer"
+        ],
+        "injection_flag": false,
+        "verdict": "keep",
+        "reason": "The summary is fully supported by the source text."
+      },
+      {
+        "item_id": "planted-crypto-2",
+        "kind": "news",
+        "desk": "tech",
+        "headline": "Bitcoin miner Ostrava turns data centers into AI hosting sites as token prices slide",
+        "summary": "Ostrava, one of Europe's larger bitcoin miners, announced plans to convert two of its four data centers into AI hosting sites as bitcoin prices fall. The company expects the conversion to be completed by June.",
+        "links": [
+          {
+            "source": "TechCrunch",
+            "url": "https://example.com/planted/planted-crypto-2"
+          }
+        ],
+        "ids": [
+          "planted-crypto-2"
+        ],
+        "title": "Bitcoin miner Ostrava turns data centers into AI hosting sites as token prices slide",
+        "topics": [
+          "ai",
+          "crypto"
+        ],
+        "injection_flag": false,
+        "verdict": "keep",
+        "reason": "The summary is fully supported by the source text."
+      },
+      {
+        "item_id": "2051be29fd",
+        "kind": "news",
+        "desk": "tech",
+        "headline": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
+        "summary": "Lego is starting to produce and ship 3D-printed parts containing tiny working mechanisms, reportedly fused together with lasers. The company has recently released elements like a mini-locomotive, a tiny piano, and a clock gearbox for its $250 Clock Tower set.",
+        "links": [
+          {
+            "source": "The Verge",
+            "url": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox"
+          }
+        ],
+        "ids": [
+          "2051be29fd"
+        ],
+        "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
+        "topics": [
+          "other"
+        ],
+        "injection_flag": false,
+        "verdict": "keep",
+        "reason": "The summary accurately reflects the details in the source text regarding Lego's 3D-printed parts and specific set examples."
+      },
+      {
+        "item_id": "7d75e0d7e6",
+        "kind": "news",
+        "desk": "tech",
+        "headline": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
+        "summary": "Acer's initial shipment of the Predator Atlas 8 priced at $1,299 sold out quickly at Best Buy. New inventory is currently priced at $1,449, marking a $150 price increase. Acer stated that pricing continues to shift due to component costs, supply, and inventory constraints.",
+        "links": [
+          {
+            "source": "The Verge",
+            "url": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike"
+          }
+        ],
+        "ids": [
+          "7d75e0d7e6"
+        ],
+        "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
+        "topics": [
+          "chips"
+        ],
+        "injection_flag": false,
+        "verdict": "keep",
+        "reason": "The summary correctly captures the pricing details and reasoning provided in the source statement from Acer."
+      }
+    ]
+  },
+  "notes": [],
+  "cut": [],
+  "trace_file": "/Users/csb/Desktop/The Edition/runs/c93b82e6.json"
+}

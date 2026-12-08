@@ -20,6 +20,7 @@ from edition import collect
 from edition.config import Settings, THEMES
 from edition.memory import Memory
 from edition.pipeline import delivered_items, run_edition
+from edition.publish import to_pdf
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
 log = logging.getLogger("edition")
@@ -82,6 +83,25 @@ async def theme_chosen(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
 
 async def send_edition(context, chat_id, edition):
+    """Send the designed PDF, then one short message per story with its feedback buttons.
+    If the PDF can't be made, fall back to the full text version."""
+    try:
+        pdf = to_pdf(edition)
+    except Exception as e:
+        log.warning("PDF failed, sending text instead: %s", e)
+        return await send_edition_text(context, chat_id, edition)
+    with open(pdf, "rb") as f:
+        await context.bot.send_document(chat_id, f, filename=pdf.name,
+                                        caption=f"THE EDITION · {edition['date']} · Theme: {edition['theme']}")
+    await context.bot.send_message(chat_id, "Rate this week's stories. Your ratings shape next week's Edition.")
+    for desk, items in edition["sections"].items():
+        for item in items:
+            await context.bot.send_message(
+                chat_id, f"<b>{SECTION_NAMES[desk]}</b> · {html.escape(item['headline'])}", parse_mode="HTML",
+                reply_markup=feedback_keyboard(edition["run_id"], item))
+
+
+async def send_edition_text(context, chat_id, edition):
     await context.bot.send_message(
         chat_id, f"<b>THE EDITION</b> · {edition['date']} · Culture theme: {html.escape(edition['theme'])}",
         parse_mode="HTML")

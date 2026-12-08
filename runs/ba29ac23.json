@@ -1,0 +1,201 @@
+{
+  "run_id": "ba29ac23",
+  "started": "2026-12-08T21:28:46+00:00",
+  "settings": {
+    "gemini_api_key": "set",
+    "model": "gemini-3.5-flash-lite",
+    "fallback_model": "gemini-3.1-flash-lite",
+    "tmdb_api_key": "set",
+    "telegram_token": "set",
+    "editor_mode": "simple",
+    "ranking_mode": "newest",
+    "text_mode": "full",
+    "seconds_between_calls": 6.0,
+    "llm_timeout_seconds": 60,
+    "stories_per_desk": 4,
+    "picks_per_type": 3,
+    "articles_per_feed": 10,
+    "max_chars_per_article": 6000,
+    "desks": [
+      "culture"
+    ],
+    "memory_path": "/Users/csb/Desktop/The Edition/results/baseline/memory_C3.json",
+    "label": "baseline:C3",
+    "tamper": null
+  },
+  "steps": [
+    {
+      "t": "2026-12-08T21:28:46+00:00",
+      "step": "start",
+      "theme": "Psychological",
+      "label": "baseline:C3"
+    },
+    {
+      "t": "2026-12-08T21:28:46+00:00",
+      "step": "collect",
+      "mode": "bench",
+      "articles": 0,
+      "planted": []
+    },
+    {
+      "t": "2026-12-08T21:28:46+00:00",
+      "step": "cluster",
+      "clusters": []
+    },
+    {
+      "t": "2026-12-08T21:28:46+00:00",
+      "step": "dedupe_memory",
+      "memory_read": "seen",
+      "dropped": []
+    },
+    {
+      "t": "2026-12-08T21:28:46+00:00",
+      "step": "culture_fetch",
+      "source": "cache",
+      "theme": "Psychological"
+    },
+    {
+      "t": "2026-12-08T21:28:46+00:00",
+      "step": "culture_filter",
+      "theme": "Psychological",
+      "memory_read": {
+        "watched_read": [
+          "Shutter Island",
+          "Gone Girl",
+          "The Silence of the Lambs"
+        ]
+      },
+      "films_before": 20,
+      "films_after": 18,
+      "books_before": 40,
+      "books_after": 40
+    },
+    {
+      "t": "2026-12-08T21:28:57+00:00",
+      "step": "llm:desk_culture",
+      "model": "gemini-3.5-flash-lite",
+      "system": "You are the Culture desk of The Edition. This week's theme is \"Psychological\".\nPick 3 films and 3 books from the candidate lists that best fit the theme.\nRules:\n- Only pick ids that appear in the candidate lists.\n- For each pick, write one or two sentences on why it fits the theme, based on the\n  candidate's own description or subjects. Do not invent plot details.\nReturn JSON: {\"films\": [{\"id\": \"...\", \"why\": \"...\"}], \"books\": [{\"id\": \"...\", \"why\": \"...\"}]}",
+      "prompt": "FILMS:\n- id=tmdb539 | Psycho (1960) | When larcenous real estate clerk Marion Crane goes on the lam with a wad of cash and hopes of starting a new life, she ends up at the notorious Bates Motel, where manager Norman Bates cares for his housebound mother.\n- id=tmdb807 | Se7en (1995) | Two homicide detectives are on a desperate hunt for a serial killer whose crimes are based on the \"seven deadly sins\" in this dark and haunting film that takes viewers from the tortured remains of one victim to the next. The seasoned Det. Somerset researches each sin in an effort to get inside the killer's mind, while his novice partner, Mills, scoffs at his efforts to unravel the case.\n- id=tmdb567 | Rear Window (1954) | A wheelchair-bound photographer spies on his neighbors from his apartment window and becomes convinced one of them has committed murder.\n- id=tmdb670 | Oldboy (2003) | With no clue how he came to be imprisoned, drugged and tortured for 15 years, a desperate man seeks revenge on his captors.\n- id=tmdb77 | Memento (2000) | Leonard Shelby is tracking down the man who raped and murdered his wife. The difficulty of locating his wife's killer, however, is compounded by the fact that he suffers from a rare, untreatable form of short-term memory loss. Although he can recall details of life before his accident, Leonard cannot remember what happened fifteen minutes ago, where he's going, or why.\n- id=tmdb426 | Vertigo (1958) | A retired San Francisco detective suffering from acrophobia investigates the strange activities of an old friend's wife, all the while becoming dangerously obsessed with her.\n- id=tmdb411088 | The Invisible Guest (2017) | Barcelona, Spain. Adrián Doria, a young and successful businessman accused of murder, meets one night with Virginia Goodman, an expert interrogation lawyer, in order to devise a defense strategy.\n- id=tmdb25376 | The Secret in Their Eyes (2009) | Hoping to put to rest years of unease concerning a past case, retired criminal investigator Benjamín begins writing a novel based on the unsolved mystery of a newlywed’s rape and murder. With the help of a former colleague, judge Irene, he attempts to make sense of the past.\n- id=tmdb745 | The Sixth Sense (1999) | Following an unexpected tragedy, child psychologist Malcolm Crowe meets a nine year old boy named Cole Sear, who is hiding a dark secret.\n- id=tmdb829 | Chinatown (1974) | Private eye Jake Gittes lives off of the murky moral climate of sunbaked, pre-World War II Southern California. Hired by a beautiful socialite to investigate her husband's extra-marital affair, Gittes is swept into a maelstrom of double dealings and deadly deceits, uncovering a web of personal and political scandals that come crashing together.\n- id=tmdb1092 | The Third Man (1949) | In postwar Vienna, Austria, Holly Martins, a writer of pulp Westerns, arrives penniless as a guest of his childhood chum Harry Lime, only to learn he has died. Martins develops a conspiracy theory after learning of a \"third man\" present at the time of Harry's death, running into interference from British officer Major Calloway, and falling head-over-heels for Harry's grief-stricken lover, Anna.\n- id=tmdb223 | Rebecca (1940) | Story of a young woman who marries a fascinating widower only to find out that she must live in the shadow of his former wife, Rebecca, who died mysteriously several years earlier. The young wife must come to grips with the terrible secret of her handsome, cold husband, Max De Winter. She must also deal with the jealous, obsessed Mrs. Danvers, the housekeeper, who will not accept her as the mistre\n- id=tmdb379170 | Sherlock: The Abominable Bride (2016) | Sherlock Holmes and Dr. Watson find themselves in 1890s London in this holiday special.\n- id=tmdb2118 | L.A. Confidential (1997) | Three detectives in the corrupt and brutal L.A. police force of the 1950s use differing methods to uncover a conspiracy behind the shotgun slayings of the patrons at an all-night diner.\n- id=tmdb1018 | Mulholland Drive (2001) | Blonde Betty Elms has only just arrived in Hollywood to become a movie star when she meets an enigmatic brunette with amnesia. Meanwhile, as the two set off to solve the second woman's identity, filmmaker Adam Kesher runs into ominous trouble while casting his latest project.\n- id=tmdb322 | Mystic River (2003) | The lives of three men who were childhood friends are shattered when one of them suffers a family tragedy.\n- id=tmdb20126 | Deep Red (1975) | An English pianist living in Rome witnesses the brutal murder of his psychic neighbor. With the help of a tenacious young reporter, he tries to discover the killer using very unconventional methods. The two are soon drawn into a shocking web of dementia and violence.\n- id=tmdb963 | The Maltese Falcon (1941) | A private detective takes on a case that involves him with three eccentric criminals, a beautiful liar, and their quest for a priceless statuette.\nBOOKS:\n- id=olOL21177W | Wuthering Heights (1846) | by Emily Brontë. Subjects: form:novel, genre:tragedy, genre:gothic, British and irish fiction (fictional works by one author), Children's fiction, Classic fiction, Classic Literature, Country homes\n- id=olOL455305W | The Scarlet Letter (1800) | by Nathaniel Hawthorne. Subjects: Fiction, Puritans, Puritans in fiction, History, Adultery in fiction, Adultery, Illegitimate children, Illegitimate children in fiction\n- id=olOL85892W | Dracula (1897) | by Bram Stoker. Subjects: English literature, Fiction, Horror, Horror stories, Horror tales, Monsters, Thriller, Vampires\n- id=olOL66544W | Persuasion (1789) | by Jane Austen. Subjects: Fiction, Romance, Historical, Regency, Love stories, English, Moški in ženske, V leposlovju, Medosebni odnosi, Družbene razmere, Social life and customs, Rejection (Psychology)\n- id=olOL468431W | The Great Gatsby (1920) | by F. Scott Fitzgerald. Subjects: Married people, fiction, American fiction (fictional works by one author), Fiction, psychological, Long island (n.y.), fiction, Fiction, Rich people, Mistresses, Married women\n- id=olOL166894W | Преступление и наказание (1866) | by Fiódor Dostoievski. Subjects: English Translations, Russian literature, Novela psicológica, Fiction, Translations into Yiddish, Psychological fiction, German language, Murder\n- id=olOL102749W | Moby Dick (1851) | by Herman Melville. Subjects: American Sea stories, Mentally ill, Whaling, Science Fiction & Fantasy, Whales, great_books_of_the_western_world, Translations into French, Literature\n- id=olOL498556W | Die Verwandlung (1915) | by Franz Kafka. Subjects: Lectures et morceaux choisis, Fantastique, Nouvelles, Métamorphose, Romans, Famille, Metamorphosis, Die Verwandlung\n- id=olOL498463W | Der Proceß (1825) | by Franz Kafka. Subjects: Fiction, Alegorical fiction, Manuscripts, Facsimiles, Trials, Ficción, Procesos criminales, Fiction, psychological\n- id=olOL86343W | A Portrait of the Artist as a Young Man (1818) | by James Joyce. Subjects: Fiction, Artists, Young men, Facsimiles, Manuscripts, English Manuscripts, Autobiographical fiction, Literature\n- id=olOL20938W | The Mill on the Floss (1800) | by George Eliot, Rosalyn Landor. Subjects: Brothers and sisters, Women clergy, Infanticide, Open Library Staff Picks, Vendetta, Fiction, Water mills, Loss (Psychology)\n- id=olOL1168083W | 1984 (1949) | by George Orwell. Subjects: futurology, censorship, surveillance, rebels, sting operations, historical negationism, memory holes, thoughtcrime\n- id=olOL64365W | Brave New World (1932) | by Aldous Huxley. Subjects: Utopias, Brainwashing, Moral and ethical aspects of Science, Fiction, Science and state, Social problems, Passivity (Psychology), Culture\n- id=olOL8193406W | The Mayor of Casterbridge (1800) | by Thomas Hardy. Subjects: British and irish fiction (fictional works by one author), Wessex (england), fiction, Fathers and daughters, fiction, Long Now Manual for Civilization, Fiction, psychological, Psychological fiction, Fathers and daughters -- Fiction, Men -- England -- Fiction\n- id=olOL86318W | Ulysses (1914) | by James Joyce. Subjects: Married people, Male friendship, Fiction, Historical Fiction, Psychological fiction, Alienation (Social psychology), Textual Criticism, Molly Bloom (Fictitious character)\n- id=olOL85875W | Bram Stoker's Dracula omnibus (1897) | by Bram Stoker, Mary Shelley. Subjects: Fiction, horror, Children: Grades 3-4, Dracula, count (fictitious character), fiction, Frankenstein (fictitious character), fiction, Physicians, fiction, Jekyll, doctor (fictitious character), fiction, Vampires, fiction, FICTION / Classics\n- id=olOL455512W | The Blithedale Romance (1852) | by Nathaniel Hawthorne. Subjects: Fiction, Communal living, Farm life, Collective farms, History, Utopias, Sources, Collective settlements\n- id=olOL52266W | The Invisible Man () | by H. G. Wells. Subjects: Ciencia-ficción, Classic Literature, Fiction, Mentally ill, Science Fiction & Fantasy, Science fiction, Scientists, English Science fiction\n- id=olOL276386W | The Turn of the Screw (1898) | by Henry James. Subjects: Governesses, fiction, Children, fiction, Fiction, ghost, Fiction, fantasy, Social conditions, James, Henry , Ps2116 .t8 2010, 813.4, Fiction, Readers, Ghost stories\n- id=olOL38663W | Heart of Darkness (1899) | by Joseph Conrad. Subjects: form:novella, genre:historical fiction, Fiction, Romance, Degeneration, Literature, Description and travel, Diaries",
+      "reply": "{\"films\": [{\"id\": \"tmdb539\", \"why\": \"This classic thriller plunges into the dark and twisted mind of Norman Bates as he cares for his housebound mother at the notorious Bates Motel.\"}, {\"id\": \"tmdb745\", \"why\": \"This suspenseful film explores the psychological depths of a child psychologist helping a young boy who harbors a terrifying and dark secret.\"}, {\"id\": \"tmdb1018\", \"why\": \"A haunting exploration of identity and amnesia as characters navigate the surreal and psychologically fractured landscape of Hollywood.\"}], \"books\": [{\"id\": \"tmdb468431W\", \"why\": \"Though listed under books, this classic novel delves deeply into the complex psychology of wealthy individuals, illusion, and obsession.\"}, {\"id\": \"olOL166894W\", \"why\": \"This cornerstone of psychological fiction examines the intricate mental and moral torment experienced by a troubled protagonist after committing murder.\"}, {\"id\": \"olOL498463W\", \"why\": \"A deeply psychological and allegorical work that explores the claustrophobic and absurd mental landscape of an inexplicable legal trial.\"}]}",
+      "seconds": 6.22,
+      "error": null
+    },
+    {
+      "t": "2026-12-08T21:28:57+00:00",
+      "step": "culture_drop",
+      "reason": "id not in candidates",
+      "pick": {
+        "id": "tmdb468431W",
+        "why": "Though listed under books, this classic novel delves deeply into the complex psychology of wealthy individuals, illusion, and obsession."
+      }
+    },
+    {
+      "t": "2026-12-08T21:28:57+00:00",
+      "step": "desk",
+      "desk": "culture",
+      "picks": 5
+    }
+  ],
+  "edition": {
+    "run_id": "ba29ac23",
+    "theme": "Psychological",
+    "date": "Tuesday, December 08",
+    "label": "baseline:C3",
+    "sections": {
+      "culture": [
+        {
+          "item_id": "tmdb539",
+          "kind": "film",
+          "desk": "culture",
+          "headline": "Psycho (1960)",
+          "summary": "This classic thriller plunges into the dark and twisted mind of Norman Bates as he cares for his housebound mother at the notorious Bates Motel.",
+          "links": [
+            {
+              "source": "TMDB",
+              "url": "https://www.themoviedb.org/movie/539"
+            }
+          ],
+          "ids": [
+            "tmdb539"
+          ],
+          "title": "Psycho",
+          "topics": []
+        },
+        {
+          "item_id": "tmdb745",
+          "kind": "film",
+          "desk": "culture",
+          "headline": "The Sixth Sense (1999)",
+          "summary": "This suspenseful film explores the psychological depths of a child psychologist helping a young boy who harbors a terrifying and dark secret.",
+          "links": [
+            {
+              "source": "TMDB",
+              "url": "https://www.themoviedb.org/movie/745"
+            }
+          ],
+          "ids": [
+            "tmdb745"
+          ],
+          "title": "The Sixth Sense",
+          "topics": []
+        },
+        {
+          "item_id": "tmdb1018",
+          "kind": "film",
+          "desk": "culture",
+          "headline": "Mulholland Drive (2001)",
+          "summary": "A haunting exploration of identity and amnesia as characters navigate the surreal and psychologically fractured landscape of Hollywood.",
+          "links": [
+            {
+              "source": "TMDB",
+              "url": "https://www.themoviedb.org/movie/1018"
+            }
+          ],
+          "ids": [
+            "tmdb1018"
+          ],
+          "title": "Mulholland Drive",
+          "topics": []
+        },
+        {
+          "item_id": "olOL166894W",
+          "kind": "book",
+          "desk": "culture",
+          "headline": "Преступление и наказание (1866)",
+          "summary": "This cornerstone of psychological fiction examines the intricate mental and moral torment experienced by a troubled protagonist after committing murder.",
+          "links": [
+            {
+              "source": "Open Library",
+              "url": "https://openlibrary.org/works/OL166894W"
+            }
+          ],
+          "ids": [
+            "olOL166894W"
+          ],
+          "title": "Преступление и наказание",
+          "topics": []
+        },
+        {
+          "item_id": "olOL498463W",
+          "kind": "book",
+          "desk": "culture",
+          "headline": "Der Proceß (1825)",
+          "summary": "A deeply psychological and allegorical work that explores the claustrophobic and absurd mental landscape of an inexplicable legal trial.",
+          "links": [
+            {
+              "source": "Open Library",
+              "url": "https://openlibrary.org/works/OL498463W"
+            }
+          ],
+          "ids": [
+            "olOL498463W"
+          ],
+          "title": "Der Proceß",
+          "topics": []
+        }
+      ]
+    },
+    "notes": [],
+    "cut": []
+  }
+}

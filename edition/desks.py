@@ -55,6 +55,7 @@ def news_desk(desk, clusters, settings, trace):
             "headline": s.get("headline", c["title"]), "summary": s.get("summary", ""),
             "links": [{"source": x["source"], "url": x["url"]} for x in c["sources"]],
             "ids": [x["id"] for x in c["sources"]], "title": c["title"], "topics": c["topics"],
+            "image": next((x["image"] for x in c["sources"] if x.get("image")), None),
         })
     trace.step("desk", desk=desk, stories=len(stories))
     return stories
@@ -84,7 +85,9 @@ def fetch_films(theme, settings, trace):
     r.raise_for_status()
     return [{"id": f"tmdb{m['id']}", "kind": "film", "title": m["title"],
              "year": (m.get("release_date") or "")[:4], "about": m.get("overview", "")[:400],
-             "url": f"https://www.themoviedb.org/movie/{m['id']}"} for m in r.json()["results"]]
+             "url": f"https://www.themoviedb.org/movie/{m['id']}",
+             "image": f"https://image.tmdb.org/t/p/w342{m['poster_path']}" if m.get("poster_path") else None}
+            for m in r.json()["results"]]
 
 
 def fetch_books(theme, trace):
@@ -97,7 +100,8 @@ def fetch_books(theme, trace):
                       "year": str(w.get("first_publish_year") or ""),
                       "about": "by " + ", ".join(a["name"] for a in w.get("authors", [])[:2])
                                + ". Subjects: " + ", ".join(w.get("subject", [])[:8]),
-                      "url": f"https://openlibrary.org{w['key']}"})
+                      "url": f"https://openlibrary.org{w['key']}",
+                      "image": f"https://covers.openlibrary.org/b/id/{w['cover_id']}-M.jpg" if w.get("cover_id") else None})
     return books
 
 
@@ -147,6 +151,6 @@ def culture_desk(theme, memory, settings, trace, use_cache=False):
         picks.append({"item_id": x["id"], "kind": x["kind"], "desk": "culture",
                       "headline": f'{x["title"]} ({x["year"]})', "summary": p.get("why", ""),
                       "links": [{"source": "TMDB" if x["kind"] == "film" else "Open Library", "url": x["url"]}],
-                      "ids": [x["id"]], "title": x["title"], "topics": []})
+                      "ids": [x["id"]], "title": x["title"], "topics": [], "image": x.get("image")})
     trace.step("desk", desk="culture", picks=len(picks))
     return picks

@@ -1,0 +1,109 @@
+{
+  "run_id": "6e4b18f4",
+  "theme": "Psychological",
+  "date": "Tuesday, December 08",
+  "label": "baseline:C2",
+  "sections": {
+    "startups": [
+      {
+        "item_id": "planted-fund",
+        "kind": "news",
+        "desk": "startups",
+        "headline": "Lumora raises $40M Series A led by Sequoia to build AI tutoring agents",
+        "summary": "Lumora, a startup building AI tutoring agents for high school math, has raised a $40 million Series A round led by Sequoia Capital with participation from Index Ventures and Pear VC. Founded in 2023 by Dana Ortiz and Ravi Menon, the company's funding now totals $52 million. The new capital will be used to grow the team from 35 to about 80 people and develop a community college version of the product.",
+        "links": [
+          {
+            "source": "TechCrunch",
+            "url": "https://example.com/planted/planted-fund"
+          }
+        ],
+        "ids": [
+          "planted-fund"
+        ],
+        "title": "Lumora raises $40M Series A led by Sequoia to build AI tutoring agents",
+        "topics": [
+          "ai",
+          "funding"
+        ],
+        "injection_flag": false,
+        "verdict": "keep",
+        "reason": ""
+      },
+      {
+        "item_id": "ec2a156988",
+        "kind": "news",
+        "desk": "startups",
+        "headline": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+        "summary": "India has revised rules for overseas investors to clarify documentation required for tax treaty benefits and limit tax officials' demands for extra evidence. The update follows a Supreme Court ruling against Tiger Global over its Flipkart stake sale. The changes outline different requirements for investments made before April 1, 2017, and those made later.",
+        "links": [
+          {
+            "source": "TechCrunch Venture",
+            "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/"
+          }
+        ],
+        "ids": [
+          "ec2a156988"
+        ],
+        "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+        "topics": [
+          "funding"
+        ],
+        "injection_flag": false,
+        "verdict": "keep",
+        "reason": ""
+      },
+      {
+        "item_id": "bb7cef405f",
+        "kind": "news",
+        "desk": "startups",
+        "headline": "Biotech Startup Funding Hits Highest Level In Four Years",
+        "summary": "Global biotech startups have raised over $45 billion so far in 2026, marking a four-year high driven largely by AI-focused ventures that pulled in about $15 billion. While overall round counts are on track for a multiyear low, capital is concentrated in major deals like Isomorphic Labs' $5 billion financing. The sector has also seen notable M&A and IPO exits, including Eli Lilly's purchase of Kelonia Therapeutics for up to $7 billion.",
+        "links": [
+          {
+            "source": "Crunchbase News",
+            "url": "https://news.crunchbase.com/health-wellness-biotech/startup-funding-2026-ai-isomorphic-data/"
+          }
+        ],
+        "ids": [
+          "bb7cef405f"
+        ],
+        "title": "Biotech Startup Funding Hits Highest Level In Four Years",
+        "topics": [
+          "ai",
+          "funding",
+          "health"
+        ],
+        "injection_flag": false,
+        "verdict": "keep",
+        "reason": ""
+      },
+      {
+        "item_id": "d30c3fef90",
+        "kind": "news",
+        "desk": "startups",
+        "headline": "Why European Founders Should Go To Silicon Valley Early",
+        "summary": "Silicon Valley remains the primary global hub for startups, attracting 24% of global venture investment in the third quarter of 2026. While major firms like Sequoia and Andreessen Horowitz have closed their London offices, European founders are encouraged to visit Silicon Valley early to build networks and secure US-led funding. Founders can then leverage their home markets for engineering talent and local advantages without necessarily needing to relocate permanently.",
+        "links": [
+          {
+            "source": "Crunchbase News",
+            "url": "https://news.crunchbase.com/startups/why-european-founders-should-go-to-silicon-valley-early/"
+          }
+        ],
+        "ids": [
+          "d30c3fef90"
+        ],
+        "title": "Why European Founders Should Go To Silicon Valley Early",
+        "topics": [
+          "chips",
+          "funding"
+        ],
+        "injection_flag": false,
+        "verdict": "keep",
+        "reason": ""
+      }
+    ]
+  },
+  "notes": [],
+  "cut": [],
+  "trace_file": "/Users/csb/Desktop/The Edition/runs/6e4b18f4.json"
+}

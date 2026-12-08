@@ -1,0 +1,19 @@
+{
+  "seen": {},
+  "feedback": [],
+  "watched_read": [
+    {
+      "title": "Shutter Island",
+      "type": "film"
+    },
+    {
+      "title": "Gone Girl",
+      "type": "book"
+    },
+    {
+      "title": "The Silence of the Lambs",
+      "type": "film"
+    }
+  ],
+  "chat_id": null
+}
