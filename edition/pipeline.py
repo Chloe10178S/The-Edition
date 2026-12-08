@@ -28,6 +28,16 @@ def run_edition(theme, settings=None, articles=None, use_culture_cache=False):
     if theme == "Surprise me":
         theme = random.choice(THEMES)
     trace = Trace(settings)
+    print(f"Run {trace.run_id} started (editor={settings.editor_mode}, ranking={settings.ranking_mode})", flush=True)
+    try:
+        return _run(theme, settings, articles, use_culture_cache, trace)
+    except BaseException as e:  # includes Ctrl+C: keep the partial trace so the run can be inspected
+        trace.step("aborted", error=f"{type(e).__name__}: {e}")
+        print(f"Run aborted. Partial trace saved to {trace.save()}", flush=True)
+        raise
+
+
+def _run(theme, settings, articles, use_culture_cache, trace):
     memory = Memory(settings.memory_path)
     trace.step("start", theme=theme, label=settings.label)
 

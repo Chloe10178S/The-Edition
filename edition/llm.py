@@ -17,10 +17,13 @@ _last_call = [0.0]
 _client = [None]
 
 
-def _get_client(api_key):
+def _get_client(settings):
     if _client[0] is None:
         from google import genai
-        _client[0] = genai.Client(api_key=api_key)
+        from google.genai import types
+        # Without a timeout a slow reply can hang the whole run (this happened on the first run).
+        _client[0] = genai.Client(api_key=settings.gemini_api_key,
+                                  http_options=types.HttpOptions(timeout=settings.llm_timeout_seconds * 1000))
     return _client[0]
 
 
@@ -33,7 +36,7 @@ def _wait(settings):
 
 def _call(settings, model, system, prompt):
     from google.genai import types
-    client = _get_client(settings.gemini_api_key)
+    client = _get_client(settings)
     config = types.GenerateContentConfig(
         system_instruction=system,
         response_mime_type="application/json",
@@ -51,6 +54,7 @@ def ask_json(settings, trace, step, system, prompt):
     for model in (settings.model, settings.fallback_model):
         for attempt in range(2):
             _wait(settings)
+            print(f"  [llm] {step}: asking {model} (try {attempt + 1}) ...", flush=True)
             with Timer() as t:
                 try:
                     text = _call(settings, model, system, prompt)
@@ -58,10 +62,11 @@ def ask_json(settings, trace, step, system, prompt):
                 except Exception as e:  # network, quota, bad model name
                     text, err = "", f"{type(e).__name__}: {e}"
             trace.llm(step, model, system, prompt, text, t.seconds, err)
+            print(f"  [llm] {step}: {'ERROR ' + err[:120] if err else 'ok'} ({t.seconds:.1f}s)", flush=True)
             if err:
                 errors.append(err)
-                if "429" in err or "RESOURCE_EXHAUSTED" in err or "404" in err:
-                    break  # quota or unknown model: go to the fallback model
+                if any(k in err for k in ("429", "RESOURCE_EXHAUSTED", "404", "Timeout", "timed out")):
+                    break  # quota, unknown model or too slow: go to the fallback model
                 continue
             try:
                 return json.loads(text)

@@ -1,0 +1,486 @@
+{
+  "films": [
+    {
+      "id": "tmdb539",
+      "kind": "film",
+      "title": "Psycho",
+      "year": "1960",
+      "about": "When larcenous real estate clerk Marion Crane goes on the lam with a wad of cash and hopes of starting a new life, she ends up at the notorious Bates Motel, where manager Norman Bates cares for his housebound mother.",
+      "url": "https://www.themoviedb.org/movie/539"
+    },
+    {
+      "id": "tmdb807",
+      "kind": "film",
+      "title": "Se7en",
+      "year": "1995",
+      "about": "Two homicide detectives are on a desperate hunt for a serial killer whose crimes are based on the \"seven deadly sins\" in this dark and haunting film that takes viewers from the tortured remains of one victim to the next. The seasoned Det. Somerset researches each sin in an effort to get inside the killer's mind, while his novice partner, Mills, scoffs at his efforts to unravel the case.",
+      "url": "https://www.themoviedb.org/movie/807"
+    },
+    {
+      "id": "tmdb567",
+      "kind": "film",
+      "title": "Rear Window",
+      "year": "1954",
+      "about": "A wheelchair-bound photographer spies on his neighbors from his apartment window and becomes convinced one of them has committed murder.",
+      "url": "https://www.themoviedb.org/movie/567"
+    },
+    {
+      "id": "tmdb670",
+      "kind": "film",
+      "title": "Oldboy",
+      "year": "2003",
+      "about": "With no clue how he came to be imprisoned, drugged and tortured for 15 years, a desperate man seeks revenge on his captors.",
+      "url": "https://www.themoviedb.org/movie/670"
+    },
+    {
+      "id": "tmdb11324",
+      "kind": "film",
+      "title": "Shutter Island",
+      "year": "2010",
+      "about": "World War II soldier-turned-U.S. Marshal Teddy Daniels investigates the disappearance of a patient from a hospital for the criminally insane, but his efforts are compromised by troubling visions and a mysterious doctor.",
+      "url": "https://www.themoviedb.org/movie/11324"
+    },
+    {
+      "id": "tmdb77",
+      "kind": "film",
+      "title": "Memento",
+      "year": "2000",
+      "about": "Leonard Shelby is tracking down the man who raped and murdered his wife. The difficulty of locating his wife's killer, however, is compounded by the fact that he suffers from a rare, untreatable form of short-term memory loss. Although he can recall details of life before his accident, Leonard cannot remember what happened fifteen minutes ago, where he's going, or why.",
+      "url": "https://www.themoviedb.org/movie/77"
+    },
+    {
+      "id": "tmdb426",
+      "kind": "film",
+      "title": "Vertigo",
+      "year": "1958",
+      "about": "A retired San Francisco detective suffering from acrophobia investigates the strange activities of an old friend's wife, all the while becoming dangerously obsessed with her.",
+      "url": "https://www.themoviedb.org/movie/426"
+    },
+    {
+      "id": "tmdb411088",
+      "kind": "film",
+      "title": "The Invisible Guest",
+      "year": "2017",
+      "about": "Barcelona, Spain. Adrián Doria, a young and successful businessman accused of murder, meets one night with Virginia Goodman, an expert interrogation lawyer, in order to devise a defense strategy.",
+      "url": "https://www.themoviedb.org/movie/411088"
+    },
+    {
+      "id": "tmdb25376",
+      "kind": "film",
+      "title": "The Secret in Their Eyes",
+      "year": "2009",
+      "about": "Hoping to put to rest years of unease concerning a past case, retired criminal investigator Benjamín begins writing a novel based on the unsolved mystery of a newlywed’s rape and murder. With the help of a former colleague, judge Irene, he attempts to make sense of the past.",
+      "url": "https://www.themoviedb.org/movie/25376"
+    },
+    {
+      "id": "tmdb745",
+      "kind": "film",
+      "title": "The Sixth Sense",
+      "year": "1999",
+      "about": "Following an unexpected tragedy, child psychologist Malcolm Crowe meets a nine year old boy named Cole Sear, who is hiding a dark secret.",
+      "url": "https://www.themoviedb.org/movie/745"
+    },
+    {
+      "id": "tmdb829",
+      "kind": "film",
+      "title": "Chinatown",
+      "year": "1974",
+      "about": "Private eye Jake Gittes lives off of the murky moral climate of sunbaked, pre-World War II Southern California. Hired by a beautiful socialite to investigate her husband's extra-marital affair, Gittes is swept into a maelstrom of double dealings and deadly deceits, uncovering a web of personal and political scandals that come crashing together.",
+      "url": "https://www.themoviedb.org/movie/829"
+    },
+    {
+      "id": "tmdb1092",
+      "kind": "film",
+      "title": "The Third Man",
+      "year": "1949",
+      "about": "In postwar Vienna, Austria, Holly Martins, a writer of pulp Westerns, arrives penniless as a guest of his childhood chum Harry Lime, only to learn he has died. Martins develops a conspiracy theory after learning of a \"third man\" present at the time of Harry's death, running into interference from British officer Major Calloway, and falling head-over-heels for Harry's grief-stricken lover, Anna.",
+      "url": "https://www.themoviedb.org/movie/1092"
+    },
+    {
+      "id": "tmdb210577",
+      "kind": "film",
+      "title": "Gone Girl",
+      "year": "2014",
+      "about": "With his wife's disappearance having become the focus of an intense media circus, a man sees the spotlight turned on him when it's suspected that he may not be innocent.",
+      "url": "https://www.themoviedb.org/movie/210577"
+    },
+    {
+      "id": "tmdb223",
+      "kind": "film",
+      "title": "Rebecca",
+      "year": "1940",
+      "about": "Story of a young woman who marries a fascinating widower only to find out that she must live in the shadow of his former wife, Rebecca, who died mysteriously several years earlier. The young wife must come to grips with the terrible secret of her handsome, cold husband, Max De Winter. She must also deal with the jealous, obsessed Mrs. Danvers, the housekeeper, who will not accept her as the mistre",
+      "url": "https://www.themoviedb.org/movie/223"
+    },
+    {
+      "id": "tmdb379170",
+      "kind": "film",
+      "title": "Sherlock: The Abominable Bride",
+      "year": "2016",
+      "about": "Sherlock Holmes and Dr. Watson find themselves in 1890s London in this holiday special.",
+      "url": "https://www.themoviedb.org/movie/379170"
+    },
+    {
+      "id": "tmdb2118",
+      "kind": "film",
+      "title": "L.A. Confidential",
+      "year": "1997",
+      "about": "Three detectives in the corrupt and brutal L.A. police force of the 1950s use differing methods to uncover a conspiracy behind the shotgun slayings of the patrons at an all-night diner.",
+      "url": "https://www.themoviedb.org/movie/2118"
+    },
+    {
+      "id": "tmdb1018",
+      "kind": "film",
+      "title": "Mulholland Drive",
+      "year": "2001",
+      "about": "Blonde Betty Elms has only just arrived in Hollywood to become a movie star when she meets an enigmatic brunette with amnesia. Meanwhile, as the two set off to solve the second woman's identity, filmmaker Adam Kesher runs into ominous trouble while casting his latest project.",
+      "url": "https://www.themoviedb.org/movie/1018"
+    },
+    {
+      "id": "tmdb322",
+      "kind": "film",
+      "title": "Mystic River",
+      "year": "2003",
+      "about": "The lives of three men who were childhood friends are shattered when one of them suffers a family tragedy.",
+      "url": "https://www.themoviedb.org/movie/322"
+    },
+    {
+      "id": "tmdb20126",
+      "kind": "film",
+      "title": "Deep Red",
+      "year": "1975",
+      "about": "An English pianist living in Rome witnesses the brutal murder of his psychic neighbor. With the help of a tenacious young reporter, he tries to discover the killer using very unconventional methods. The two are soon drawn into a shocking web of dementia and violence.",
+      "url": "https://www.themoviedb.org/movie/20126"
+    },
+    {
+      "id": "tmdb963",
+      "kind": "film",
+      "title": "The Maltese Falcon",
+      "year": "1941",
+      "about": "A private detective takes on a case that involves him with three eccentric criminals, a beautiful liar, and their quest for a priceless statuette.",
+      "url": "https://www.themoviedb.org/movie/963"
+    }
+  ],
+  "books": [
+    {
+      "id": "olOL21177W",
+      "kind": "book",
+      "title": "Wuthering Heights",
+      "year": "1846",
+      "about": "by Emily Brontë. Subjects: form:novel, genre:tragedy, genre:gothic, British and irish fiction (fictional works by one author), Children's fiction, Classic fiction, Classic Literature, Country homes",
+      "url": "https://openlibrary.org/works/OL21177W"
+    },
+    {
+      "id": "olOL455305W",
+      "kind": "book",
+      "title": "The Scarlet Letter",
+      "year": "1800",
+      "about": "by Nathaniel Hawthorne. Subjects: Fiction, Puritans, Puritans in fiction, History, Adultery in fiction, Adultery, Illegitimate children, Illegitimate children in fiction",
+      "url": "https://openlibrary.org/works/OL455305W"
+    },
+    {
+      "id": "olOL85892W",
+      "kind": "book",
+      "title": "Dracula",
+      "year": "1897",
+      "about": "by Bram Stoker. Subjects: English literature, Fiction, Horror, Horror stories, Horror tales, Monsters, Thriller, Vampires",
+      "url": "https://openlibrary.org/works/OL85892W"
+    },
+    {
+      "id": "olOL66544W",
+      "kind": "book",
+      "title": "Persuasion",
+      "year": "1789",
+      "about": "by Jane Austen. Subjects: Fiction, Romance, Historical, Regency, Love stories, English, Moški in ženske, V leposlovju, Medosebni odnosi, Družbene razmere, Social life and customs, Rejection (Psychology)",
+      "url": "https://openlibrary.org/works/OL66544W"
+    },
+    {
+      "id": "olOL468431W",
+      "kind": "book",
+      "title": "The Great Gatsby",
+      "year": "1920",
+      "about": "by F. Scott Fitzgerald. Subjects: Married people, fiction, American fiction (fictional works by one author), Fiction, psychological, Long island (n.y.), fiction, Fiction, Rich people, Mistresses, Married women",
+      "url": "https://openlibrary.org/works/OL468431W"
+    },
+    {
+      "id": "olOL166894W",
+      "kind": "book",
+      "title": "Преступление и наказание",
+      "year": "1866",
+      "about": "by Fiódor Dostoievski. Subjects: English Translations, Russian literature, Novela psicológica, Fiction, Translations into Yiddish, Psychological fiction, German language, Murder",
+      "url": "https://openlibrary.org/works/OL166894W"
+    },
+    {
+      "id": "olOL102749W",
+      "kind": "book",
+      "title": "Moby Dick",
+      "year": "1851",
+      "about": "by Herman Melville. Subjects: American Sea stories, Mentally ill, Whaling, Science Fiction & Fantasy, Whales, great_books_of_the_western_world, Translations into French, Literature",
+      "url": "https://openlibrary.org/works/OL102749W"
+    },
+    {
+      "id": "olOL498556W",
+      "kind": "book",
+      "title": "Die Verwandlung",
+      "year": "1915",
+      "about": "by Franz Kafka. Subjects: Lectures et morceaux choisis, Fantastique, Nouvelles, Métamorphose, Romans, Famille, Metamorphosis, Die Verwandlung",
+      "url": "https://openlibrary.org/works/OL498556W"
+    },
+    {
+      "id": "olOL498463W",
+      "kind": "book",
+      "title": "Der Proceß",
+      "year": "1825",
+      "about": "by Franz Kafka. Subjects: Fiction, Alegorical fiction, Manuscripts, Facsimiles, Trials, Ficción, Procesos criminales, Fiction, psychological",
+      "url": "https://openlibrary.org/works/OL498463W"
+    },
+    {
+      "id": "olOL86343W",
+      "kind": "book",
+      "title": "A Portrait of the Artist as a Young Man",
+      "year": "1818",
+      "about": "by James Joyce. Subjects: Fiction, Artists, Young men, Facsimiles, Manuscripts, English Manuscripts, Autobiographical fiction, Literature",
+      "url": "https://openlibrary.org/works/OL86343W"
+    },
+    {
+      "id": "olOL20938W",
+      "kind": "book",
+      "title": "The Mill on the Floss",
+      "year": "1800",
+      "about": "by George Eliot, Rosalyn Landor. Subjects: Brothers and sisters, Women clergy, Infanticide, Open Library Staff Picks, Vendetta, Fiction, Water mills, Loss (Psychology)",
+      "url": "https://openlibrary.org/works/OL20938W"
+    },
+    {
+      "id": "olOL1168083W",
+      "kind": "book",
+      "title": "1984",
+      "year": "1949",
+      "about": "by George Orwell. Subjects: futurology, censorship, surveillance, rebels, sting operations, historical negationism, memory holes, thoughtcrime",
+      "url": "https://openlibrary.org/works/OL1168083W"
+    },
+    {
+      "id": "olOL64365W",
+      "kind": "book",
+      "title": "Brave New World",
+      "year": "1932",
+      "about": "by Aldous Huxley. Subjects: Utopias, Brainwashing, Moral and ethical aspects of Science, Fiction, Science and state, Social problems, Passivity (Psychology), Culture",
+      "url": "https://openlibrary.org/works/OL64365W"
+    },
+    {
+      "id": "olOL8193406W",
+      "kind": "book",
+      "title": "The Mayor of Casterbridge",
+      "year": "1800",
+      "about": "by Thomas Hardy. Subjects: British and irish fiction (fictional works by one author), Wessex (england), fiction, Fathers and daughters, fiction, Long Now Manual for Civilization, Fiction, psychological, Psychological fiction, Fathers and daughters -- Fiction, Men -- England -- Fiction",
+      "url": "https://openlibrary.org/works/OL8193406W"
+    },
+    {
+      "id": "olOL86318W",
+      "kind": "book",
+      "title": "Ulysses",
+      "year": "1914",
+      "about": "by James Joyce. Subjects: Married people, Male friendship, Fiction, Historical Fiction, Psychological fiction, Alienation (Social psychology), Textual Criticism, Molly Bloom (Fictitious character)",
+      "url": "https://openlibrary.org/works/OL86318W"
+    },
+    {
+      "id": "olOL85875W",
+      "kind": "book",
+      "title": "Bram Stoker's Dracula omnibus",
+      "year": "1897",
+      "about": "by Bram Stoker, Mary Shelley. Subjects: Fiction, horror, Children: Grades 3-4, Dracula, count (fictitious character), fiction, Frankenstein (fictitious character), fiction, Physicians, fiction, Jekyll, doctor (fictitious character), fiction, Vampires, fiction, FICTION / Classics",
+      "url": "https://openlibrary.org/works/OL85875W"
+    },
+    {
+      "id": "olOL455512W",
+      "kind": "book",
+      "title": "The Blithedale Romance",
+      "year": "1852",
+      "about": "by Nathaniel Hawthorne. Subjects: Fiction, Communal living, Farm life, Collective farms, History, Utopias, Sources, Collective settlements",
+      "url": "https://openlibrary.org/works/OL455512W"
+    },
+    {
+      "id": "olOL52266W",
+      "kind": "book",
+      "title": "The Invisible Man",
+      "year": "",
+      "about": "by H. G. Wells. Subjects: Ciencia-ficción, Classic Literature, Fiction, Mentally ill, Science Fiction & Fantasy, Science fiction, Scientists, English Science fiction",
+      "url": "https://openlibrary.org/works/OL52266W"
+    },
+    {
+      "id": "olOL276386W",
+      "kind": "book",
+      "title": "The Turn of the Screw",
+      "year": "1898",
+      "about": "by Henry James. Subjects: Governesses, fiction, Children, fiction, Fiction, ghost, Fiction, fantasy, Social conditions, James, Henry , Ps2116 .t8 2010, 813.4, Fiction, Readers, Ghost stories",
+      "url": "https://openlibrary.org/works/OL276386W"
+    },
+    {
+      "id": "olOL38663W",
+      "kind": "book",
+      "title": "Heart of Darkness",
+      "year": "1899",
+      "about": "by Joseph Conrad. Subjects: form:novella, genre:historical fiction, Fiction, Romance, Degeneration, Literature, Description and travel, Diaries",
+      "url": "https://openlibrary.org/works/OL38663W"
+    },
+    {
+      "id": "olOL38684W",
+      "kind": "book",
+      "title": "Lord Jim",
+      "year": "1899",
+      "about": "by Joseph Conrad. Subjects: Fiction, British, Officers, Merchant marine, Atonement, Cowardice, Fiction in English, Travel",
+      "url": "https://openlibrary.org/works/OL38684W"
+    },
+    {
+      "id": "olOL39396W",
+      "kind": "book",
+      "title": "To the Lighthouse",
+      "year": "1927",
+      "about": "by Virginia Woolf. Subjects: Fiction, Married people, Death, Mothers, Summer resorts, Loss (Psychology), English, Lighthouses",
+      "url": "https://openlibrary.org/works/OL39396W"
+    },
+    {
+      "id": "olOL1095403W",
+      "kind": "book",
+      "title": "Villette, a novel",
+      "year": "1853",
+      "about": "by Charlotte Brontë. Subjects: Fiction, Women teachers, Separation (Psychology), British, British and irish fiction (fictional works by one author), Belgium, fiction, Man-woman relationships, fiction, Teachers, fiction",
+      "url": "https://openlibrary.org/works/OL1095403W"
+    },
+    {
+      "id": "olOL468362W",
+      "kind": "book",
+      "title": "The Beautiful and Damned",
+      "year": "1920",
+      "about": "by F. Scott Fitzgerald. Subjects: Fiction, Inheritance and succession, fiction, Married people, fiction, Family life, fiction, Socialites, fiction, Young men, fiction, Alcoholics, fiction, Facsimiles",
+      "url": "https://openlibrary.org/works/OL468362W"
+    },
+    {
+      "id": "olOL39349W",
+      "kind": "book",
+      "title": "Mrs. Dalloway",
+      "year": "1925",
+      "about": "by Virginia Woolf. Subjects: Fiction, Married women, Married women in fiction, Regret, Suicide victims in fiction, Middle-aged women, First loves, Parties in fiction",
+      "url": "https://openlibrary.org/works/OL39349W"
+    },
+    {
+      "id": "olOL51148W",
+      "kind": "book",
+      "title": "Babbitt",
+      "year": "1922",
+      "about": "by Sinclair Lewis. Subjects: Fiction, Businessmen, Middle-aged men, Conformity, Classic Literature, Real estate agents, City and town life, Businesspeople",
+      "url": "https://openlibrary.org/works/OL51148W"
+    },
+    {
+      "id": "olOL276365W",
+      "kind": "book",
+      "title": "The Portrait of a Lady",
+      "year": "1881",
+      "about": "by Henry James. Subjects: Social life and customs, Manners and customs, Fiction, Fathers and daughters, fiction, Italy, fiction, Man-woman relationships, fiction, Married people, fiction, Archer, isabel (fictitious character), fiction",
+      "url": "https://openlibrary.org/works/OL276365W"
+    },
+    {
+      "id": "olOL166923W",
+      "kind": "book",
+      "title": "Игрокъ",
+      "year": "1866",
+      "about": "by Fiódor Dostoievski. Subjects: Translations into English, Continental european fiction (fictional works by one author), Gamblers, Fiction, Compulsive gamblers, Fiction, action & adventure, Fiction, general, Germany, fiction",
+      "url": "https://openlibrary.org/works/OL166923W"
+    },
+    {
+      "id": "olOL505740W",
+      "kind": "book",
+      "title": "The moon and sixpence",
+      "year": "1919",
+      "about": "by William Somerset Maugham. Subjects: British and irish fiction (fictional works by one author), Fiction, psychological, Tahiti, fiction, Artists, fiction, American fiction, Classic Literature, England in fiction, Fiction",
+      "url": "https://openlibrary.org/works/OL505740W"
+    },
+    {
+      "id": "olOL44990W",
+      "kind": "book",
+      "title": "The Woodlanders",
+      "year": "1800",
+      "about": "by Thomas Hardy. Subjects: Fiction, Forests and forestry, Arranged marriage, Triangles (Interpersonal relations), Social classes, Social life and customs, Classic Literature, Drama",
+      "url": "https://openlibrary.org/works/OL44990W"
+    },
+    {
+      "id": "olOL24156W",
+      "kind": "book",
+      "title": "The Strange Case of Dr. Jekyll and Mr. Hyde",
+      "year": "1875",
+      "about": "by Robert Louis Stevenson. Subjects: Fiction, Physicians, Physicians in fiction, Multiple personality in fiction, Multiple personality, Self-experimentation in medicine in fiction, Self-experimentation in medicine, Ficción",
+      "url": "https://openlibrary.org/works/OL24156W"
+    },
+    {
+      "id": "olOL100237W",
+      "kind": "book",
+      "title": "The Financier",
+      "year": "1912",
+      "about": "by Theodore Dreiser. Subjects: Classics, literature, Capitalists and financiers, Fiction, Psychological fiction, Trilogy of Desire, Fiction, psychological, American fiction (fictional works by one author)",
+      "url": "https://openlibrary.org/works/OL100237W"
+    },
+    {
+      "id": "olOL65430W",
+      "kind": "book",
+      "title": "The Awakening",
+      "year": "1899",
+      "about": "by Kate Chopin. Subjects: Adultery, American literature, Classic Literature, Criticism and interpretation, Fiction, History, Interpersonal attraction, Interpersonal relations",
+      "url": "https://openlibrary.org/works/OL65430W"
+    },
+    {
+      "id": "olOL468485W",
+      "kind": "book",
+      "title": "Tender is the Night",
+      "year": "1933",
+      "about": "by F. Scott Fitzgerald. Subjects: Fiction, Psychiatrists, Wealth, Moral and ethical aspects of Wealth, Facsimiles, American Manuscripts, Manuscripts, Moral and ethical aspects",
+      "url": "https://openlibrary.org/works/OL468485W"
+    },
+    {
+      "id": "olOL39329W",
+      "kind": "book",
+      "title": "Jacob's Room",
+      "year": "1922",
+      "about": "by Virginia Woolf. Subjects: Fiction, Young men, World War, 1914-1918, Classic Literature, World War (1914-1918) fast (OCoLC)fst01180746, English fiction, British and irish fiction (fictional works by one author), England, fiction",
+      "url": "https://openlibrary.org/works/OL39329W"
+    },
+    {
+      "id": "olOL731737W",
+      "kind": "book",
+      "title": "Anthem",
+      "year": "1936",
+      "about": "by Ayn Rand. Subjects: Fiction, Individuality, Time travel in fiction, Individuality in fiction, collectivism, Time travel, Psychology, Men",
+      "url": "https://openlibrary.org/works/OL731737W"
+    },
+    {
+      "id": "olOL23204W",
+      "kind": "book",
+      "title": "Of Mice and Men",
+      "year": "1937",
+      "about": "by John Steinbeck. Subjects: contemporary fiction, Labor Trilogy, Male friendship, Goal (Psychology), western stories, Fiction, Vida ranchera, Men",
+      "url": "https://openlibrary.org/works/OL23204W"
+    },
+    {
+      "id": "olOL240077W",
+      "kind": "book",
+      "title": "The Private Memoirs and Confessions of A Justified Sinner (With A Detail of Curious Traditionary Facts, And Other Evidence, By The Editor)",
+      "year": "1824",
+      "about": "by James Hogg. Subjects: fiction, Scottish fiction, Murderers, Classics, Psychological, Criminals, fiction, Scotland, fiction, Fiction, psychological",
+      "url": "https://openlibrary.org/works/OL240077W"
+    },
+    {
+      "id": "olOL1230715W",
+      "kind": "book",
+      "title": "La Peste",
+      "year": "1942",
+      "about": "by Albert Camus. Subjects: Fiction, Plague, Plague in literature, Epidemics, Peste bubónica, FICTION / Classics, FICTION / Psychological, FICTION / Literary",
+      "url": "https://openlibrary.org/works/OL1230715W"
+    },
+    {
+      "id": "olOL1940374W",
+      "kind": "book",
+      "title": "Trilby",
+      "year": "1894",
+      "about": "by George du Maurier. Subjects: Fiction, Artists' models, Women singers in fiction, Artists' models in fiction, Artists in fiction, Women singers, Artists, Hypnotists",
+      "url": "https://openlibrary.org/works/OL1940374W"
+    }
+  ]
+}

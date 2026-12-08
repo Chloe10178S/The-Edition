@@ -47,6 +47,7 @@ class Settings:
     ranking_mode: str = os.getenv("RANKING_MODE", "newest")   # newest | memory
     text_mode: str = os.getenv("TEXT_MODE", "full")           # full | snippet
     seconds_between_calls: float = float(os.getenv("SECONDS_BETWEEN_CALLS", "6"))
+    llm_timeout_seconds: int = int(os.getenv("LLM_TIMEOUT_SECONDS", "60"))
 
     stories_per_desk: int = 4
     picks_per_type: int = 3

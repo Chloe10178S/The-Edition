@@ -93,10 +93,19 @@ def load_bench(include_real=True, planted_ids=(), real_desks=None, real_limit=No
     return real + planted
 
 
+PROMO_WORDS = ("coupon", "promo code", "promo-code", "discount code", "deals")
+
+
+def is_promo(a):
+    text = (a["title"] + " " + a["url"]).lower()
+    return any(w in text for w in PROMO_WORDS)
+
+
 def cluster(articles):
     """Group articles whose titles overlap enough. One cluster = one story."""
     clusters = []
-    for a in sorted(articles, key=lambda a: a["published"], reverse=True):
+    kept = [a for a in articles if not is_promo(a)]
+    for a in sorted(kept, key=lambda a: a["published"], reverse=True):
         for c in clusters:
             if c["desk"] == a["desk"] and any(similar(a["title"], s["title"], 0.4) for s in c["sources"]):
                 c["sources"].append(a)
