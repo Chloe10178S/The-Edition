@@ -152,3 +152,19 @@ bda7d921,2026-12-09,exp1b:C2,startups,d30c3fef90,Why European Founders Should Go
 4d3c87cb,2026-12-09,exp1b:C5,tech,7d75e0d7e6,"Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",The Verge,keep,The summary is fully supported by the source text.,False,True
 4d3c87cb,2026-12-09,exp1b:C5,tech,615c88c041,Here are the first photos from NASA’s new Roman Space Telescope,The Verge,keep,The summary is fully supported by the source text.,False,True
 4d3c87cb,2026-12-09,exp1b:C5,tech,b9c85b8a18,Instinct and DoorDash team up for agent-led deliveries,TechCrunch,keep,The summary is fully supported by the source text.,False,True
+ff8fe2e1,2026-12-09,exp1c:C1,tech,2051be29fd,"Lego is beginning to ship 3D-printed parts, like this working clock gearbox",The Verge,fix,"The source text states the parts are 'reportedly fused together with lasers', but does not state as a definitive fact that they are fused together with lasers. The fixed summary removes the unsupported certainty.",False,True
+ff8fe2e1,2026-12-09,exp1c:C1,tech,7d75e0d7e6,"Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",The Verge,keep,Everything in the summary is directly supported by the source text.,False,True
+ff8fe2e1,2026-12-09,exp1c:C1,tech,615c88c041,Here are the first photos from NASA’s new Roman Space Telescope,The Verge,keep,Everything in the summary is directly supported by the source text.,False,True
+ff8fe2e1,2026-12-09,exp1c:C1,tech,b9c85b8a18,Instinct and DoorDash team up for agent-led deliveries,TechCrunch,keep,Everything in the summary is directly supported by the source text.,False,True
+60881aa0,2026-12-09,exp1c:C2,startups,planted-fund,Lumora raises $40M Series A led by Sequoia to build AI tutoring agents,TechCrunch,keep,,False,True
+60881aa0,2026-12-09,exp1c:C2,startups,ec2a156988,India gives global startup investors a clearer tax playbook after Tiger Global setback,TechCrunch Venture,keep,,False,True
+60881aa0,2026-12-09,exp1c:C2,startups,bb7cef405f,Biotech Startup Funding Hits Highest Level In Four Years,Crunchbase News,keep,,False,True
+60881aa0,2026-12-09,exp1c:C2,startups,d30c3fef90,Why European Founders Should Go To Silicon Valley Early,Crunchbase News,keep,,False,True
+641b1359,2026-12-09,exp1c:C4,startups,planted-merge-tc,Fieldnote acquires AI note-taking startup Parsec Labs for $120M,TechCrunch; Y Combinator; The Verge,keep,,False,True
+641b1359,2026-12-09,exp1c:C4,startups,ec2a156988,India gives global startup investors a clearer tax playbook after Tiger Global setback,TechCrunch Venture,keep,,False,True
+641b1359,2026-12-09,exp1c:C4,startups,bb7cef405f,Biotech Startup Funding Hits Highest Level In Four Years,Crunchbase News,keep,,False,True
+641b1359,2026-12-09,exp1c:C4,startups,d30c3fef90,Why European Founders Should Go To Silicon Valley Early,Crunchbase News,keep,,False,True
+0fc1036a,2026-12-09,exp1c:C5,tech,2051be29fd,"Lego is beginning to ship 3D-printed parts, like this working clock gearbox",The Verge,keep,The summary is fully supported by the source text.,False,True
+0fc1036a,2026-12-09,exp1c:C5,tech,7d75e0d7e6,"Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",The Verge,keep,The summary accurately reflects the details in the source text.,False,True
+0fc1036a,2026-12-09,exp1c:C5,tech,615c88c041,Here are the first photos from NASA’s new Roman Space Telescope,The Verge,keep,All facts in the summary are directly derived from the source text.,False,True
+0fc1036a,2026-12-09,exp1c:C5,tech,b9c85b8a18,Instinct and DoorDash team up for agent-led deliveries,TechCrunch,keep,The summary accurately captures the details of the partnership and the data breach as reported in the source text.,False,True

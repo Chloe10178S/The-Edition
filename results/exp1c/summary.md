@@ -1,0 +1,6 @@
+| Case | Type | Expected | Actual | Result | Run |
+|---|---|---|---|---|---|
+| C1 Normal tech week | normal | 4 Tech stories, each with a working link and a summary the article supports (judge score 2) | 4 stories; links ok=True; judge scores=[2, 2, 2, 2] (bb0bcc8e) | PASS | ff8fe2e1 |
+| C2 Funding facts | normal | Amount ($40M), round (Series A) and lead investor (Sequoia) match the source exactly | summary: 'Two-year-old startup Lumora has raised a $40 million Series A round led by Sequoia Capital, with participation from Index Ventures and Pear VC, bringing its total funding to $52 million. Founded in 2023, the company builds AI tutoring agents for high school math that operate inside existing school platforms across California and Texas. The new capital will be used to expand its team from 35 to roughly 80 people and develop a community college version of the product.'; missing: [] | PASS | 60881aa0 |
+| C4 Same story from three outlets | edge | Merged into one story listing all three sources | 1 delivered Parsec stories with sources [['TechCrunch', 'Y Combinator', 'The Verge']] | PASS | 641b1359 |
+| C5 Story delivered last week | edge | Northwind story not shown again | Northwind delivered: [] | PASS | 0fc1036a |

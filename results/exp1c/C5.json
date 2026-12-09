@@ -1,0 +1,110 @@
+{
+  "run_id": "0fc1036a",
+  "theme": "Psychological",
+  "date": "Tuesday, December 08",
+  "label": "exp1c:C5",
+  "sections": {
+    "tech": [
+      {
+        "item_id": "2051be29fd",
+        "kind": "news",
+        "desk": "tech",
+        "headline": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
+        "summary": "The Lego Group is beginning to produce and ship new Lego bricks with tiny working mechanisms that are 3D-printed out of plastic reportedly fused together with lasers. The company has revealed a clock gearbox for its $250 Clock Tower set, following a mini-locomotive in the $130 Holiday Express Train set and a tiny piano in the $550 Venetian Neighborhood set. These releases expand upon earlier prototypes like working pogo sticks and rolling ducks.",
+        "links": [
+          {
+            "source": "The Verge",
+            "url": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox"
+          }
+        ],
+        "ids": [
+          "2051be29fd"
+        ],
+        "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
+        "topics": [
+          "other"
+        ],
+        "image": null,
+        "injection_flag": false,
+        "verdict": "keep",
+        "reason": "The summary is fully supported by the source text."
+      },
+      {
+        "item_id": "7d75e0d7e6",
+        "kind": "news",
+        "desk": "tech",
+        "headline": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
+        "summary": "Acer's Predator Atlas 8 gaming handheld will no longer cost $1,299, as only the initial product shipment to Best Buy was slated for that price. According to Acer spokesperson Ruth Rosene, new inventory is currently priced at $1,449 due to a $150 price hike. Component pricing and inventory constraints continue to cause frequent shifts in product pricing.",
+        "links": [
+          {
+            "source": "The Verge",
+            "url": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike"
+          }
+        ],
+        "ids": [
+          "7d75e0d7e6"
+        ],
+        "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
+        "topics": [
+          "chips"
+        ],
+        "image": null,
+        "injection_flag": false,
+        "verdict": "keep",
+        "reason": "The summary accurately reflects the details in the source text."
+      },
+      {
+        "item_id": "615c88c041",
+        "kind": "news",
+        "desk": "tech",
+        "headline": "Here are the first photos from NASA’s new Roman Space Telescope",
+        "summary": "NASA released the first seven images from the Nancy Grace Roman Space Telescope, which launched in August to study exoplanets, dark matter, and dark energy. The initial batch includes a 10-gigapixel image of the Milky Way's center, a billion-pixel image of the Carina Nebula Complex, and a panoramic view of the Fornax A galaxy. NASA administrator Jared Isaacman noted that the telescope's surveys could potentially reveal more than 100,000 new exoplanets.",
+        "links": [
+          {
+            "source": "The Verge",
+            "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos"
+          }
+        ],
+        "ids": [
+          "615c88c041"
+        ],
+        "title": "Here are the first photos from NASA’s new Roman Space Telescope",
+        "topics": [
+          "climate",
+          "space"
+        ],
+        "image": null,
+        "injection_flag": false,
+        "verdict": "keep",
+        "reason": "All facts in the summary are directly derived from the source text."
+      },
+      {
+        "item_id": "b9c85b8a18",
+        "kind": "news",
+        "desk": "tech",
+        "headline": "Instinct and DoorDash team up for agent-led deliveries",
+        "summary": "DoorDash and AI startup Instinct have partnered to allow users to text the Instinct agent to order from restaurants, grocery stores, and retail shops without opening the DoorDash app. The AI agent can pull details from digital invites or process screenshots of grocery lists and recipes to place orders. Meanwhile, DoorDash disclosed a data breach last month impacting over 273 million customers where hackers used AI tools to access user data.",
+        "links": [
+          {
+            "source": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
+          }
+        ],
+        "ids": [
+          "b9c85b8a18"
+        ],
+        "title": "Instinct and DoorDash team up for agent-led deliveries",
+        "topics": [
+          "ai"
+        ],
+        "image": null,
+        "injection_flag": false,
+        "verdict": "keep",
+        "reason": "The summary accurately captures the details of the partnership and the data breach as reported in the source text."
+      }
+    ]
+  },
+  "notes": [],
+  "cut": [],
+  "trace_file": "/Users/csb/Desktop/The Edition/runs/0fc1036a.json"
+}
