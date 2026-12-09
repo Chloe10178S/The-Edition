@@ -50,8 +50,11 @@ def _run(theme, settings, articles, use_culture_cache, trace):
     clusters = collect.cluster(articles, settings.merge_mode)
     for c in clusters:
         c["topics"] = collect.tag_topics(c)
+    # log every merged article's own headline and link, so a wrong merge can be spotted
     trace.step("cluster", clusters=[{"id": c["id"], "title": c["title"],
-                                     "sources": [s["source"] for s in c["sources"]]}
+                                     "sources": [s["source"] for s in c["sources"]],
+                                     "articles": [{"source": s["source"], "title": s["title"], "url": s.get("url")}
+                                                  for s in c["sources"]]}
                                     for c in clusters if len(c["sources"]) > 1])
 
     fresh, dropped = [], []

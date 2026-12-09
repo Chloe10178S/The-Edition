@@ -1,164 +1,184 @@
 {
   "films": [
     {
-      "id": "tmdb9426",
+      "id": "tmdb539",
       "kind": "film",
-      "title": "The Fly",
-      "year": "1986",
-      "about": "When brilliant, eccentric scientist Seth Brundle makes a huge technological breakthrough in teleportation, he decides to test it on himself. Unbeknownst to him, a common housefly manages to get inside the device and the two become one.",
-      "url": "https://www.themoviedb.org/movie/9426"
+      "title": "Psycho",
+      "year": "1960",
+      "about": "When larcenous real estate clerk Marion Crane goes on the lam with a wad of cash and hopes of starting a new life, she ends up at the notorious Bates Motel, where manager Norman Bates cares for his housebound mother.",
+      "url": "https://www.themoviedb.org/movie/539",
+      "image": "https://image.tmdb.org/t/p/w342/yz4QVqPx3h1hD1DfqqQkCq3rmxW.jpg"
     },
     {
-      "id": "tmdb1923",
+      "id": "tmdb694",
       "kind": "film",
-      "title": "Twin Peaks: Fire Walk with Me",
-      "year": "1992",
-      "about": "In the questionable town of Deer Meadow, Washington, FBI Agent Desmond inexplicably disappears while hunting for the man who murdered a teen girl. The killer is never apprehended, and, after experiencing dark visions and supernatural encounters, Agent Dale Cooper chillingly predicts that the culprit will claim another life. Meanwhile, in the more cozy town of Twin Peaks, hedonistic beauty Laura Pa",
-      "url": "https://www.themoviedb.org/movie/1923"
+      "title": "The Shining",
+      "year": "1980",
+      "about": "Jack Torrance accepts a caretaker job at the Overlook Hotel, where he, along with his wife Wendy and their son Danny, must live isolated from the rest of the world for the winter. But they aren't prepared for the madness that lurks within.",
+      "url": "https://www.themoviedb.org/movie/694",
+      "image": "https://image.tmdb.org/t/p/w342/uAR0AWqhQL1hQa69UDEbb2rE5Wx.jpg"
     },
     {
-      "id": "tmdb11906",
+      "id": "tmdb25237",
       "kind": "film",
-      "title": "Suspiria",
-      "year": "1977",
-      "about": "An American newcomer to a prestigious German ballet academy comes to realize that the school is a front for something sinister amid a series of grisly murders.",
-      "url": "https://www.themoviedb.org/movie/11906"
+      "title": "Come and See",
+      "year": "1985",
+      "about": "The invasion of a village in Belarus by German forces sends young Flyora into the forest to join the weary Resistance fighters, against his family's wishes. There he meets a girl, Glasha, who accompanies him back to his village. On returning home, Flyora finds his family and fellow peasants massacred. His continued survival amidst the brutal debris of war becomes increasingly nightmarish, a battle",
+      "url": "https://www.themoviedb.org/movie/25237",
+      "image": "https://image.tmdb.org/t/p/w342/qNbMsKVzigERgJUbwf8pKyZogpb.jpg"
     },
     {
-      "id": "tmdb6114",
+      "id": "tmdb348",
       "kind": "film",
-      "title": "Bram Stoker's Dracula",
-      "year": "1992",
-      "about": "Count Dracula, a 15th-century prince, is condemned to live off the blood of the living for eternity. Young lawyer Jonathan Harker is sent to Dracula's castle to finalise a land deal, but when the Count sees a photo of Harker's fiancée, Mina, the spitting image of his dead wife, he imprisons him and sets off for London to track her down.",
-      "url": "https://www.themoviedb.org/movie/6114"
+      "title": "Alien",
+      "year": "1979",
+      "about": "During its return to the earth, commercial spaceship Nostromo intercepts a distress signal from a distant planet. When a three-member team of the crew discovers a chamber containing thousands of eggs on the planet, a creature inside one of the eggs attacks an explorer. The entire crew is unaware of the impending nightmare set to descend upon them when the alien parasite planted inside its unfortun",
+      "url": "https://www.themoviedb.org/movie/348",
+      "image": "https://image.tmdb.org/t/p/w342/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg"
     },
     {
-      "id": "tmdb4232",
+      "id": "tmdb1375646",
       "kind": "film",
-      "title": "Scream",
-      "year": "1996",
-      "about": "A year after the murder of her mother, a teenage girl is terrorized by a masked killer who targets her and her friends by using scary movies as part of a deadly game.",
-      "url": "https://www.themoviedb.org/movie/4232"
+      "title": "Colony",
+      "year": "2026",
+      "about": "Professor Se-jeong is thrust into a bloody nightmare when a rapidly mutating virus is released during a biotech conference causing authorities to seal the facility. Trapped inside with no escape, Se-jeong along with a small group of survivors must fight to stay alive while the infected undergo horrific transformations.",
+      "url": "https://www.themoviedb.org/movie/1375646",
+      "image": "https://image.tmdb.org/t/p/w342/enz3WLx5QU1FUyhXZld04QWIc6N.jpg"
     },
     {
-      "id": "tmdb36685",
+      "id": "tmdb1339713",
       "kind": "film",
-      "title": "The Rocky Horror Picture Show",
-      "year": "1975",
-      "about": "After getting a flat tire in the middle of nowhere, newly engaged couple Brad and Janet encounter the eerie mansion of the flamboyant, seductive Dr Frank-N-Furter and a variety of eccentric characters. Through elaborate dance and rock music, the mad scientist unveils his latest creation: a perfect, muscular man.",
-      "url": "https://www.themoviedb.org/movie/36685"
+      "title": "Obsession",
+      "year": "2026",
+      "about": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
+      "url": "https://www.themoviedb.org/movie/1339713",
+      "image": "https://image.tmdb.org/t/p/w342/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg"
     },
     {
-      "id": "tmdb176",
+      "id": "tmdb1091",
       "kind": "film",
-      "title": "Saw",
-      "year": "2004",
-      "about": "Two men wake up to find themselves shackled in a grimy, abandoned bathroom. As they struggle to comprehend their predicament, they discover a disturbing tape left behind by the sadistic mastermind known as Jigsaw. With a chilling voice and cryptic instructions, Jigsaw informs them that they must partake in a gruesome game in order to secure their freedom.",
-      "url": "https://www.themoviedb.org/movie/176"
+      "title": "The Thing",
+      "year": "1982",
+      "about": "A research team in Antarctica is hunted by a shape-shifting alien that assumes the appearance of its victims.",
+      "url": "https://www.themoviedb.org/movie/1091",
+      "image": "https://image.tmdb.org/t/p/w342/tzGY49kseSE9QAKk47uuDGwnSCu.jpg"
     },
     {
-      "id": "tmdb520763",
+      "id": "tmdb14836",
       "kind": "film",
-      "title": "A Quiet Place Part II",
-      "year": "2021",
-      "about": "Following the events at home, the Abbott family now face the terrors of the outside world. Forced to venture into the unknown, they realize that the creatures that hunt by sound are not the only threats that lurk beyond the sand path.",
-      "url": "https://www.themoviedb.org/movie/520763"
+      "title": "Coraline",
+      "year": "2009",
+      "about": "Wandering her rambling old house in her boring new town, 11-year-old Coraline discovers a hidden door to a strangely idealized version of her life. In order to stay in the fantasy, she must make a frighteningly real sacrifice.",
+      "url": "https://www.themoviedb.org/movie/14836",
+      "image": "https://image.tmdb.org/t/p/w342/4jeFXQYytChdZYE9JYO7Un87IlW.jpg"
     },
     {
-      "id": "tmdb46838",
+      "id": "tmdb234",
       "kind": "film",
-      "title": "Tucker and Dale vs. Evil",
+      "title": "The Cabinet of Dr. Caligari",
+      "year": "1920",
+      "about": "Francis, a young man, recalls in his memory the horrible experiences he and his fiancée Jane recently went through. Francis and his friend Alan visit The Cabinet of Dr. Caligari, an exhibit where the mysterious doctor shows the somnambulist Cesare, and awakens him for some moments from his death-like sleep.",
+      "url": "https://www.themoviedb.org/movie/234",
+      "image": "https://image.tmdb.org/t/p/w342/myK9DeIsXWGKgUTZyGXg2IfFk0W.jpg"
+    },
+    {
+      "id": "tmdb805",
+      "kind": "film",
+      "title": "Rosemary's Baby",
+      "year": "1968",
+      "about": "A young couple, Rosemary and Guy, moves into an infamous New York apartment building, known by frightening legends and mysterious events, with the purpose of starting a family.",
+      "url": "https://www.themoviedb.org/movie/805",
+      "image": "https://image.tmdb.org/t/p/w342/kKvQ0pyMnJweWVz2Pwbyeivq5Zk.jpg"
+    },
+    {
+      "id": "tmdb49797",
+      "kind": "film",
+      "title": "I Saw the Devil",
       "year": "2010",
-      "about": "Two hillbillies are suspected of being killers by a group of paranoid college kids camping near the duo's West Virginian cabin. As the body count climbs, so does the fear and confusion as the college kids try to seek revenge against the pair.",
-      "url": "https://www.themoviedb.org/movie/46838"
+      "about": "Kyung-chul is a dangerous psychopath who kills for pleasure. Soo-hyeon, a top-secret agent, decides to track down the murderer himself. He promises himself that he will do everything in his power to take vengeance against the killer, even if it means that he must become a monster himself.",
+      "url": "https://www.themoviedb.org/movie/49797",
+      "image": "https://image.tmdb.org/t/p/w342/zp5NrmYp80axIGiEiYPmm1CW6uH.jpg"
     },
     {
-      "id": "tmdb293670",
+      "id": "tmdb1304313",
       "kind": "film",
-      "title": "The Wailing",
+      "title": "Lee Cronin's The Mummy",
+      "year": "2026",
+      "about": "The young daughter of a journalist disappears into the desert without a trace—eight years later, the broken family is shocked when she is returned to them, as what should be a joyful reunion turns into a living nightmare.",
+      "url": "https://www.themoviedb.org/movie/1304313",
+      "image": "https://image.tmdb.org/t/p/w342/lTQoEczVEnkuxHFEGgWYfJB98tL.jpg"
+    },
+    {
+      "id": "tmdb9552",
+      "kind": "film",
+      "title": "The Exorcist",
+      "year": "1973",
+      "about": "When a demonic entity possesses a young girl, her mother seeks the help of two Catholic priests to save her life.",
+      "url": "https://www.themoviedb.org/movie/9552",
+      "image": "https://image.tmdb.org/t/p/w342/5x0CeVHJI8tcDx8tUUwYHQSNILq.jpg"
+    },
+    {
+      "id": "tmdb396535",
+      "kind": "film",
+      "title": "Train to Busan",
       "year": "2016",
-      "about": "A stranger arrives in a little village and soon after a mysterious sickness starts spreading. A policeman is drawn into the incident and is forced to solve the mystery in order to save his daughter.",
-      "url": "https://www.themoviedb.org/movie/293670"
+      "about": "When a zombie virus pushes Korea into a state of emergency, those trapped on an express train to Busan must fight for their own survival.",
+      "url": "https://www.themoviedb.org/movie/396535",
+      "image": "https://image.tmdb.org/t/p/w342/vNVFt6dtcqnI7hqa6LFBUibuFiw.jpg"
     },
     {
-      "id": "tmdb794",
+      "id": "tmdb20126",
       "kind": "film",
-      "title": "The Omen",
-      "year": "1976",
-      "about": "Immediately after their miscarriage, the US diplomat Robert Thorn adopts the newborn Damien without the knowledge of his wife. Yet what he doesn’t know is that their new son is the son of the devil.",
-      "url": "https://www.themoviedb.org/movie/794"
+      "title": "Deep Red",
+      "year": "1975",
+      "about": "An English pianist living in Rome witnesses the brutal murder of his psychic neighbor. With the help of a tenacious young reporter, he tries to discover the killer using very unconventional methods. The two are soon drawn into a shocking web of dementia and violence.",
+      "url": "https://www.themoviedb.org/movie/20126",
+      "image": "https://image.tmdb.org/t/p/w342/wq7RxV5gMvgO0EKeWpNhegnpJBh.jpg"
     },
     {
-      "id": "tmdb476299",
+      "id": "tmdb44214",
       "kind": "film",
-      "title": "Ghostland",
-      "year": "2018",
-      "about": "A mother of two inherits a home from her aunt. On the first night in the new home she is confronted with murderous intruders and fights for her daughters’ lives. Sixteen years later the daughters reunite at the house, and that is when things get strange...",
-      "url": "https://www.themoviedb.org/movie/476299"
+      "title": "Black Swan",
+      "year": "2010",
+      "about": "A committed dancer struggles to maintain her sanity after winning the lead role in a production of Tchaikovsky's \"Swan Lake.\"",
+      "url": "https://www.themoviedb.org/movie/44214",
+      "image": "https://image.tmdb.org/t/p/w342/viWheBd44bouiLCHgNMvahLThqx.jpg"
     },
     {
-      "id": "tmdb814",
+      "id": "tmdb578",
       "kind": "film",
-      "title": "An American Werewolf in London",
-      "year": "1981",
-      "about": "American tourists David and Jack are savagely attacked by an unidentified animal while hiking on the Yorkshire Moors. After retiring to the home of a beautiful nurse to recuperate, David soon begins experiencing disturbing changes to his body and mind.",
-      "url": "https://www.themoviedb.org/movie/814"
+      "title": "Jaws",
+      "year": "1975",
+      "about": "When the seaside community of Amity finds itself under attack by a dangerous great white shark, the town's chief of police, a young marine biologist, and a grizzled shark hunter embark on a desperate quest to kill the beast before it strikes again.",
+      "url": "https://www.themoviedb.org/movie/578",
+      "image": "https://image.tmdb.org/t/p/w342/lxM6kqilAdpdhqUl2biYp5frUxE.jpg"
     },
     {
-      "id": "tmdb447332",
+      "id": "tmdb653",
       "kind": "film",
-      "title": "A Quiet Place",
-      "year": "2018",
-      "about": "A family is forced to live in silence while hiding from creatures that hunt by sound.",
-      "url": "https://www.themoviedb.org/movie/447332"
+      "title": "Nosferatu",
+      "year": "1922",
+      "about": "The mysterious Count Orlok summons a happily married real estate agent to his castle, located up in the Transylvanian mountains, to finalise a terrifying deal.",
+      "url": "https://www.themoviedb.org/movie/653",
+      "image": "https://image.tmdb.org/t/p/w342/zv7J85D8CC9qYagAEhPM63CIG6j.jpg"
     },
     {
-      "id": "tmdb628",
+      "id": "tmdb940721",
       "kind": "film",
-      "title": "Interview with the Vampire",
-      "year": "1994",
-      "about": "A vampire relates his epic life story of love, betrayal, loneliness, and dark hunger to an over-curious reporter.",
-      "url": "https://www.themoviedb.org/movie/628"
+      "title": "Godzilla Minus One",
+      "year": "2023",
+      "about": "In postwar Japan, Godzilla brings new devastation to an already scorched landscape. With no military intervention or government help in sight, the survivors must join together in the face of despair and fight back against an unrelenting horror.",
+      "url": "https://www.themoviedb.org/movie/940721",
+      "image": "https://image.tmdb.org/t/p/w342/2E2WTX0TJEflAged6kzErwqX1kt.jpg"
     },
     {
-      "id": "tmdb763",
+      "id": "tmdb419430",
       "kind": "film",
-      "title": "Braindead",
-      "year": "1992",
-      "about": "When a Sumatran rat-monkey bites Lionel Cosgrove's mother, she's transformed into a zombie and begins killing (and transforming) the entire town while Lionel races to keep things under control.",
-      "url": "https://www.themoviedb.org/movie/763"
-    },
-    {
-      "id": "tmdb2291",
-      "kind": "film",
-      "title": "Jacob's Ladder",
-      "year": "1990",
-      "about": "After returning home from the Vietnam War, veteran Jacob Singer struggles to maintain his sanity. Plagued by hallucinations and flashbacks, Singer rapidly falls apart as the world and people around him morph and twist into disturbing images. His girlfriend, Jezzie, and ex-wife, Sarah, try to help, but to little avail. Even Singer's chiropractor friend, Louis, fails to reach him as he descends into",
-      "url": "https://www.themoviedb.org/movie/2291"
-    },
-    {
-      "id": "tmdb377",
-      "kind": "film",
-      "title": "A Nightmare on Elm Street",
-      "year": "1984",
-      "about": "Teenagers in a small town are dropping like flies, apparently in the grip of mass hysteria causing their suicides. A cop's daughter, Nancy Thompson, traces the cause to child molester Fred Krueger, who was burned alive by angry parents many years before. Krueger has now come back in the dreams of his killers' children, claiming their lives as his revenge. Nancy and her boyfriend, Glen, must devise",
-      "url": "https://www.themoviedb.org/movie/377"
-    },
-    {
-      "id": "tmdb7340",
-      "kind": "film",
-      "title": "Carrie",
-      "year": "1976",
-      "about": "Withdrawn and sensitive teenager Carrie White faces bullying from her classmates and abuse from her fanatically pious mother. When she begins to suspect that she has supernatural powers, things take a dark and violent turn.",
-      "url": "https://www.themoviedb.org/movie/7340"
-    },
-    {
-      "id": "tmdb381288",
-      "kind": "film",
-      "title": "Split",
+      "title": "Get Out",
       "year": "2017",
-      "about": "Though Kevin has evidenced 23 personalities to his trusted psychiatrist, Dr. Fletcher, there remains one still submerged who is set to materialize and dominate all the others. Compelled to abduct three teenage girls led by the willful, observant Casey, Kevin reaches a war for survival among all of those contained within him — as well as everyone around him — as the walls between his compartments s",
-      "url": "https://www.themoviedb.org/movie/381288"
+      "about": "Chris and his girlfriend Rose go upstate to visit her parents for the weekend. At first, Chris reads the family's overly accommodating behavior as nervous attempts to deal with their daughter's interracial relationship, but as the weekend progresses, a series of increasingly disturbing discoveries lead him to a truth that he never could have imagined.",
+      "url": "https://www.themoviedb.org/movie/419430",
+      "image": "https://image.tmdb.org/t/p/w342/tFXcEccSQMf3lfhfXKSU9iRBpa3.jpg"
     }
   ],
   "books": [
@@ -168,7 +188,8 @@
       "title": "The Picture of Dorian Gray",
       "year": "1890",
       "about": "by Oscar Wilde. Subjects: British and irish fiction (fictional works by one author), Conduct of life, fiction, Fantasy fiction, Appearance (Philosophy), Fiction, Conduct of life, Youthfulness, Portraits",
-      "url": "https://openlibrary.org/works/OL8193416W"
+      "url": "https://openlibrary.org/works/OL8193416W",
+      "image": "https://covers.openlibrary.org/b/id/14314858-M.jpg"
     },
     {
       "id": "olOL450063W",
@@ -176,7 +197,8 @@
       "title": "Frankenstein; or, The Modern Prometheus",
       "year": "1818",
       "about": "by Mary Shelley. Subjects: Frankenstein (Fictitious character), Frankenstein's monster (Fictitious character), Fiction, Victor Frankenstein (Fictitious character), Scientists, Monsters, Fiction, horror, Frankenstein (fictitious character), fiction",
-      "url": "https://openlibrary.org/works/OL450063W"
+      "url": "https://openlibrary.org/works/OL450063W",
+      "image": "https://covers.openlibrary.org/b/id/12356249-M.jpg"
     },
     {
       "id": "olOL85892W",
@@ -184,7 +206,8 @@
       "title": "Dracula",
       "year": "1897",
       "about": "by Bram Stoker. Subjects: English literature, Fiction, Horror, Horror stories, Horror tales, Monsters, Thriller, Vampires",
-      "url": "https://openlibrary.org/works/OL85892W"
+      "url": "https://openlibrary.org/works/OL85892W",
+      "image": "https://covers.openlibrary.org/b/id/12216503-M.jpg"
     },
     {
       "id": "olOL8193406W",
@@ -192,7 +215,8 @@
       "title": "The Mayor of Casterbridge",
       "year": "1800",
       "about": "by Thomas Hardy. Subjects: British and irish fiction (fictional works by one author), Wessex (england), fiction, Fathers and daughters, fiction, Long Now Manual for Civilization, Fiction, psychological, Psychological fiction, Fathers and daughters -- Fiction, Men -- England -- Fiction",
-      "url": "https://openlibrary.org/works/OL8193406W"
+      "url": "https://openlibrary.org/works/OL8193406W",
+      "image": "https://covers.openlibrary.org/b/id/1260617-M.jpg"
     },
     {
       "id": "olOL85891W",
@@ -200,7 +224,8 @@
       "title": "The Jewel of Seven Stars",
       "year": "1902",
       "about": "by Bram Stoker. Subjects: Mummies, Horror, Fiction, Archaeologists, Classic Literature, Thriller, Fiction, horror, Archaeologists, fiction",
-      "url": "https://openlibrary.org/works/OL85891W"
+      "url": "https://openlibrary.org/works/OL85891W",
+      "image": "https://covers.openlibrary.org/b/id/2760301-M.jpg"
     },
     {
       "id": "olOL2771987W",
@@ -208,7 +233,8 @@
       "title": "Herland",
       "year": "1915",
       "about": "by Charlotte Perkins Gilman. Subjects: Utopias, Fiction, Women, Matriarchat, Utopie, Classic Literature, open_syllabus_project, Matriarchy",
-      "url": "https://openlibrary.org/works/OL2771987W"
+      "url": "https://openlibrary.org/works/OL2771987W",
+      "image": "https://covers.openlibrary.org/b/id/448130-M.jpg"
     },
     {
       "id": "olOL85875W",
@@ -216,7 +242,8 @@
       "title": "Bram Stoker's Dracula omnibus",
       "year": "1897",
       "about": "by Bram Stoker, Mary Shelley. Subjects: Fiction, horror, Children: Grades 3-4, Dracula, count (fictitious character), fiction, Frankenstein (fictitious character), fiction, Physicians, fiction, Jekyll, doctor (fictitious character), fiction, Vampires, fiction, FICTION / Classics",
-      "url": "https://openlibrary.org/works/OL85875W"
+      "url": "https://openlibrary.org/works/OL85875W",
+      "image": "https://covers.openlibrary.org/b/id/8028797-M.jpg"
     },
     {
       "id": "olOL2895536W",
@@ -224,7 +251,8 @@
       "title": "Carmilla",
       "year": "1871",
       "about": "by Sheridan Le Fanu. Subjects: English Fantasy fiction, Fantasy fiction, English, Fiction, Lesbians, Vampires, Fiction, horror, Fiction, mystery & detective, general, Austria, fiction",
-      "url": "https://openlibrary.org/works/OL2895536W"
+      "url": "https://openlibrary.org/works/OL2895536W",
+      "image": "https://covers.openlibrary.org/b/id/973851-M.jpg"
     },
     {
       "id": "olOL276386W",
@@ -232,7 +260,8 @@
       "title": "The Turn of the Screw",
       "year": "1898",
       "about": "by Henry James. Subjects: Governesses, fiction, Children, fiction, Fiction, ghost, Fiction, fantasy, Social conditions, James, Henry , Ps2116 .t8 2010, 813.4, Fiction, Readers, Ghost stories",
-      "url": "https://openlibrary.org/works/OL276386W"
+      "url": "https://openlibrary.org/works/OL276386W",
+      "image": "https://covers.openlibrary.org/b/id/181493-M.jpg"
     },
     {
       "id": "olOL3388961W",
@@ -240,7 +269,8 @@
       "title": "The Great God Pan",
       "year": "1894",
       "about": "by Arthur Machen. Subjects: austin osman spare, arthur machen, pan, esoteric, decadent, Authors, English Horror tales, Fiction",
-      "url": "https://openlibrary.org/works/OL3388961W"
+      "url": "https://openlibrary.org/works/OL3388961W",
+      "image": "https://covers.openlibrary.org/b/id/921610-M.jpg"
     },
     {
       "id": "olOL85889W",
@@ -248,7 +278,8 @@
       "title": "Dracula's Guest and Other Weird Stories",
       "year": "1937",
       "about": "by Bram Stoker, Bram Stoker. Subjects: English Horror tales, short stories, Fiction, horror, Dracula, count (fictitious character), fiction, Fiction, short stories (single author), Vampires, fiction, Vampires in fiction, Vampires",
-      "url": "https://openlibrary.org/works/OL85889W"
+      "url": "https://openlibrary.org/works/OL85889W",
+      "image": "https://covers.openlibrary.org/b/id/2039484-M.jpg"
     },
     {
       "id": "olOL24156W",
@@ -256,7 +287,8 @@
       "title": "The Strange Case of Dr. Jekyll and Mr. Hyde",
       "year": "1875",
       "about": "by Robert Louis Stevenson. Subjects: Fiction, Physicians, Physicians in fiction, Multiple personality in fiction, Multiple personality, Self-experimentation in medicine in fiction, Self-experimentation in medicine, Ficción",
-      "url": "https://openlibrary.org/works/OL24156W"
+      "url": "https://openlibrary.org/works/OL24156W",
+      "image": "https://covers.openlibrary.org/b/id/295773-M.jpg"
     },
     {
       "id": "olOL3388994W",
@@ -264,7 +296,8 @@
       "title": "The White People",
       "year": "2004",
       "about": "by Arthur Machen. Subjects: Horror, Fiction, Short story, Horror and supernatural fiction, Fiction, horror",
-      "url": "https://openlibrary.org/works/OL3388994W"
+      "url": "https://openlibrary.org/works/OL3388994W",
+      "image": "https://covers.openlibrary.org/b/id/1803998-M.jpg"
     },
     {
       "id": "olOL41078W",
@@ -272,7 +305,8 @@
       "title": "The Fall of the House of Usher",
       "year": "1704",
       "about": "by Edgar Allan Poe. Subjects: American fiction (fictional works by one author), American Horror tales, burial vaults, catalepsy, Fiction, hermitages, heroic romances, knights",
-      "url": "https://openlibrary.org/works/OL41078W"
+      "url": "https://openlibrary.org/works/OL41078W",
+      "image": "https://covers.openlibrary.org/b/id/11838138-M.jpg"
     },
     {
       "id": "olOL2288676W",
@@ -280,7 +314,8 @@
       "title": "Brood of the Witch-Queen",
       "year": "1924",
       "about": "by Sax Rohmer. Subjects: Fantasy, Fiction, Horror, Witches, Magic, Ancient Egypt, Fiction, horror, Fiction, thrillers, suspense",
-      "url": "https://openlibrary.org/works/OL2288676W"
+      "url": "https://openlibrary.org/works/OL2288676W",
+      "image": "https://covers.openlibrary.org/b/id/2011286-M.jpg"
     },
     {
       "id": "olOL85864W",
@@ -288,7 +323,8 @@
       "title": "Dracula's guest, and other weird stories",
       "year": "1914",
       "about": "by Bram Stoker, Washington Irving. Subjects: Fiction, Literature, English Horror tales, Fiction, horror, Fiction, short stories (single author), Horror short stories, Horror tales, Mesmerism",
-      "url": "https://openlibrary.org/works/OL85864W"
+      "url": "https://openlibrary.org/works/OL85864W",
+      "image": "https://covers.openlibrary.org/b/id/8369722-M.jpg"
     },
     {
       "id": "olOL262586W",
@@ -296,7 +332,8 @@
       "title": "Tales of Terror and Mystery",
       "year": "1963",
       "about": "by Arthur Conan Doyle. Subjects: Classic Literature, English Detective and mystery stories, English Horror tales, English Short stories, Fiction, Horror, Mystery, English literature",
-      "url": "https://openlibrary.org/works/OL262586W"
+      "url": "https://openlibrary.org/works/OL262586W",
+      "image": "https://covers.openlibrary.org/b/id/8311421-M.jpg"
     },
     {
       "id": "olOL3625242W",
@@ -304,7 +341,8 @@
       "title": "The Vampyre",
       "year": "1819",
       "about": "by John William Polidori. Subjects: Fiction, Incest, Vampires, English Horror tales, Classic Literature, Horror, Short Stories, Fiction horror",
-      "url": "https://openlibrary.org/works/OL3625242W"
+      "url": "https://openlibrary.org/works/OL3625242W",
+      "image": "https://covers.openlibrary.org/b/id/4871002-M.jpg"
     },
     {
       "id": "olOL41041W",
@@ -312,7 +350,8 @@
       "title": "Tales of the Grotesque and Arabesque",
       "year": "1840",
       "about": "by Edgar Allan Poe. Subjects: short stories, aristocracy, American Horror tales, burial vaults, catalepsy, Fiction, hermitages, heroic romances",
-      "url": "https://openlibrary.org/works/OL41041W"
+      "url": "https://openlibrary.org/works/OL41041W",
+      "image": "https://covers.openlibrary.org/b/id/8863360-M.jpg"
     },
     {
       "id": "olOL81626W",
@@ -320,7 +359,8 @@
       "title": "Carrie",
       "year": "1974",
       "about": "by Stephen King. Subjects: occult & supernatural fiction, psychological thrillers, Fiction, Horror, American Horror tales, Epistolary novel, telekinesis, Menarche",
-      "url": "https://openlibrary.org/works/OL81626W"
+      "url": "https://openlibrary.org/works/OL81626W",
+      "image": "https://covers.openlibrary.org/b/id/9256043-M.jpg"
     },
     {
       "id": "olOL2700643W",
@@ -328,7 +368,8 @@
       "title": "The Damned",
       "year": "2002",
       "about": "by Algernon Blackwood. Subjects: Fiction, Horror, Fiction, horror, Fiction, short stories (single author), Large type books",
-      "url": "https://openlibrary.org/works/OL2700643W"
+      "url": "https://openlibrary.org/works/OL2700643W",
+      "image": "https://covers.openlibrary.org/b/id/2808419-M.jpg"
     },
     {
       "id": "olOL81634W",
@@ -336,7 +377,8 @@
       "title": "Misery",
       "year": "1978",
       "about": "by Stephen King. Subjects: dope, pills, American Novelists, Captives, Fans (Persons), Fiction, Novelists, Prisoners",
-      "url": "https://openlibrary.org/works/OL81634W"
+      "url": "https://openlibrary.org/works/OL81634W",
+      "image": "https://covers.openlibrary.org/b/id/8259296-M.jpg"
     },
     {
       "id": "olOL81633W",
@@ -344,7 +386,8 @@
       "title": "The Shining",
       "year": "1977",
       "about": "by Stephen King. Subjects: Fiction, demonology, precognition, gothic & horror, paranormal fiction suspense & thriller, supernatural thrillers, ghost fiction, backstories",
-      "url": "https://openlibrary.org/works/OL81633W"
+      "url": "https://openlibrary.org/works/OL81633W",
+      "image": "https://covers.openlibrary.org/b/id/12376585-M.jpg"
     },
     {
       "id": "olOL81613W",
@@ -352,7 +395,8 @@
       "title": "It",
       "year": "1986",
       "about": "by Stephen King. Subjects: Schwinn bicycles, catatonia, blood oaths, Omniscience, mummies, lepers, we, clownrewolves",
-      "url": "https://openlibrary.org/works/OL81613W"
+      "url": "https://openlibrary.org/works/OL81613W",
+      "image": "https://covers.openlibrary.org/b/id/8569284-M.jpg"
     },
     {
       "id": "olOL81628W",
@@ -360,7 +404,8 @@
       "title": "The Gunslinger",
       "year": "1976",
       "about": "by Stephen King. Subjects: succubus, American fiction, adventure fiction, science fiction, Fantasy fiction, Ciencia-ficción, Adventure stories, Fiction",
-      "url": "https://openlibrary.org/works/OL81628W"
+      "url": "https://openlibrary.org/works/OL81628W",
+      "image": "https://covers.openlibrary.org/b/id/8396638-M.jpg"
     },
     {
       "id": "olOL81629W",
@@ -368,7 +413,8 @@
       "title": "The Green Mile",
       "year": "1996",
       "about": "by Stephen King. Subjects: fiction, death row inmates, prisons, Executions and executioners, jails, prison officials and employees, American Horror tales, Serialized fiction",
-      "url": "https://openlibrary.org/works/OL81629W"
+      "url": "https://openlibrary.org/works/OL81629W",
+      "image": "https://covers.openlibrary.org/b/id/9334567-M.jpg"
     },
     {
       "id": "olOL81631W",
@@ -376,7 +422,8 @@
       "title": "Pet Sematary",
       "year": "1983",
       "about": "by Stephen King. Subjects: fiction, psychological trauma, spinal meningitis, flashback, heart attack, burial ground, Micmac Indians, World War II",
-      "url": "https://openlibrary.org/works/OL81631W"
+      "url": "https://openlibrary.org/works/OL81631W",
+      "image": "https://covers.openlibrary.org/b/id/12015500-M.jpg"
     },
     {
       "id": "olOL81630W",
@@ -384,7 +431,8 @@
       "title": "The Dead Zone",
       "year": "1979",
       "about": "by Stephen King. Subjects: brain tumors, rifles, human shields, assassination, procrastination, Federal Bureau of Investigation, car bombs, United States House of Representatives",
-      "url": "https://openlibrary.org/works/OL81630W"
+      "url": "https://openlibrary.org/works/OL81630W",
+      "image": "https://covers.openlibrary.org/b/id/14653991-M.jpg"
     },
     {
       "id": "olOL81618W",
@@ -392,7 +440,8 @@
       "title": "The Stand",
       "year": "1978",
       "about": "by Stephen King. Subjects: suspense & thriller, gothic & horror, Fiction, Thrillers, Suspense, Horror, Science Fiction, Apocalyptic & Post-Apocalyptic science fiction",
-      "url": "https://openlibrary.org/works/OL81618W"
+      "url": "https://openlibrary.org/works/OL81618W",
+      "image": "https://covers.openlibrary.org/b/id/9255992-M.jpg"
     },
     {
       "id": "olOL7973293W",
@@ -400,7 +449,8 @@
       "title": "In the Midst of Life. Tales of Civilians",
       "year": "1891",
       "about": "by Ambrose Bierce, A Bierce. Subjects: History, Fiction, United States Civil War, 1861-1865, Classic Literature, Short Stories, hanging, Confederacy, Union",
-      "url": "https://openlibrary.org/works/OL7973293W"
+      "url": "https://openlibrary.org/works/OL7973293W",
+      "image": "https://covers.openlibrary.org/b/id/8753716-M.jpg"
     },
     {
       "id": "olOL41050W",
@@ -408,7 +458,8 @@
       "title": "The Masque of the Red Death",
       "year": "1922",
       "about": "by Edgar Allan Poe. Subjects: plagues, Hematidrosis, masquerade balls, shrouds, American horror tales, Fiction, Juvenile audience, Horror tales",
-      "url": "https://openlibrary.org/works/OL41050W"
+      "url": "https://openlibrary.org/works/OL41050W",
+      "image": "https://covers.openlibrary.org/b/id/11860130-M.jpg"
     },
     {
       "id": "olOL81610W",
@@ -416,7 +467,8 @@
       "title": "Cujo",
       "year": "1981",
       "about": "by Stephen King. Subjects: psychological horror, Fiction, Rabies in fiction, Dogs in fiction, Dogs, Rabies, Horror, American Horror tales",
-      "url": "https://openlibrary.org/works/OL81610W"
+      "url": "https://openlibrary.org/works/OL81610W",
+      "image": "https://covers.openlibrary.org/b/id/8570003-M.jpg"
     },
     {
       "id": "olOL81623W",
@@ -424,7 +476,8 @@
       "title": "Firestarter",
       "year": "1980",
       "about": "by Stephen King. Subjects: Fiction, Psychokinesis, Fire, Horror, Psychic ability, Science fiction, horror thriller, telekinesis",
-      "url": "https://openlibrary.org/works/OL81623W"
+      "url": "https://openlibrary.org/works/OL81623W",
+      "image": "https://covers.openlibrary.org/b/id/12015446-M.jpg"
     },
     {
       "id": "olOL927199W",
@@ -432,7 +485,8 @@
       "title": "The Exorcist",
       "year": "1971",
       "about": "by William Peter Blatty. Subjects: Fiction, Horror, demonic possession, Gothic Revival, priests, bishops, heart arrhythmia, Jesuits",
-      "url": "https://openlibrary.org/works/OL927199W"
+      "url": "https://openlibrary.org/works/OL927199W",
+      "image": "https://covers.openlibrary.org/b/id/12715730-M.jpg"
     },
     {
       "id": "olOL81627W",
@@ -440,7 +494,8 @@
       "title": "Skeleton crew",
       "year": "1985",
       "about": "by Stephen King. Subjects: American Horror tales, nested narrative, Novellas, anecdotes, islands, self-cannibalism, amputation, drooling",
-      "url": "https://openlibrary.org/works/OL81627W"
+      "url": "https://openlibrary.org/works/OL81627W",
+      "image": "https://covers.openlibrary.org/b/id/14657166-M.jpg"
     },
     {
       "id": "olOL8088702W",
@@ -448,7 +503,8 @@
       "title": "The Haunted and the Haunters, Or, The House and the Brain",
       "year": "1800",
       "about": "by Edward Bulwer Lytton, Baron Lytton. Subjects: Fiction, Horror, Suspense, Thriller, Fiction, romance, fantasy, Fiction, ghost, Fiction, short stories (single author), Fiction, horror",
-      "url": "https://openlibrary.org/works/OL8088702W"
+      "url": "https://openlibrary.org/works/OL8088702W",
+      "image": "https://covers.openlibrary.org/b/id/2788688-M.jpg"
     },
     {
       "id": "olOL41059W",
@@ -456,7 +512,8 @@
       "title": "The Tell-Tale Heart",
       "year": "1958",
       "about": "by Edgar Allan Poe. Subjects: Asesinato, Cuentos de terror estadounidenses, Ficción, American Horror tales, American literature, Children's fiction, Classic Literature, Crime",
-      "url": "https://openlibrary.org/works/OL41059W"
+      "url": "https://openlibrary.org/works/OL41059W",
+      "image": "https://covers.openlibrary.org/b/id/11851436-M.jpg"
     },
     {
       "id": "olOL81607W",
@@ -464,7 +521,8 @@
       "title": "Needful Things",
       "year": "1991",
       "about": "by Stephen King. Subjects: City and town life, Specialty stores, Good and evil, American Horror tales, Translations into Russian, Fiction, Horror, Horror fiction",
-      "url": "https://openlibrary.org/works/OL81607W"
+      "url": "https://openlibrary.org/works/OL81607W",
+      "image": "https://covers.openlibrary.org/b/id/8404327-M.jpg"
     },
     {
       "id": "olOL81599W",
@@ -472,7 +530,8 @@
       "title": "The talisman",
       "year": "1925",
       "about": "by Stephen King, Peter Straub. Subjects: Fantastique, Romans, Talismans, Mothers and sons, Fiction, Quests (Expeditions), Boys, Fantasy",
-      "url": "https://openlibrary.org/works/OL81599W"
+      "url": "https://openlibrary.org/works/OL81599W",
+      "image": "https://covers.openlibrary.org/b/id/14651566-M.jpg"
     },
     {
       "id": "olOL81608W",
@@ -480,7 +539,8 @@
       "title": "Night Shift",
       "year": "1960",
       "about": "by Stephen King. Subjects: euthanasia, terminal illness, crucifixes, rosaries, devotional medals, Douay–Rheims Bible, myocardial infarction, Vietnam War",
-      "url": "https://openlibrary.org/works/OL81608W"
+      "url": "https://openlibrary.org/works/OL81608W",
+      "image": "https://covers.openlibrary.org/b/id/14651337-M.jpg"
     }
   ]
 }

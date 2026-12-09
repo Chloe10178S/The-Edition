@@ -430,6 +430,260 @@
       "topics": [],
       "run_id": "0c22dcb0",
       "date": "2026-12-09"
+    },
+    "0a521836f9": {
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "kind": "news",
+      "topics": [
+        "ai",
+        "funding",
+        "health"
+      ],
+      "run_id": "dfe55d11",
+      "date": "2026-12-09"
+    },
+    "7e8e166aca": {
+      "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+      "kind": "news",
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "run_id": "dfe55d11",
+      "date": "2026-12-09"
+    },
+    "9509603762": {
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "kind": "news",
+      "topics": [
+        "ai"
+      ],
+      "run_id": "dfe55d11",
+      "date": "2026-12-09"
+    },
+    "c29e0437a5": {
+      "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
+      "kind": "news",
+      "topics": [
+        "ai",
+        "climate"
+      ],
+      "run_id": "dfe55d11",
+      "date": "2026-12-09"
+    },
+    "5bdfb1cdba": {
+      "title": "How Steven Basart forced his way into Beacon Health and became its first engineer",
+      "kind": "news",
+      "topics": [
+        "ai",
+        "health"
+      ],
+      "run_id": "dfe55d11",
+      "date": "2026-12-09"
+    },
+    "8c96f62308": {
+      "title": "How Steven Basart forced his way into Beacon Health and became its first engineer",
+      "kind": "news",
+      "topics": [
+        "ai",
+        "health"
+      ],
+      "run_id": "dfe55d11",
+      "date": "2026-12-09"
+    },
+    "814bb2e3c0": {
+      "title": "When AI Changes The Investment Thesis, Should VCs Build, Partner Or Pursue M&A?",
+      "kind": "news",
+      "topics": [
+        "ai"
+      ],
+      "run_id": "dfe55d11",
+      "date": "2026-12-09"
+    },
+    "754f867302": {
+      "title": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
+      "kind": "news",
+      "topics": [
+        "ai"
+      ],
+      "run_id": "dfe55d11",
+      "date": "2026-12-09"
+    },
+    "04504f1c47": {
+      "title": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
+      "kind": "news",
+      "topics": [
+        "ai"
+      ],
+      "run_id": "dfe55d11",
+      "date": "2026-12-09"
+    },
+    "300c7c7883": {
+      "title": "Anthropic rival says companies can (mostly) skip the pricey models",
+      "kind": "news",
+      "topics": [
+        "ai"
+      ],
+      "run_id": "dfe55d11",
+      "date": "2026-12-09"
+    },
+    "tmdb13363": {
+      "title": "The Man from Earth",
+      "kind": "film",
+      "topics": [],
+      "run_id": "dfe55d11",
+      "date": "2026-12-09"
+    },
+    "tmdb593": {
+      "title": "Solaris",
+      "kind": "film",
+      "topics": [],
+      "run_id": "dfe55d11",
+      "date": "2026-12-09"
+    },
+    "tmdb264660": {
+      "title": "Ex Machina",
+      "kind": "film",
+      "topics": [],
+      "run_id": "dfe55d11",
+      "date": "2026-12-09"
+    },
+    "olOL98115W": {
+      "title": "Thus Spake Zarathustra A book for all and none",
+      "kind": "book",
+      "topics": [],
+      "run_id": "dfe55d11",
+      "date": "2026-12-09"
+    },
+    "olOL2430196W": {
+      "title": "Pincher Martin",
+      "kind": "book",
+      "topics": [],
+      "run_id": "dfe55d11",
+      "date": "2026-12-09"
+    },
+    "olOL46093316W": {
+      "title": "Who Put Me in Charge of the Universe?",
+      "kind": "book",
+      "topics": [],
+      "run_id": "dfe55d11",
+      "date": "2026-12-09"
+    },
+    "35de322c10": {
+      "title": "AI’s Jevons paradox may be losing steam",
+      "kind": "news",
+      "topics": [
+        "ai"
+      ],
+      "run_id": "f2ba5673",
+      "date": "2026-12-09"
+    },
+    "f83fe81d2e": {
+      "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
+      "kind": "news",
+      "topics": [
+        "ai"
+      ],
+      "run_id": "f2ba5673",
+      "date": "2026-12-09"
+    },
+    "3890e33a6f": {
+      "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+      "kind": "news",
+      "topics": [
+        "ai",
+        "funding"
+      ],
+      "run_id": "f2ba5673",
+      "date": "2026-12-09"
+    },
+    "827b8056b7": {
+      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+      "kind": "news",
+      "topics": [
+        "ai"
+      ],
+      "run_id": "f2ba5673",
+      "date": "2026-12-09"
+    },
+    "a524a0030a": {
+      "title": "How Toyota is betting on a future beyond cars",
+      "kind": "news",
+      "topics": [
+        "ai",
+        "climate"
+      ],
+      "run_id": "f2ba5673",
+      "date": "2026-12-09"
+    },
+    "bfec30183e": {
+      "title": "How Dylan Anderson became founding engineer at Adam",
+      "kind": "news",
+      "topics": [
+        "ai"
+      ],
+      "run_id": "f2ba5673",
+      "date": "2026-12-09"
+    },
+    "5d468f9f3e": {
+      "title": "How Andrew HunzekerHesed became Employee #1 at 10x Science",
+      "kind": "news",
+      "topics": [
+        "ai"
+      ],
+      "run_id": "f2ba5673",
+      "date": "2026-12-09"
+    },
+    "22f8307a9c": {
+      "title": "How Max Friedlander became founding operations at Petrarch",
+      "kind": "news",
+      "topics": [
+        "ai"
+      ],
+      "run_id": "f2ba5673",
+      "date": "2026-12-09"
+    },
+    "tmdb11906": {
+      "title": "Suspiria",
+      "kind": "film",
+      "topics": [],
+      "run_id": "f2ba5673",
+      "date": "2026-12-09"
+    },
+    "tmdb794": {
+      "title": "The Omen",
+      "kind": "film",
+      "topics": [],
+      "run_id": "f2ba5673",
+      "date": "2026-12-09"
+    },
+    "tmdb377": {
+      "title": "A Nightmare on Elm Street",
+      "kind": "film",
+      "topics": [],
+      "run_id": "f2ba5673",
+      "date": "2026-12-09"
+    },
+    "olOL85875W": {
+      "title": "Bram Stoker's Dracula omnibus",
+      "kind": "book",
+      "topics": [],
+      "run_id": "f2ba5673",
+      "date": "2026-12-09"
+    },
+    "olOL41078W": {
+      "title": "The Fall of the House of Usher",
+      "kind": "book",
+      "topics": [],
+      "run_id": "f2ba5673",
+      "date": "2026-12-09"
+    },
+    "olOL81633W": {
+      "title": "The Shining",
+      "kind": "book",
+      "topics": [],
+      "run_id": "f2ba5673",
+      "date": "2026-12-09"
     }
   },
   "feedback": [
@@ -455,6 +709,38 @@
         "security"
       ],
       "rating": "up"
+    },
+    {
+      "date": "2026-12-09T23:20:35+00:00",
+      "run_id": "f2ba5673",
+      "item_id": "olOL81633W",
+      "title": "The Shining",
+      "kind": "book",
+      "topics": [],
+      "rating": "up"
+    },
+    {
+      "date": "2026-12-09T23:20:51+00:00",
+      "run_id": "f2ba5673",
+      "item_id": "3890e33a6f",
+      "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+      "kind": "news",
+      "topics": [
+        "ai",
+        "funding"
+      ],
+      "rating": "up"
+    },
+    {
+      "date": "2026-12-09T23:21:01+00:00",
+      "run_id": "f2ba5673",
+      "item_id": "f83fe81d2e",
+      "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
+      "kind": "news",
+      "topics": [
+        "ai"
+      ],
+      "rating": "down"
     }
   ],
   "watched_read": [],

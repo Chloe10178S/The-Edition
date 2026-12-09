@@ -146,7 +146,8 @@ async def show_memory(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
 
 def main():
-    app = Application.builder().token(settings.telegram_token).build()
+    # wait up to 10 seconds for Telegram instead of the 5 second default (slow networks)
+    app = Application.builder().token(settings.telegram_token).read_timeout(10).write_timeout(10).build()
     app.add_handler(CommandHandler("start", start))
     app.add_handler(CommandHandler("edition", ask_theme))
     app.add_handler(CommandHandler("bench", bench))
