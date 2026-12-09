@@ -108,9 +108,138 @@
       "topics": [],
       "run_id": "f7346f7b",
       "date": "2026-12-08"
+    },
+    "2882dcf775": {
+      "title": "The Verge’s 2026 fitness and wellness gift guide",
+      "kind": "news",
+      "topics": [
+        "health"
+      ],
+      "run_id": "dde81ddd",
+      "date": "2026-12-09"
+    },
+    "b8f4e731b2": {
+      "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
+      "kind": "news",
+      "topics": [
+        "security"
+      ],
+      "run_id": "dde81ddd",
+      "date": "2026-12-09"
+    },
+    "7f0a590f4b": {
+      "title": "The Verge’s favorite holiday gifts that cost $50 or less",
+      "kind": "news",
+      "topics": [
+        "other"
+      ],
+      "run_id": "dde81ddd",
+      "date": "2026-12-09"
+    },
+    "9b4ea3bd6d": {
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "kind": "news",
+      "topics": [
+        "ai",
+        "chips"
+      ],
+      "run_id": "dde81ddd",
+      "date": "2026-12-09"
+    },
+    "d30c3fef90": {
+      "title": "Why European Founders Should Go To Silicon Valley Early",
+      "kind": "news",
+      "topics": [
+        "chips",
+        "funding"
+      ],
+      "run_id": "dde81ddd",
+      "date": "2026-12-09"
+    },
+    "af653b8d9a": {
+      "title": "Exclusive: Brazil’s Fly Media Raises $10M To Bring Its Animated Characters To The U.S.",
+      "kind": "news",
+      "topics": [
+        "funding"
+      ],
+      "run_id": "dde81ddd",
+      "date": "2026-12-09"
+    },
+    "5164cc6b30": {
+      "title": "11 Companies Raised More Than Half Of November’s $50B In Startup Funding",
+      "kind": "news",
+      "topics": [
+        "ai",
+        "funding"
+      ],
+      "run_id": "dde81ddd",
+      "date": "2026-12-09"
+    },
+    "246cfa4ee2": {
+      "title": "The Frontier Is Now Priced. Next Comes The Hard Part.",
+      "kind": "news",
+      "topics": [
+        "other"
+      ],
+      "run_id": "dde81ddd",
+      "date": "2026-12-09"
+    },
+    "tmdb11324": {
+      "title": "Shutter Island",
+      "kind": "film",
+      "topics": [],
+      "run_id": "dde81ddd",
+      "date": "2026-12-09"
+    },
+    "tmdb77": {
+      "title": "Memento",
+      "kind": "film",
+      "topics": [],
+      "run_id": "dde81ddd",
+      "date": "2026-12-09"
+    },
+    "tmdb567": {
+      "title": "Rear Window",
+      "kind": "film",
+      "topics": [],
+      "run_id": "dde81ddd",
+      "date": "2026-12-09"
+    },
+    "olOL166894W": {
+      "title": "Преступление и наказание",
+      "kind": "book",
+      "topics": [],
+      "run_id": "dde81ddd",
+      "date": "2026-12-09"
+    },
+    "olOL276386W": {
+      "title": "The Turn of the Screw",
+      "kind": "book",
+      "topics": [],
+      "run_id": "dde81ddd",
+      "date": "2026-12-09"
+    },
+    "olOL498463W": {
+      "title": "Der Proceß",
+      "kind": "book",
+      "topics": [],
+      "run_id": "dde81ddd",
+      "date": "2026-12-09"
     }
   },
-  "feedback": [],
+  "feedback": [
+    {
+      "date": "2026-12-09T04:40:48+00:00",
+      "run_id": "dde81ddd",
+      "item_id": "2882dcf775",
+      "title": "The Verge’s 2026 fitness and wellness gift guide",
+      "kind": "news",
+      "topics": [
+        "health"
+      ],
+      "rating": "up"
+    }
+  ],
   "watched_read": [],
   "chat_id": 9049418511
 }
