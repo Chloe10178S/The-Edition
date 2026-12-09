@@ -1,0 +1,546 @@
+{
+  "films": [
+    {
+      "id": "tmdb157336",
+      "kind": "film",
+      "title": "Interstellar",
+      "year": "2014",
+      "about": "The adventures of a group of explorers who make use of a newly discovered wormhole to surpass the limitations on human space travel and conquer the vast distances involved in an interstellar voyage.",
+      "url": "https://www.themoviedb.org/movie/157336",
+      "image": "https://image.tmdb.org/t/p/w342/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg"
+    },
+    {
+      "id": "tmdb18491",
+      "kind": "film",
+      "title": "Neon Genesis Evangelion: The End of Evangelion",
+      "year": "1997",
+      "about": "SEELE orders an all-out attack on NERV, aiming to destroy the Evas before Gendo can advance his own plans for the Human Instrumentality Project. Shinji is pushed to the limits of his sanity as he is forced to decide the fate of humanity.",
+      "url": "https://www.themoviedb.org/movie/18491",
+      "image": "https://image.tmdb.org/t/p/w342/j6G24dqI4WgUtChhWjfnI4lnmiK.jpg"
+    },
+    {
+      "id": "tmdb1124",
+      "kind": "film",
+      "title": "The Prestige",
+      "year": "2006",
+      "about": "A mysterious story of two magicians whose intense rivalry leads them on a life-long battle for supremacy -- full of obsession, deceit and jealousy with dangerous and deadly consequences.",
+      "url": "https://www.themoviedb.org/movie/1124",
+      "image": "https://image.tmdb.org/t/p/w342/Ag2B2KHKQPukjH7WutmgnnSNurZ.jpg"
+    },
+    {
+      "id": "tmdb38",
+      "kind": "film",
+      "title": "Eternal Sunshine of the Spotless Mind",
+      "year": "2004",
+      "about": "Joel Barish, heartbroken that his girlfriend underwent a procedure to erase him from her memory, decides to do the same. However, as he watches his memories of her fade away, he realises that he still loves her, and may be too late to correct his mistake.",
+      "url": "https://www.themoviedb.org/movie/38",
+      "image": "https://image.tmdb.org/t/p/w342/5MwkWH9tYHv3mV9OdYTMR5qreIz.jpg"
+    },
+    {
+      "id": "tmdb19",
+      "kind": "film",
+      "title": "Metropolis",
+      "year": "1927",
+      "about": "In a futuristic city sharply divided between the rich and the poor, the son of the city's mastermind meets a prophet who predicts the coming of a savior to mediate their differences.",
+      "url": "https://www.themoviedb.org/movie/19",
+      "image": "https://image.tmdb.org/t/p/w342/kr9wXRN23zLuWJIelahas1mtnYj.jpg"
+    },
+    {
+      "id": "tmdb1398",
+      "kind": "film",
+      "title": "Stalker",
+      "year": "1979",
+      "about": "Near a gray and unnamed city is the Zone, a place guarded by barbed wire and soldiers, and where the normal laws of physics are victim to frequent anomalies. A stalker guides two men into the Zone, specifically to an area in which deep-seated desires are granted.",
+      "url": "https://www.themoviedb.org/movie/1398",
+      "image": "https://image.tmdb.org/t/p/w342/1qhOyf5C4s9ZdvY8d5JDx9DFMeT.jpg"
+    },
+    {
+      "id": "tmdb10386",
+      "kind": "film",
+      "title": "The Iron Giant",
+      "year": "1999",
+      "about": "In the small town of Rockwell, Maine in October 1957, a giant metal machine befriends a nine-year-old boy and ultimately finds its humanity by unselfishly saving people from their own fears and prejudices.",
+      "url": "https://www.themoviedb.org/movie/10386",
+      "image": "https://image.tmdb.org/t/p/w342/k1Cv5CHJvqGWK1xJDUJz8DojFEy.jpg"
+    },
+    {
+      "id": "tmdb78",
+      "kind": "film",
+      "title": "Blade Runner",
+      "year": "1982",
+      "about": "In the smog-choked dystopian Los Angeles of 2019, blade runner Rick Deckard is called out of retirement to terminate a quartet of replicants who have escaped to Earth seeking their creator for a way to extend their short life spans.",
+      "url": "https://www.themoviedb.org/movie/78",
+      "image": "https://image.tmdb.org/t/p/w342/63N9uy8nd9j7Eog2axPQ8lbr3Wj.jpg"
+    },
+    {
+      "id": "tmdb152601",
+      "kind": "film",
+      "title": "Her",
+      "year": "2013",
+      "about": "In the not so distant future, Theodore, a lonely writer, purchases a newly developed operating system designed to meet the user's every need. To Theodore's surprise, a romantic relationship develops between him and his operating system. This unconventional love story blends science fiction and romance in a sweet tale that explores the nature of love and the ways that technology isolates and connec",
+      "url": "https://www.themoviedb.org/movie/152601",
+      "image": "https://image.tmdb.org/t/p/w342/eCOtqtfvn7mxGl6nfmq4b1exJRc.jpg"
+    },
+    {
+      "id": "tmdb263115",
+      "kind": "film",
+      "title": "Logan",
+      "year": "2017",
+      "about": "In the near future, a weary Logan cares for an ailing Professor X in a hideout on the Mexican border. But Logan's attempts to hide from the world and his legacy are upended when a young mutant arrives, pursued by dark forces.",
+      "url": "https://www.themoviedb.org/movie/263115",
+      "image": "https://image.tmdb.org/t/p/w342/fnbjcRDYn6YviCcePDnGdyAkYsB.jpg"
+    },
+    {
+      "id": "tmdb522402",
+      "kind": "film",
+      "title": "Finch",
+      "year": "2021",
+      "about": "On a post-apocalyptic Earth, a robot, built to protect the life of his dying creator's beloved dog, learns about life, love, friendship, and what it means to be human.",
+      "url": "https://www.themoviedb.org/movie/522402",
+      "image": "https://image.tmdb.org/t/p/w342/eEJtzD1F05xDipFEDY98CTH5yZn.jpg"
+    },
+    {
+      "id": "tmdb31011",
+      "kind": "film",
+      "title": "Mr. Nobody",
+      "year": "2009",
+      "about": "Nemo Nobody leads an ordinary existence with his wife and 3 children; one day, he wakes up as a mortal centenarian in the year 2092.",
+      "url": "https://www.themoviedb.org/movie/31011",
+      "image": "https://image.tmdb.org/t/p/w342/qNkIONc4Rgmzo23ph7qWp9QfVnW.jpg"
+    },
+    {
+      "id": "tmdb14069",
+      "kind": "film",
+      "title": "The Girl Who Leapt Through Time",
+      "year": "2006",
+      "about": "When 17-year-old Makoto Konno gains the ability to 'leap' backwards through time, she immediately sets about improving her grades and preventing personal mishaps. However, she soon realises that changing the past isn't as simple as it seems, and eventually, will have to rely on her new powers to shape the future of herself and her friends.",
+      "url": "https://www.themoviedb.org/movie/14069",
+      "image": "https://image.tmdb.org/t/p/w342/fmK92C7HGu6sK0axItlQ0YsO9qR.jpg"
+    },
+    {
+      "id": "tmdb593",
+      "kind": "film",
+      "title": "Solaris",
+      "year": "1972",
+      "about": "A psychologist is sent to a space station orbiting a planet called Solaris to investigate the death of a doctor and the mental problems of cosmonauts on the station. He soon discovers that the water on the planet is a type of brain which brings out repressed memories and obsessions.",
+      "url": "https://www.themoviedb.org/movie/593",
+      "image": "https://image.tmdb.org/t/p/w342/pgqj7QoBPWFLLKtLEpPmFYFRMgB.jpg"
+    },
+    {
+      "id": "tmdb286217",
+      "kind": "film",
+      "title": "The Martian",
+      "year": "2015",
+      "about": "During a manned mission to Mars, Astronaut Mark Watney is presumed dead after a fierce storm and left behind by his crew. But Watney has survived and finds himself stranded and alone on the hostile planet. With only meager supplies, he must draw upon his ingenuity, wit and spirit to subsist and find a way to signal to Earth that he is alive.",
+      "url": "https://www.themoviedb.org/movie/286217",
+      "image": "https://image.tmdb.org/t/p/w342/5BHuvQ6p9kfc091Z8RiFNhCwL4b.jpg"
+    },
+    {
+      "id": "tmdb871",
+      "kind": "film",
+      "title": "Planet of the Apes",
+      "year": "1968",
+      "about": "Astronaut Taylor crash lands on a distant planet ruled by apes who use a primitive race of humans for experimentation and sport. Soon Taylor finds himself among the hunted, his life in the hands of a benevolent chimpanzee scientist.",
+      "url": "https://www.themoviedb.org/movie/871",
+      "image": "https://image.tmdb.org/t/p/w342/2r9iKnlSYEk4daQadsXfcjHfIjQ.jpg"
+    },
+    {
+      "id": "tmdb329865",
+      "kind": "film",
+      "title": "Arrival",
+      "year": "2016",
+      "about": "Taking place after alien crafts land around the world, an expert linguist is recruited by the military to determine whether they come in peace or are a threat.",
+      "url": "https://www.themoviedb.org/movie/329865",
+      "image": "https://image.tmdb.org/t/p/w342/pEzNVQfdzYDzVK0XqxERIw2x2se.jpg"
+    },
+    {
+      "id": "tmdb335984",
+      "kind": "film",
+      "title": "Blade Runner 2049",
+      "year": "2017",
+      "about": "Thirty years after the events of the first film, a new blade runner, LAPD Officer K, unearths a long-buried secret that has the potential to plunge what's left of society into chaos. K's discovery leads him on a quest to find Rick Deckard, a former LAPD blade runner who has been missing for 30 years.",
+      "url": "https://www.themoviedb.org/movie/335984",
+      "image": "https://image.tmdb.org/t/p/w342/gajva2L0rPYkEWjzgFlBXCAVBE5.jpg"
+    },
+    {
+      "id": "tmdb13363",
+      "kind": "film",
+      "title": "The Man from Earth",
+      "year": "2007",
+      "about": "A departing professor gathers his closest colleagues for an intimate farewell, but the night takes an unexpected turn when he shares a stunning secret about his past. As the conversation unfolds, skepticism and curiosity collide, challenging everything they thought they knew about history, science, and belief.",
+      "url": "https://www.themoviedb.org/movie/13363",
+      "image": "https://image.tmdb.org/t/p/w342/V086R82gNgWrotaXZFO4JhdgB1.jpg"
+    },
+    {
+      "id": "tmdb264660",
+      "kind": "film",
+      "title": "Ex Machina",
+      "year": "2015",
+      "about": "Caleb, a coder at the world's largest internet company, wins a competition to spend a week at a private mountain retreat belonging to Nathan, the reclusive CEO of the company. But when Caleb arrives at the remote location he finds that he will have to participate in a strange and fascinating experiment in which he must interact with the world's first true artificial intelligence, housed in the bod",
+      "url": "https://www.themoviedb.org/movie/264660",
+      "image": "https://image.tmdb.org/t/p/w342/dmJW8IAKHKxFNiUnoDR7JfsK7Rp.jpg"
+    }
+  ],
+  "books": [
+    {
+      "id": "olOL2827199W",
+      "kind": "book",
+      "title": "Life of Pi",
+      "year": "2000",
+      "about": "by Yann Martel. Subjects: Shipwrecks, Castaways, Survival at Sea, Lifeboats, Ocean Travel, India, Zoos, Tigers",
+      "url": "https://openlibrary.org/works/OL2827199W",
+      "image": "https://covers.openlibrary.org/b/id/12840573-M.jpg"
+    },
+    {
+      "id": "olOL872724W",
+      "kind": "book",
+      "title": "Das Glasperlenspiel",
+      "year": "1943",
+      "about": "by Hermann Hesse. Subjects: Continental european fiction (fictional works by one author), Psychological games, Fiction, Enlightenment (Buddhism), Spiritual formation, Scholars, Fictional Works Publication Type, German fiction",
+      "url": "https://openlibrary.org/works/OL872724W",
+      "image": "https://covers.openlibrary.org/b/id/1017235-M.jpg"
+    },
+    {
+      "id": "olOL2430196W",
+      "kind": "book",
+      "title": "Pincher Martin",
+      "year": "1874",
+      "about": "by William Golding. Subjects: Survival, Fiction, Philosophical Fiction, Survivors, Castaways, Airplane crash survival, Fiction, general, English literature",
+      "url": "https://openlibrary.org/works/OL2430196W",
+      "image": "https://covers.openlibrary.org/b/id/7232688-M.jpg"
+    },
+    {
+      "id": "olOL873095W",
+      "kind": "book",
+      "title": "Knulp",
+      "year": "1900",
+      "about": "by Hermann Hesse. Subjects: Philosophical fiction, Fiction, German fiction, Vagabonds, Fiction, general, Germanic literature, German language, Readers",
+      "url": "https://openlibrary.org/works/OL873095W",
+      "image": "https://covers.openlibrary.org/b/id/977925-M.jpg"
+    },
+    {
+      "id": "olOL38409826W",
+      "kind": "book",
+      "title": "King Who Lives Everything",
+      "year": "2023",
+      "about": "by Robert Durec. Subjects: King, Fiction, Self-Improvement, Death, Death, fiction, Life, Insight, Meaning of Life",
+      "url": "https://openlibrary.org/works/OL38409826W",
+      "image": "https://covers.openlibrary.org/b/id/14642349-M.jpg"
+    },
+    {
+      "id": "olOL98115W",
+      "kind": "book",
+      "title": "Thus Spake Zarathustra A book for all and none",
+      "year": "1896",
+      "about": "by Friedrich Nietzsche. Subjects: Fiction, Philosophy, philosophical fiction",
+      "url": "https://openlibrary.org/works/OL98115W",
+      "image": "https://covers.openlibrary.org/b/id/756575-M.jpg"
+    },
+    {
+      "id": "olOL29439350W",
+      "kind": "book",
+      "title": "Picknick im Dunkeln",
+      "year": "2020",
+      "about": "by Markus Orths. Subjects: Life, Meaning of, Philosophical fiction, Fiction, humorous, general, Fiction",
+      "url": "https://openlibrary.org/works/OL29439350W",
+      "image": "https://covers.openlibrary.org/b/id/13007688-M.jpg"
+    },
+    {
+      "id": "olOL27803340W",
+      "kind": "book",
+      "title": "Fractions of the Soul",
+      "year": "2021",
+      "about": "by Anthony Adoré. Subjects: Philosophical fiction, Philosophy, Conduct of life, Love, Desire, Loneliness, Solitude, Mortality",
+      "url": "https://openlibrary.org/works/OL27803340W",
+      "image": "https://covers.openlibrary.org/b/id/15241017-M.jpg"
+    },
+    {
+      "id": "olOL44043811W",
+      "kind": "book",
+      "title": "Baskets",
+      "year": "2025",
+      "about": "by Ino Mbuk. Subjects: Philosophical Fiction, Fiction, visionary & metaphysical, object-ontology fiction, Symbolism in literature, Italo Calvino, Borges, Jorge Luis,, Schulz, Bruno,, Clarice Lispector",
+      "url": "https://openlibrary.org/works/OL44043811W",
+      "image": null
+    },
+    {
+      "id": "olOL46783614W",
+      "kind": "book",
+      "title": "7Hz Empire",
+      "year": "2026",
+      "about": "by CHAKRA. Subjects: Cyberpunk, Science fantasy, Dark fantasy, Philosophical fiction, Space opera, Mature fiction, Bilingual editions, 7Hz",
+      "url": "https://openlibrary.org/works/OL46783614W",
+      "image": "https://covers.openlibrary.org/b/id/15375949-M.jpg"
+    },
+    {
+      "id": "olOL46769886W",
+      "kind": "book",
+      "title": "7Hz",
+      "year": "2026",
+      "about": "by CHAKRA. Subjects: Cyberpunk, Science fantasy, Dark fantasy, Philosophical fiction, Dystopian fiction, Bilingual editions, 7Hz",
+      "url": "https://openlibrary.org/works/OL46769886W",
+      "image": "https://covers.openlibrary.org/b/id/15367599-M.jpg"
+    },
+    {
+      "id": "olOL31872941W",
+      "kind": "book",
+      "title": "Tysi︠a︡cha laĭkov zemnykh",
+      "year": "2022",
+      "about": "by Mikhail Kurtov. Subjects: Russian fiction, Russian Experimental fiction, Philosophical fiction",
+      "url": "https://openlibrary.org/works/OL31872941W",
+      "image": null
+    },
+    {
+      "id": "olOL45494070W",
+      "kind": "book",
+      "title": "The Shareholders - A Just Governing System",
+      "year": "2026",
+      "about": "by Ari of the Nile. Subjects: Philosophical fiction, Dialogue‑driven fiction, Contemporary philosophy, Political philosophy, Governance reform, Civil service reform, Justice and accountability, Whistleblower protection",
+      "url": "https://openlibrary.org/works/OL45494070W",
+      "image": "https://covers.openlibrary.org/b/id/15222394-M.jpg"
+    },
+    {
+      "id": "olOL45519975W",
+      "kind": "book",
+      "title": "Ubay",
+      "year": "2026",
+      "about": "by Ari of the Nile. Subjects: philosophical fiction, alien first contact, Crete novel, observer on Earth, empathy and logic, belonging and hope, literary science fiction, philosophical science fiction",
+      "url": "https://openlibrary.org/works/OL45519975W",
+      "image": "https://covers.openlibrary.org/b/id/15222935-M.jpg"
+    },
+    {
+      "id": "olOL42508682W",
+      "kind": "book",
+      "title": "King Who Lives Everything - AI Translation Case Study",
+      "year": "2023",
+      "about": "by Robert Durec. Subjects: Machine translation, Computational linguistics, Machine Translating, AI assisted translation, Literary translation -- Case studies, Open access books, Creative Commons licensed works, Natural language & machine translation",
+      "url": "https://openlibrary.org/works/OL42508682W",
+      "image": "https://covers.openlibrary.org/b/id/14858307-M.jpg"
+    },
+    {
+      "id": "olOL39105008W",
+      "kind": "book",
+      "title": "Mirabile iubiri",
+      "year": "2023",
+      "about": "by Dumitru Găleșanu. Subjects: Translations into Italian, Bilingual editions (Romanian–Italian), Semi autobiographical fiction, Identity and self formation, Bildungsroman, Epistolary novels, Letters in literature, Memoir novel",
+      "url": "https://openlibrary.org/works/OL39105008W",
+      "image": "https://covers.openlibrary.org/b/id/14657064-M.jpg"
+    },
+    {
+      "id": "olOL46093316W",
+      "kind": "book",
+      "title": "Who Put Me in Charge of the Universe?",
+      "year": "2026",
+      "about": "by Sonny Saggar. Subjects: Philosophical fiction, Belief and doubt, Uncertainty, Philosophy of life",
+      "url": "https://openlibrary.org/works/OL46093316W",
+      "image": null
+    },
+    {
+      "id": "olOL46168383W",
+      "kind": "book",
+      "title": "پشت این پنجره هیچ می‌بارد",
+      "year": "2026",
+      "about": "by مهرداد شبستری. Subjects: Philosophical Fiction, Psychological Fiction, Existentialism, Existential Fiction, Human Existence, Nothingness, Consciousness, Solitude",
+      "url": "https://openlibrary.org/works/OL46168383W",
+      "image": "https://covers.openlibrary.org/b/id/15272244-M.jpg"
+    },
+    {
+      "id": "olOL46406042W",
+      "kind": "book",
+      "title": "Litterae tenebrarum",
+      "year": "2026",
+      "about": "by Denys Spirin. Subjects: philosophical fiction, found manuscript, free will, encounter, other minds, name of God, demonology, occultism",
+      "url": "https://openlibrary.org/works/OL46406042W",
+      "image": "https://covers.openlibrary.org/b/id/15277189-M.jpg"
+    },
+    {
+      "id": "olOL44351009W",
+      "kind": "book",
+      "title": "WATCHER",
+      "year": "2025",
+      "about": "by Parth B.. Subjects: hyper-awareness, hypersensitivity, coherence, psychology, existentialism, neurodivergence, hypervigilance, philosophy of mind",
+      "url": "https://openlibrary.org/works/OL44351009W",
+      "image": "https://covers.openlibrary.org/b/id/15141099-M.jpg"
+    },
+    {
+      "id": "olOL45857562W",
+      "kind": "book",
+      "title": "YACHAY AMARU",
+      "year": "2026",
+      "about": "by Luis Ochoa Siguencia. Subjects: Andean philosophy, Andean worldview, Cañari culture, Indigenous knowledge, Cultural memory, Ancestral wisdom, Philosophical fiction, Ecuadorian literature",
+      "url": "https://openlibrary.org/works/OL45857562W",
+      "image": "https://covers.openlibrary.org/b/id/15243212-M.jpg"
+    },
+    {
+      "id": "olOL45906229W",
+      "kind": "book",
+      "title": "The Fragments",
+      "year": "2026",
+      "about": "by Hakan Altun. Subjects: Speculative fiction, Philosophical fiction, Consciousness, Memory, Identity, Free will, Determinism, Artificial intelligence",
+      "url": "https://openlibrary.org/works/OL45906229W",
+      "image": "https://covers.openlibrary.org/b/id/15247724-M.jpg"
+    },
+    {
+      "id": "olOL45626661W",
+      "kind": "book",
+      "title": "A Free Will Manifold",
+      "year": "2026",
+      "about": "by David Samuel Allen. Subjects: Fiction, Philosophical fiction, Speculative fiction, Free will, Determinism, Mathematics, Mathematicians, Libraries",
+      "url": "https://openlibrary.org/works/OL45626661W",
+      "image": "https://covers.openlibrary.org/b/id/15230830-M.jpg"
+    },
+    {
+      "id": "olOL45870431W",
+      "kind": "book",
+      "title": "La hospitalidad del mundo",
+      "year": "2026",
+      "about": "by Luis Ochoa Siguencia. Subjects: contemporary literature, philosophical fiction, literary narrative, hospitality, ethics of hospitality, care ethics, human relationships, human dignity",
+      "url": "https://openlibrary.org/works/OL45870431W",
+      "image": "https://covers.openlibrary.org/b/id/15244578-M.jpg"
+    },
+    {
+      "id": "olOL45870416W",
+      "kind": "book",
+      "title": "Aprender caminando",
+      "year": "2026",
+      "about": "by Luis Ochoa Siguencia. Subjects: Andean fable, Ecuadorian literature, Andean literature, literary fable, philosophical fiction, contemporary literature, Latin American literature, education",
+      "url": "https://openlibrary.org/works/OL45870416W",
+      "image": "https://covers.openlibrary.org/b/id/15244559-M.jpg"
+    },
+    {
+      "id": "olOL45870419W",
+      "kind": "book",
+      "title": "La joya del Inti",
+      "year": "2026",
+      "about": "by Luis Ochoa Siguencia. Subjects: Andean literature, Ecuadorian literature, Andean fable, literary fable, philosophical fiction, Latin American literature, cultural memory, ancestral memory",
+      "url": "https://openlibrary.org/works/OL45870419W",
+      "image": "https://covers.openlibrary.org/b/id/15244565-M.jpg"
+    },
+    {
+      "id": "olOL45870417W",
+      "kind": "book",
+      "title": "El pacto de la laguna",
+      "year": "2026",
+      "about": "by Luis Ochoa Siguencia. Subjects: Andean literature, Ecuadorian literature, Andean fable, literary fable, philosophical fiction, Latin American literature, cultural memory, oral tradition",
+      "url": "https://openlibrary.org/works/OL45870417W",
+      "image": "https://covers.openlibrary.org/b/id/15244561-M.jpg"
+    },
+    {
+      "id": "olOL45870443W",
+      "kind": "book",
+      "title": "El arte de esperar sin respuesta",
+      "year": "2026",
+      "about": "by Luis Ochoa Siguencia. Subjects: attention, care, patience, waiting, presence, silent care, caregiving, compassion",
+      "url": "https://openlibrary.org/works/OL45870443W",
+      "image": "https://covers.openlibrary.org/b/id/15244590-M.jpg"
+    },
+    {
+      "id": "olOL45870439W",
+      "kind": "book",
+      "title": "Sin garantía",
+      "year": "2026",
+      "about": "by Luis Ochoa Siguencia. Subjects: are ethics, care, invisible care, human relationships, vulnerability, uncertainty, everyday life, domestic life",
+      "url": "https://openlibrary.org/works/OL45870439W",
+      "image": "https://covers.openlibrary.org/b/id/15244586-M.jpg"
+    },
+    {
+      "id": "olOL45870446W",
+      "kind": "book",
+      "title": "Sin garantía",
+      "year": "2026",
+      "about": "by Luis Ochoa Siguencia. Subjects: care ethics, care, invisible care, human relationships, vulnerability, uncertainty, everyday life, domestic life",
+      "url": "https://openlibrary.org/works/OL45870446W",
+      "image": "https://covers.openlibrary.org/b/id/15244603-M.jpg"
+    },
+    {
+      "id": "olOL45697741W",
+      "kind": "book",
+      "title": "Progressing Backward... and Rising to the Bottom",
+      "year": "2026",
+      "about": "by . Subjects: symbolic fiction, philosophical fiction, loss, ambition, modern life, inner collapse, self reflection, Human behavior",
+      "url": "https://openlibrary.org/works/OL45697741W",
+      "image": "https://covers.openlibrary.org/b/id/15234649-M.jpg"
+    },
+    {
+      "id": "olOL45588970W",
+      "kind": "book",
+      "title": "Atlas",
+      "year": "2026",
+      "about": "by Mirosław Maik. Subjects: Atlas, Mirosław Maik, Miroslaw Maik, Polish literature, Polish book, ebook, PDF, EPUB",
+      "url": "https://openlibrary.org/works/OL45588970W",
+      "image": "https://covers.openlibrary.org/b/id/15228868-M.jpg"
+    },
+    {
+      "id": "olOL46013844W",
+      "kind": "book",
+      "title": "THE MEMORY EDITOR",
+      "year": "2026",
+      "about": "by Jonah Whitmore. Subjects: artificial memory, memory manipulation, psychology, philosophical fiction, psychological science fiction, science fiction, free will, human identity",
+      "url": "https://openlibrary.org/works/OL46013844W",
+      "image": "https://covers.openlibrary.org/b/id/15256581-M.jpg"
+    },
+    {
+      "id": "olOL46013852W",
+      "kind": "book",
+      "title": "THE FIRST ARCHIVE",
+      "year": "2026",
+      "about": "by Jonah Whitmore. Subjects: memory manipulation, artificial memory, psychology, science fiction, philosophical fiction, psychological science fiction, free will, archives",
+      "url": "https://openlibrary.org/works/OL46013852W",
+      "image": "https://covers.openlibrary.org/b/id/15256589-M.jpg"
+    },
+    {
+      "id": "olOL46013854W",
+      "kind": "book",
+      "title": "THE LAST ARCHIVE",
+      "year": "2026",
+      "about": "by Jonah Whitmore. Subjects: memory manipulation, artificial memory, psychology, science fiction, philosophical fiction, psychological science fiction, free will, archives",
+      "url": "https://openlibrary.org/works/OL46013854W",
+      "image": "https://covers.openlibrary.org/b/id/15256591-M.jpg"
+    },
+    {
+      "id": "olOL42825828W",
+      "kind": "book",
+      "title": "The Criminal Narratives",
+      "year": "2020",
+      "about": "by Melchior Weiss. Subjects: transgressive fiction, dark fiction, philosophical fiction, political fiction, existential fiction, libertinism, psychological horror, historical fiction",
+      "url": "https://openlibrary.org/works/OL42825828W",
+      "image": "https://covers.openlibrary.org/b/id/14856501-M.jpg"
+    },
+    {
+      "id": "olOL45106895W",
+      "kind": "book",
+      "title": "When We Met",
+      "year": "2026",
+      "about": "by Muneeb Tahir. Subjects: emotional fiction, grief and healing, summer romance, love and loss, psychological romance, character driven story, introspective fiction, quiet love",
+      "url": "https://openlibrary.org/works/OL45106895W",
+      "image": "https://covers.openlibrary.org/b/id/15207448-M.jpg"
+    },
+    {
+      "id": "olOL46013856W",
+      "kind": "book",
+      "title": "THE UNCHOSEN",
+      "year": "2026",
+      "about": "by Jonah Whitmore. Subjects: choice, free will, fate, philosophical fiction, science fiction, human choice, Psychological fiction, Consciousness",
+      "url": "https://openlibrary.org/works/OL46013856W",
+      "image": "https://covers.openlibrary.org/b/id/15256593-M.jpg"
+    },
+    {
+      "id": "olOL45038630W",
+      "kind": "book",
+      "title": "The Useless",
+      "year": "2026",
+      "about": "by . Subjects: dystopian fiction, science fiction, philosophical fiction, AI governance, surveillance, post-work society, automation, universal basic income",
+      "url": "https://openlibrary.org/works/OL45038630W",
+      "image": "https://covers.openlibrary.org/b/id/15200472-M.jpg"
+    },
+    {
+      "id": "olOL43443083W",
+      "kind": "book",
+      "title": "The Little Unicorn",
+      "year": "2025",
+      "about": "by Marcel Gerstel. Subjects: inner journey, emotional healing, magical realism, doubt, unicorn, philosophical fiction, visionary fiction, self-discovery",
+      "url": "https://openlibrary.org/works/OL43443083W",
+      "image": "https://covers.openlibrary.org/b/id/15089757-M.jpg"
+    }
+  ]
+}

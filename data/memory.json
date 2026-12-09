@@ -225,6 +225,211 @@
       "topics": [],
       "run_id": "dde81ddd",
       "date": "2026-12-09"
+    },
+    "8f283be08d": {
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "kind": "news",
+      "topics": [
+        "space"
+      ],
+      "run_id": "2b335f11",
+      "date": "2026-12-09"
+    },
+    "20245a4e49": {
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "kind": "news",
+      "topics": [
+        "ai",
+        "policy"
+      ],
+      "run_id": "2b335f11",
+      "date": "2026-12-09"
+    },
+    "4207a7e95a": {
+      "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+      "kind": "news",
+      "topics": [
+        "ai",
+        "funding"
+      ],
+      "run_id": "2b335f11",
+      "date": "2026-12-09"
+    },
+    "797e3e7eed": {
+      "title": "Skydance&#8217;s co-CEO thinks it could be as big as YouTube",
+      "kind": "news",
+      "topics": [
+        "other"
+      ],
+      "run_id": "2b335f11",
+      "date": "2026-12-09"
+    },
+    "472c88f986": {
+      "title": "2027 YC Application and Demo Day Dates",
+      "kind": "news",
+      "topics": [
+        "funding"
+      ],
+      "run_id": "2b335f11",
+      "date": "2026-12-09"
+    },
+    "73f5b63bf2": {
+      "title": "Exclusive: Ex-Meta Engineers Raise $6.5M To Help AI Keep Up with Changes At Work",
+      "kind": "news",
+      "topics": [
+        "ai",
+        "funding"
+      ],
+      "run_id": "2b335f11",
+      "date": "2026-12-09"
+    },
+    "8f307bf167": {
+      "title": "Crunchbase Predicts: What Startup Buyers Will Look For In 2027",
+      "kind": "news",
+      "topics": [
+        "ai"
+      ],
+      "run_id": "2b335f11",
+      "date": "2026-12-09"
+    },
+    "0a82e53479": {
+      "title": "If Your Startup Can’t Survive Your Week Off, You Built A Job, Not A Company",
+      "kind": "news",
+      "topics": [
+        "other"
+      ],
+      "run_id": "2b335f11",
+      "date": "2026-12-09"
+    },
+    "tmdb2649": {
+      "title": "The Game",
+      "kind": "film",
+      "topics": [],
+      "run_id": "2b335f11",
+      "date": "2026-12-09"
+    },
+    "tmdb1933": {
+      "title": "The Others",
+      "kind": "film",
+      "topics": [],
+      "run_id": "2b335f11",
+      "date": "2026-12-09"
+    },
+    "tmdb419430": {
+      "title": "Get Out",
+      "kind": "film",
+      "topics": [],
+      "run_id": "2b335f11",
+      "date": "2026-12-09"
+    },
+    "e94cbfe696": {
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "kind": "news",
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "run_id": "0c22dcb0",
+      "date": "2026-12-09"
+    },
+    "e7d39140df": {
+      "title": "Vevo is shutting down in 2027",
+      "kind": "news",
+      "topics": [
+        "other"
+      ],
+      "run_id": "0c22dcb0",
+      "date": "2026-12-09"
+    },
+    "0ddbb4ba87": {
+      "title": "Apple’s robot HomeView may launch next year",
+      "kind": "news",
+      "topics": [
+        "consumer"
+      ],
+      "run_id": "0c22dcb0",
+      "date": "2026-12-09"
+    },
+    "060f092dad": {
+      "title": "Making sense of Silicon Valley’s fears of broken web encryption",
+      "kind": "news",
+      "topics": [
+        "chips"
+      ],
+      "run_id": "0c22dcb0",
+      "date": "2026-12-09"
+    },
+    "c8b0cc0924": {
+      "title": "Europe’s Planet A looks beyond climate tech with new $215M fund",
+      "kind": "news",
+      "topics": [
+        "climate"
+      ],
+      "run_id": "0c22dcb0",
+      "date": "2026-12-09"
+    },
+    "ccad9fe2a5": {
+      "title": "Khosla Ventures files to raise more than $6B across three new funds",
+      "kind": "news",
+      "topics": [
+        "other"
+      ],
+      "run_id": "0c22dcb0",
+      "date": "2026-12-09"
+    },
+    "10b1c8b2da": {
+      "title": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
+      "kind": "news",
+      "topics": [
+        "ai",
+        "funding"
+      ],
+      "run_id": "0c22dcb0",
+      "date": "2026-12-09"
+    },
+    "07bf6b5916": {
+      "title": "Africa’s LoftyInc Capital closes $60M fund to back early-stage startups",
+      "kind": "news",
+      "topics": [
+        "other"
+      ],
+      "run_id": "0c22dcb0",
+      "date": "2026-12-09"
+    },
+    "tmdb491584": {
+      "title": "Burning",
+      "kind": "film",
+      "topics": [],
+      "run_id": "0c22dcb0",
+      "date": "2026-12-09"
+    },
+    "tmdb705996": {
+      "title": "Decision to Leave",
+      "kind": "film",
+      "topics": [],
+      "run_id": "0c22dcb0",
+      "date": "2026-12-09"
+    },
+    "tmdb493922": {
+      "title": "Hereditary",
+      "kind": "film",
+      "topics": [],
+      "run_id": "0c22dcb0",
+      "date": "2026-12-09"
+    },
+    "olOL468431W": {
+      "title": "The Great Gatsby",
+      "kind": "book",
+      "topics": [],
+      "run_id": "0c22dcb0",
+      "date": "2026-12-09"
+    },
+    "olOL8193406W": {
+      "title": "The Mayor of Casterbridge",
+      "kind": "book",
+      "topics": [],
+      "run_id": "0c22dcb0",
+      "date": "2026-12-09"
     }
   },
   "feedback": [
@@ -236,6 +441,18 @@
       "kind": "news",
       "topics": [
         "health"
+      ],
+      "rating": "up"
+    },
+    {
+      "date": "2026-12-09T06:19:09+00:00",
+      "run_id": "0c22dcb0",
+      "item_id": "e94cbfe696",
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "kind": "news",
+      "topics": [
+        "ai",
+        "security"
       ],
       "rating": "up"
     }

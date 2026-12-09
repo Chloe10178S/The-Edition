@@ -24,6 +24,8 @@ from edition.publish import to_pdf
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
 log = logging.getLogger("edition")
+# httpx logs every request URL, and Telegram URLs contain the bot token, so keep it quiet
+logging.getLogger("httpx").setLevel(logging.WARNING)
 settings = Settings()
 
 SECTION_NAMES = {"tech": "TECH", "startups": "STARTUPS & FUNDING", "culture": "CULTURE"}
@@ -90,9 +92,15 @@ async def send_edition(context, chat_id, edition):
     except Exception as e:
         log.warning("PDF failed, sending text instead: %s", e)
         return await send_edition_text(context, chat_id, edition)
-    with open(pdf, "rb") as f:
-        await context.bot.send_document(chat_id, f, filename=pdf.name,
-                                        caption=f"THE EDITION · {edition['date']} · Theme: {edition['theme']}")
+    try:
+        # a PDF upload can take longer than Telegram's 5 second default on a slow network
+        with open(pdf, "rb") as f:
+            await context.bot.send_document(chat_id, f, filename=pdf.name,
+                                            caption=f"THE EDITION · {edition['date']} · Theme: {edition['theme']}",
+                                            read_timeout=60, write_timeout=60)
+    except Exception as e:
+        log.warning("PDF upload failed, sending text instead: %s", e)
+        return await send_edition_text(context, chat_id, edition)
     await context.bot.send_message(chat_id, "Rate this week's stories. Your ratings shape next week's Edition.")
     for desk, items in edition["sections"].items():
         for item in items:

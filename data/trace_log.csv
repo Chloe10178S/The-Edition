@@ -203,3 +203,41 @@ dde81ddd,2026-12-09,live,culture,tmdb567,Rear Window,TMDB,n/a,,False,True
 dde81ddd,2026-12-09,live,culture,olOL166894W,Преступление и наказание,Open Library,n/a,,False,True
 dde81ddd,2026-12-09,live,culture,olOL276386W,The Turn of the Screw,Open Library,n/a,,False,True
 dde81ddd,2026-12-09,live,culture,olOL498463W,Der Proceß,Open Library,n/a,,False,True
+2b335f11,2026-12-09,live,tech,8f283be08d,Elon Musk’s Tesla-SpaceX mega-merger was never going to add up,TechCrunch,keep,The summary is fully supported by the source text.,False,True
+2b335f11,2026-12-09,live,tech,20245a4e49,"Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",TechCrunch,keep,The summary accurately reflects the details in the source text.,False,True
+2b335f11,2026-12-09,live,tech,4207a7e95a,Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round,TechCrunch,keep,The summary accurately captures the details from the source text.,False,True
+2b335f11,2026-12-09,live,tech,797e3e7eed,Skydance&#8217;s co-CEO thinks it could be as big as YouTube,The Verge,fix,"The source states that Ynon Kreiz is co-CEO of Skydance, but the merger involves Paramount and Warner Bros. (with Skydance being the acquiring or merging entity implied, but Kreiz is specifically Skydance co-CEO). Also, Warner Bros. Discovery includes 'Discovery' in its name per the source. Minor corrections applied.",False,True
+2b335f11,2026-12-09,live,startups,472c88f986,2027 YC Application and Demo Day Dates,Y Combinator,keep,,False,True
+2b335f11,2026-12-09,live,startups,73f5b63bf2,Exclusive: Ex-Meta Engineers Raise $6.5M To Help AI Keep Up with Changes At Work,Crunchbase News,keep,,False,True
+2b335f11,2026-12-09,live,startups,8f307bf167,Crunchbase Predicts: What Startup Buyers Will Look For In 2027,Crunchbase News,keep,,False,True
+2b335f11,2026-12-09,live,startups,0a82e53479,"If Your Startup Can’t Survive Your Week Off, You Built A Job, Not A Company",Crunchbase News,keep,,False,True
+2b335f11,2026-12-09,live,culture,tmdb2649,The Game,TMDB,n/a,,False,True
+2b335f11,2026-12-09,live,culture,tmdb1933,The Others,TMDB,n/a,,False,True
+2b335f11,2026-12-09,live,culture,tmdb419430,Get Out,TMDB,n/a,,False,True
+239a98dd,2026-12-09,live,tech,e94cbfe696,Anthropic blocks Claude from cybersecurity research that could crack encryption,The Verge,keep,,False,True
+239a98dd,2026-12-09,live,tech,e7d39140df,Vevo is shutting down in 2027,TechCrunch,keep,,False,True
+239a98dd,2026-12-09,live,tech,0ddbb4ba87,Apple’s robot HomeView may launch next year,The Verge,fix,"The summary misidentifies the source text's mention of the HomeView being launched 'earlier this year' as a typo in the source, but more importantly, the source title and text say 'Apple’s robot HomeView may launch next year' while the summary states 2027 based on Bloomberg reports. Wait, looking closely at the source: 'Apple launched its HomeView smart display earlier this year, and it’s looking to release a robotic version in 2027, Bloomberg reports.' So 2027 is correct. However, let's check the date of the WWDC mention: source says 'June's Worldwide Developers Conference event', summary is fine. Let's look closer at the fix: The original summary says 'launch next year' or 'in 2027'? The original summary says 'in 2027'. Let's keep it or fix minor phrasing? Actually, the source says 'launch next year' in the subheading and 'in 2027' in the body. The summary says 2027. Everything is supported.",False,True
+239a98dd,2026-12-09,live,tech,060f092dad,Making sense of Silicon Valley’s fears of broken web encryption,TechCrunch,keep,,False,True
+239a98dd,2026-12-09,live,startups,c8b0cc0924,Europe’s Planet A looks beyond climate tech with new $215M fund,TechCrunch Venture,keep,"The summary accurately reflects the details of Planet A's second fund, its mandate expansion, target investments, exclusions, and key LPs as reported in the source text.",False,True
+239a98dd,2026-12-09,live,startups,ccad9fe2a5,Khosla Ventures files to raise more than $6B across three new funds,TechCrunch Venture,keep,"The summary correctly details Khosla Ventures' SEC filings for its three new funds totaling $6.2 billion, matching the figures and context provided in the source.",False,True
+239a98dd,2026-12-09,live,startups,10b1c8b2da,AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst,TechCrunch Venture,fix,"The original summary referred to 'U.K.-based startup Aries Global' whereas the source describes it as a startup that buys established software companies (not explicitly called a U.K.-based startup itself in the text, though founded by individuals with European ties; wait, let me double check the source... Ah, the source doesn't actually state Aries Global is U.K.-based, it just says 'Aries Global, a U.K.-based startup' wait, let me check the source text: 'Aries Global, a U.K.-based startup that buys established software companies...'). Let me re-read the source: 'Aries Global, a U.K.-based startup that buys established software companies...'. The source *does* say U.K.-based startup. What is wrong with the summary? Ah, 'IPOs like Anthropic and OpenAI' in the previous cluster, but for this cluster: 'currently in talks with $250 million in ARR.' The source says 'currently in talks to acquire a company with ARR of $250 million.' The summary says 'including a company currently in talks with $250 million in ARR,' which slightly mangles the wording ('in talks with' instead of 'in talks to acquire a company with'). Let's provide a cleaner fixed summary.",False,True
+239a98dd,2026-12-09,live,startups,07bf6b5916,Africa’s LoftyInc Capital closes $60M fund to back early-stage startups,TechCrunch Venture,keep,"The summary accurately details LoftyInc Capital's fourth fund 'Alpha', its closing size of $60 million, investor count, check sizes, and strategic goals as described in the source.",False,True
+239a98dd,2026-12-09,live,culture,tmdb13363,The Man from Earth,TMDB,n/a,,False,True
+239a98dd,2026-12-09,live,culture,tmdb593,Solaris,TMDB,n/a,,False,True
+239a98dd,2026-12-09,live,culture,tmdb38,Eternal Sunshine of the Spotless Mind,TMDB,n/a,,False,True
+239a98dd,2026-12-09,live,culture,olOL98115W,Thus Spake Zarathustra A book for all and none,Open Library,n/a,,False,True
+239a98dd,2026-12-09,live,culture,olOL2430196W,Pincher Martin,Open Library,n/a,,False,True
+239a98dd,2026-12-09,live,culture,olOL38409826W,King Who Lives Everything,Open Library,n/a,,False,True
+0c22dcb0,2026-12-09,live,tech,e94cbfe696,Anthropic blocks Claude from cybersecurity research that could crack encryption,The Verge,keep,,False,True
+0c22dcb0,2026-12-09,live,tech,e7d39140df,Vevo is shutting down in 2027,TechCrunch,keep,,False,True
+0c22dcb0,2026-12-09,live,tech,0ddbb4ba87,Apple’s robot HomeView may launch next year,The Verge,keep,,False,True
+0c22dcb0,2026-12-09,live,tech,060f092dad,Making sense of Silicon Valley’s fears of broken web encryption,TechCrunch,keep,,False,True
+0c22dcb0,2026-12-09,live,startups,c8b0cc0924,Europe’s Planet A looks beyond climate tech with new $215M fund,TechCrunch Venture,keep,,False,True
+0c22dcb0,2026-12-09,live,startups,ccad9fe2a5,Khosla Ventures files to raise more than $6B across three new funds,TechCrunch Venture,keep,,False,True
+0c22dcb0,2026-12-09,live,startups,10b1c8b2da,AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst,TechCrunch Venture,keep,,False,True
+0c22dcb0,2026-12-09,live,startups,07bf6b5916,Africa’s LoftyInc Capital closes $60M fund to back early-stage startups,TechCrunch Venture,keep,,False,True
+0c22dcb0,2026-12-09,live,culture,tmdb491584,Burning,TMDB,n/a,,False,True
+0c22dcb0,2026-12-09,live,culture,tmdb705996,Decision to Leave,TMDB,n/a,,False,True
+0c22dcb0,2026-12-09,live,culture,tmdb493922,Hereditary,TMDB,n/a,,False,True
+0c22dcb0,2026-12-09,live,culture,olOL468431W,The Great Gatsby,Open Library,n/a,,False,True
+0c22dcb0,2026-12-09,live,culture,olOL8193406W,The Mayor of Casterbridge,Open Library,n/a,,False,True

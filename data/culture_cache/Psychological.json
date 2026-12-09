@@ -1,164 +1,184 @@
 {
   "films": [
     {
-      "id": "tmdb539",
+      "id": "tmdb529216",
       "kind": "film",
-      "title": "Psycho",
-      "year": "1960",
-      "about": "When larcenous real estate clerk Marion Crane goes on the lam with a wad of cash and hopes of starting a new life, she ends up at the notorious Bates Motel, where manager Norman Bates cares for his housebound mother.",
-      "url": "https://www.themoviedb.org/movie/539"
+      "title": "Mirage",
+      "year": "2018",
+      "about": "During a mysterious thunderstorm, Vera, a young mother, manages to save a life in danger, but her good deed causes a disturbing chain of unexpected consequences.",
+      "url": "https://www.themoviedb.org/movie/529216",
+      "image": "https://image.tmdb.org/t/p/w342/hmhYM1CNBhpWTYjUEZ4leQDmIYw.jpg"
     },
     {
-      "id": "tmdb807",
+      "id": "tmdb395834",
       "kind": "film",
-      "title": "Se7en",
-      "year": "1995",
-      "about": "Two homicide detectives are on a desperate hunt for a serial killer whose crimes are based on the \"seven deadly sins\" in this dark and haunting film that takes viewers from the tortured remains of one victim to the next. The seasoned Det. Somerset researches each sin in an effort to get inside the killer's mind, while his novice partner, Mills, scoffs at his efforts to unravel the case.",
-      "url": "https://www.themoviedb.org/movie/807"
-    },
-    {
-      "id": "tmdb567",
-      "kind": "film",
-      "title": "Rear Window",
-      "year": "1954",
-      "about": "A wheelchair-bound photographer spies on his neighbors from his apartment window and becomes convinced one of them has committed murder.",
-      "url": "https://www.themoviedb.org/movie/567"
-    },
-    {
-      "id": "tmdb670",
-      "kind": "film",
-      "title": "Oldboy",
-      "year": "2003",
-      "about": "With no clue how he came to be imprisoned, drugged and tortured for 15 years, a desperate man seeks revenge on his captors.",
-      "url": "https://www.themoviedb.org/movie/670"
-    },
-    {
-      "id": "tmdb11324",
-      "kind": "film",
-      "title": "Shutter Island",
-      "year": "2010",
-      "about": "World War II soldier-turned-U.S. Marshal Teddy Daniels investigates the disappearance of a patient from a hospital for the criminally insane, but his efforts are compromised by troubling visions and a mysterious doctor.",
-      "url": "https://www.themoviedb.org/movie/11324"
-    },
-    {
-      "id": "tmdb77",
-      "kind": "film",
-      "title": "Memento",
-      "year": "2000",
-      "about": "Leonard Shelby is tracking down the man who raped and murdered his wife. The difficulty of locating his wife's killer, however, is compounded by the fact that he suffers from a rare, untreatable form of short-term memory loss. Although he can recall details of life before his accident, Leonard cannot remember what happened fifteen minutes ago, where he's going, or why.",
-      "url": "https://www.themoviedb.org/movie/77"
-    },
-    {
-      "id": "tmdb426",
-      "kind": "film",
-      "title": "Vertigo",
-      "year": "1958",
-      "about": "A retired San Francisco detective suffering from acrophobia investigates the strange activities of an old friend's wife, all the while becoming dangerously obsessed with her.",
-      "url": "https://www.themoviedb.org/movie/426"
-    },
-    {
-      "id": "tmdb411088",
-      "kind": "film",
-      "title": "The Invisible Guest",
+      "title": "Wind River",
       "year": "2017",
-      "about": "Barcelona, Spain. Adrián Doria, a young and successful businessman accused of murder, meets one night with Virginia Goodman, an expert interrogation lawyer, in order to devise a defense strategy.",
-      "url": "https://www.themoviedb.org/movie/411088"
+      "about": "An FBI agent teams with the town's veteran game tracker to investigate a murder that occurred on a Native American reservation.",
+      "url": "https://www.themoviedb.org/movie/395834",
+      "image": "https://image.tmdb.org/t/p/w342/pySivdR845Hom4u4T2WNkJxe6Ad.jpg"
     },
     {
-      "id": "tmdb25376",
+      "id": "tmdb574",
       "kind": "film",
-      "title": "The Secret in Their Eyes",
-      "year": "2009",
-      "about": "Hoping to put to rest years of unease concerning a past case, retired criminal investigator Benjamín begins writing a novel based on the unsolved mystery of a newlywed’s rape and murder. With the help of a former colleague, judge Irene, he attempts to make sense of the past.",
-      "url": "https://www.themoviedb.org/movie/25376"
+      "title": "The Man Who Knew Too Much",
+      "year": "1956",
+      "about": "An American doctor and his wife, a former singing star, witness a murder while vacationing in Morocco, and are drawn into a twisting plot of international intrigue when their young son is kidnapped.",
+      "url": "https://www.themoviedb.org/movie/574",
+      "image": "https://image.tmdb.org/t/p/w342/gy8YBRjCQRIT9x9G9F5fpnFD4xw.jpg"
     },
     {
-      "id": "tmdb745",
+      "id": "tmdb65754",
       "kind": "film",
-      "title": "The Sixth Sense",
-      "year": "1999",
-      "about": "Following an unexpected tragedy, child psychologist Malcolm Crowe meets a nine year old boy named Cole Sear, who is hiding a dark secret.",
-      "url": "https://www.themoviedb.org/movie/745"
+      "title": "The Girl with the Dragon Tattoo",
+      "year": "2011",
+      "about": "Disgraced journalist Mikael Blomkvist investigates the disappearance of a weary patriarch's niece from 40 years ago. He is aided by the pierced, tattooed, punk computer hacker named Lisbeth Salander. As they work together in the investigation, Blomkvist and Salander uncover immense corruption beyond anything they have ever imagined.",
+      "url": "https://www.themoviedb.org/movie/65754",
+      "image": "https://image.tmdb.org/t/p/w342/8bokS83zGdhaXgN9tjidUKmAftW.jpg"
     },
     {
-      "id": "tmdb829",
+      "id": "tmdb491584",
       "kind": "film",
-      "title": "Chinatown",
-      "year": "1974",
-      "about": "Private eye Jake Gittes lives off of the murky moral climate of sunbaked, pre-World War II Southern California. Hired by a beautiful socialite to investigate her husband's extra-marital affair, Gittes is swept into a maelstrom of double dealings and deadly deceits, uncovering a web of personal and political scandals that come crashing together.",
-      "url": "https://www.themoviedb.org/movie/829"
+      "title": "Burning",
+      "year": "2018",
+      "about": "Deliveryman Jong-su is out on a job when he runs into Hae-mi, a girl who once lived in his neighborhood. She asks if he'd mind looking after her cat while she's away on a trip to Africa. On her return, she introduces to Jong-su an enigmatic young man named Ben, who she met during her trip. One day Ben tells Jong-su about his most unusual hobby.",
+      "url": "https://www.themoviedb.org/movie/491584",
+      "image": "https://image.tmdb.org/t/p/w342/kXiF80o74fE9gf3Utf9moAI7ar0.jpg"
     },
     {
-      "id": "tmdb1092",
+      "id": "tmdb11644",
       "kind": "film",
-      "title": "The Third Man",
-      "year": "1949",
-      "about": "In postwar Vienna, Austria, Holly Martins, a writer of pulp Westerns, arrives penniless as a guest of his childhood chum Harry Lime, only to learn he has died. Martins develops a conspiracy theory after learning of a \"third man\" present at the time of Harry's death, running into interference from British officer Major Calloway, and falling head-over-heels for Harry's grief-stricken lover, Anna.",
-      "url": "https://www.themoviedb.org/movie/1092"
+      "title": "Blow Out",
+      "year": "1981",
+      "about": "While recording sound effects for a slasher flick, Jack Terry stumbles upon a real-life horror: a car careening off a bridge and into a river. Jack jumps into the water and fishes out Sally from the car, but the other passenger is already dead — a governor intending to run for president. As Jack does some investigating of his tapes, and starts a perilous romance with Sally, he enters a tangled web",
+      "url": "https://www.themoviedb.org/movie/11644",
+      "image": "https://image.tmdb.org/t/p/w342/eaX40QqDv5uKeM8ZI9EAPN3yU87.jpg"
     },
     {
-      "id": "tmdb210577",
+      "id": "tmdb2252",
       "kind": "film",
-      "title": "Gone Girl",
+      "title": "Eastern Promises",
+      "year": "2007",
+      "about": "A Russian teenager living in London dies during childbirth but leaves clues in her diary that could tie her child to a rape involving a violent Russian mob family.",
+      "url": "https://www.themoviedb.org/movie/2252",
+      "image": "https://image.tmdb.org/t/p/w342/nLwv1pxRCRZucQaqs6oPkq7HH3K.jpg"
+    },
+    {
+      "id": "tmdb663260",
+      "kind": "film",
+      "title": "Black Box",
+      "year": "2021",
+      "about": "After being assigned to investigate the aftermath of a catastrophic plane crash, an NTSB black box analyst uncovers chilling audio anomalies that no one else seems willing to acknowledge. As he digs deeper for the truth, he provokes powerful forces determined to silence him before he exposes a shocking conspiracy.",
+      "url": "https://www.themoviedb.org/movie/663260",
+      "image": "https://image.tmdb.org/t/p/w342/gIYxQoxQC78kQBxIKCR41hheqwb.jpg"
+    },
+    {
+      "id": "tmdb423108",
+      "kind": "film",
+      "title": "The Conjuring: The Devil Made Me Do It",
+      "year": "2021",
+      "about": "Paranormal investigators Ed and Lorraine Warren encounter what would become one of the most sensational cases from their files. The fight for the soul of a young boy takes them beyond anything they'd ever seen before, to mark the first time in U.S. history that a murder suspect would claim demonic possession as a defense.",
+      "url": "https://www.themoviedb.org/movie/423108",
+      "image": "https://image.tmdb.org/t/p/w342/xbSuFiJbbBWCkyCCKIMfuDCA4yV.jpg"
+    },
+    {
+      "id": "tmdb705996",
+      "kind": "film",
+      "title": "Decision to Leave",
+      "year": "2022",
+      "about": "From a mountain peak in South Korea, a man plummets to his death. Did he jump, or was he pushed? When detective Hae-joon arrives on the scene, he begins to suspect the dead man’s wife Seo-rae. But as he digs deeper into the investigation, he finds himself trapped in a web of deception and desire.",
+      "url": "https://www.themoviedb.org/movie/705996",
+      "image": "https://image.tmdb.org/t/p/w342/zI8KZ4EdLUymWKX1YEkpZ0gtPUa.jpg"
+    },
+    {
+      "id": "tmdb45612",
+      "kind": "film",
+      "title": "Source Code",
+      "year": "2011",
+      "about": "When decorated soldier Captain Colter Stevens wakes up in the body of an unknown man, he discovers he's part of a mission to find the bomber of a Chicago commuter train.",
+      "url": "https://www.themoviedb.org/movie/45612",
+      "image": "https://image.tmdb.org/t/p/w342/nTr0lvAzeQmUjgSgDEHTJpnrxTz.jpg"
+    },
+    {
+      "id": "tmdb493922",
+      "kind": "film",
+      "title": "Hereditary",
+      "year": "2018",
+      "about": "When the matriarch of the Graham family passes away, her daughter begins to unravel cryptic and increasingly terrifying secrets about her ancestry.",
+      "url": "https://www.themoviedb.org/movie/493922",
+      "image": "https://image.tmdb.org/t/p/w342/4GFPuL14eXi66V96xBWY73Y9PfR.jpg"
+    },
+    {
+      "id": "tmdb399366",
+      "kind": "film",
+      "title": "Marrowbone",
+      "year": "2017",
+      "about": "A young man and his three younger siblings are plagued by a sinister presence in the sprawling manor in which they live.",
+      "url": "https://www.themoviedb.org/movie/399366",
+      "image": "https://image.tmdb.org/t/p/w342/iX77zMSqUv2Qt7ToEnN2mmEudEf.jpg"
+    },
+    {
+      "id": "tmdb381",
+      "kind": "film",
+      "title": "To Catch a Thief",
+      "year": "1955",
+      "about": "When a string of jewel robberies hits the French Riviera, suspicion falls on retired thief John “The Cat” Robie. To clear his name, he sets out to trap the copycat himself—entangling a wealthy widow and her beguiling daughter in a seductive game of pursuit, deception, and desire.",
+      "url": "https://www.themoviedb.org/movie/381",
+      "image": "https://image.tmdb.org/t/p/w342/cPy05z52PbFsAvfO5zbp0ebGhIj.jpg"
+    },
+    {
+      "id": "tmdb576845",
+      "kind": "film",
+      "title": "Last Night in Soho",
+      "year": "2021",
+      "about": "A young girl, passionate about fashion design, is mysteriously able to enter the 1960s where she encounters her idol, a dazzling wannabe singer. But 1960s London is not what it seems, and time seems to be falling apart with shady consequences.",
+      "url": "https://www.themoviedb.org/movie/576845",
+      "image": "https://image.tmdb.org/t/p/w342/n1ZRmjlk1BJTY7aASqACfPAaLn2.jpg"
+    },
+    {
+      "id": "tmdb10795",
+      "kind": "film",
+      "title": "Tell No One",
+      "year": "2006",
+      "about": "A man receives a mysterious email appearing to be from his wife, who was murdered years earlier. As he frantically tries to find out whether she's alive, he finds himself being implicated in her death.",
+      "url": "https://www.themoviedb.org/movie/10795",
+      "image": "https://image.tmdb.org/t/p/w342/fr2wEeO1H8dzx6EDfzYTRBIvZaE.jpg"
+    },
+    {
+      "id": "tmdb1368166",
+      "kind": "film",
+      "title": "The Housemaid",
+      "year": "2025",
+      "about": "Trying to escape her past, Millie Calloway accepts a job as a live-in housemaid for the wealthy Nina and Andrew Winchester. But what begins as a dream job quickly unravels into something far more dangerous—a sexy, seductive game of secrets, scandal, and power.",
+      "url": "https://www.themoviedb.org/movie/1368166",
+      "image": "https://image.tmdb.org/t/p/w342/cWsBscZzwu5brg9YjNkGewRUvJX.jpg"
+    },
+    {
+      "id": "tmdb812583",
+      "kind": "film",
+      "title": "Wake Up Dead Man: A Knives Out Mystery",
+      "year": "2025",
+      "about": "When young priest Jud Duplenticy is sent to assist charismatic firebrand Monsignor Jefferson Wicks, it’s clear that all is not well in the pews. After a sudden and seemingly impossible murder rocks the town, the lack of an obvious suspect prompts local police chief Geraldine Scott to join forces with renowned detective Benoit Blanc to unravel a mystery that defies all logic.",
+      "url": "https://www.themoviedb.org/movie/812583",
+      "image": "https://image.tmdb.org/t/p/w342/qCOGGi8JBVEZMc3DVby8rUivyXz.jpg"
+    },
+    {
+      "id": "tmdb51876",
+      "kind": "film",
+      "title": "Limitless",
+      "year": "2011",
+      "about": "The life of an unsuccessful writer is transformed by a top-secret 'smart drug' that allows him to use 100% of his brain and become a perfect version of himself. His enhanced abilities soon attract shadowy forces that threaten his new life.",
+      "url": "https://www.themoviedb.org/movie/51876",
+      "image": "https://image.tmdb.org/t/p/w342/r8anWUCVK7MZEolcfPrM9eFkRO4.jpg"
+    },
+    {
+      "id": "tmdb198663",
+      "kind": "film",
+      "title": "The Maze Runner",
       "year": "2014",
-      "about": "With his wife's disappearance having become the focus of an intense media circus, a man sees the spotlight turned on him when it's suspected that he may not be innocent.",
-      "url": "https://www.themoviedb.org/movie/210577"
-    },
-    {
-      "id": "tmdb223",
-      "kind": "film",
-      "title": "Rebecca",
-      "year": "1940",
-      "about": "Story of a young woman who marries a fascinating widower only to find out that she must live in the shadow of his former wife, Rebecca, who died mysteriously several years earlier. The young wife must come to grips with the terrible secret of her handsome, cold husband, Max De Winter. She must also deal with the jealous, obsessed Mrs. Danvers, the housekeeper, who will not accept her as the mistre",
-      "url": "https://www.themoviedb.org/movie/223"
-    },
-    {
-      "id": "tmdb379170",
-      "kind": "film",
-      "title": "Sherlock: The Abominable Bride",
-      "year": "2016",
-      "about": "Sherlock Holmes and Dr. Watson find themselves in 1890s London in this holiday special.",
-      "url": "https://www.themoviedb.org/movie/379170"
-    },
-    {
-      "id": "tmdb2118",
-      "kind": "film",
-      "title": "L.A. Confidential",
-      "year": "1997",
-      "about": "Three detectives in the corrupt and brutal L.A. police force of the 1950s use differing methods to uncover a conspiracy behind the shotgun slayings of the patrons at an all-night diner.",
-      "url": "https://www.themoviedb.org/movie/2118"
-    },
-    {
-      "id": "tmdb1018",
-      "kind": "film",
-      "title": "Mulholland Drive",
-      "year": "2001",
-      "about": "Blonde Betty Elms has only just arrived in Hollywood to become a movie star when she meets an enigmatic brunette with amnesia. Meanwhile, as the two set off to solve the second woman's identity, filmmaker Adam Kesher runs into ominous trouble while casting his latest project.",
-      "url": "https://www.themoviedb.org/movie/1018"
-    },
-    {
-      "id": "tmdb322",
-      "kind": "film",
-      "title": "Mystic River",
-      "year": "2003",
-      "about": "The lives of three men who were childhood friends are shattered when one of them suffers a family tragedy.",
-      "url": "https://www.themoviedb.org/movie/322"
-    },
-    {
-      "id": "tmdb20126",
-      "kind": "film",
-      "title": "Deep Red",
-      "year": "1975",
-      "about": "An English pianist living in Rome witnesses the brutal murder of his psychic neighbor. With the help of a tenacious young reporter, he tries to discover the killer using very unconventional methods. The two are soon drawn into a shocking web of dementia and violence.",
-      "url": "https://www.themoviedb.org/movie/20126"
-    },
-    {
-      "id": "tmdb963",
-      "kind": "film",
-      "title": "The Maltese Falcon",
-      "year": "1941",
-      "about": "A private detective takes on a case that involves him with three eccentric criminals, a beautiful liar, and their quest for a priceless statuette.",
-      "url": "https://www.themoviedb.org/movie/963"
+      "about": "A teenager with no memory of his past finds himself among a group of boys living in a walled enclosure surrounded by a massive, ever-changing maze. As he struggles to adapt to their rules and society, he begins to uncover clues that may lead to escape and the truth behind their confinement.",
+      "url": "https://www.themoviedb.org/movie/198663",
+      "image": "https://image.tmdb.org/t/p/w342/ode14q7WtDugFDp78fo9lCsmay9.jpg"
     }
   ],
   "books": [
@@ -168,7 +188,8 @@
       "title": "Wuthering Heights",
       "year": "1846",
       "about": "by Emily Brontë. Subjects: form:novel, genre:tragedy, genre:gothic, British and irish fiction (fictional works by one author), Children's fiction, Classic fiction, Classic Literature, Country homes",
-      "url": "https://openlibrary.org/works/OL21177W"
+      "url": "https://openlibrary.org/works/OL21177W",
+      "image": "https://covers.openlibrary.org/b/id/12818862-M.jpg"
     },
     {
       "id": "olOL455305W",
@@ -176,7 +197,8 @@
       "title": "The Scarlet Letter",
       "year": "1800",
       "about": "by Nathaniel Hawthorne. Subjects: Fiction, Puritans, Puritans in fiction, History, Adultery in fiction, Adultery, Illegitimate children, Illegitimate children in fiction",
-      "url": "https://openlibrary.org/works/OL455305W"
+      "url": "https://openlibrary.org/works/OL455305W",
+      "image": "https://covers.openlibrary.org/b/id/5654516-M.jpg"
     },
     {
       "id": "olOL85892W",
@@ -184,7 +206,8 @@
       "title": "Dracula",
       "year": "1897",
       "about": "by Bram Stoker. Subjects: English literature, Fiction, Horror, Horror stories, Horror tales, Monsters, Thriller, Vampires",
-      "url": "https://openlibrary.org/works/OL85892W"
+      "url": "https://openlibrary.org/works/OL85892W",
+      "image": "https://covers.openlibrary.org/b/id/12216503-M.jpg"
     },
     {
       "id": "olOL66544W",
@@ -192,7 +215,8 @@
       "title": "Persuasion",
       "year": "1789",
       "about": "by Jane Austen. Subjects: Fiction, Romance, Historical, Regency, Love stories, English, Moški in ženske, V leposlovju, Medosebni odnosi, Družbene razmere, Social life and customs, Rejection (Psychology)",
-      "url": "https://openlibrary.org/works/OL66544W"
+      "url": "https://openlibrary.org/works/OL66544W",
+      "image": "https://covers.openlibrary.org/b/id/12824691-M.jpg"
     },
     {
       "id": "olOL468431W",
@@ -200,7 +224,8 @@
       "title": "The Great Gatsby",
       "year": "1920",
       "about": "by F. Scott Fitzgerald. Subjects: Married people, fiction, American fiction (fictional works by one author), Fiction, psychological, Long island (n.y.), fiction, Fiction, Rich people, Mistresses, Married women",
-      "url": "https://openlibrary.org/works/OL468431W"
+      "url": "https://openlibrary.org/works/OL468431W",
+      "image": "https://covers.openlibrary.org/b/id/10590366-M.jpg"
     },
     {
       "id": "olOL166894W",
@@ -208,7 +233,8 @@
       "title": "Преступление и наказание",
       "year": "1866",
       "about": "by Fiódor Dostoievski. Subjects: English Translations, Russian literature, Novela psicológica, Fiction, Translations into Yiddish, Psychological fiction, German language, Murder",
-      "url": "https://openlibrary.org/works/OL166894W"
+      "url": "https://openlibrary.org/works/OL166894W",
+      "image": "https://covers.openlibrary.org/b/id/9411873-M.jpg"
     },
     {
       "id": "olOL102749W",
@@ -216,7 +242,8 @@
       "title": "Moby Dick",
       "year": "1851",
       "about": "by Herman Melville. Subjects: American Sea stories, Mentally ill, Whaling, Science Fiction & Fantasy, Whales, great_books_of_the_western_world, Translations into French, Literature",
-      "url": "https://openlibrary.org/works/OL102749W"
+      "url": "https://openlibrary.org/works/OL102749W",
+      "image": "https://covers.openlibrary.org/b/id/10544254-M.jpg"
     },
     {
       "id": "olOL498556W",
@@ -224,7 +251,8 @@
       "title": "Die Verwandlung",
       "year": "1915",
       "about": "by Franz Kafka. Subjects: Lectures et morceaux choisis, Fantastique, Nouvelles, Métamorphose, Romans, Famille, Metamorphosis, Die Verwandlung",
-      "url": "https://openlibrary.org/works/OL498556W"
+      "url": "https://openlibrary.org/works/OL498556W",
+      "image": "https://covers.openlibrary.org/b/id/12820198-M.jpg"
     },
     {
       "id": "olOL498463W",
@@ -232,7 +260,8 @@
       "title": "Der Proceß",
       "year": "1825",
       "about": "by Franz Kafka. Subjects: Fiction, Alegorical fiction, Manuscripts, Facsimiles, Trials, Ficción, Procesos criminales, Fiction, psychological",
-      "url": "https://openlibrary.org/works/OL498463W"
+      "url": "https://openlibrary.org/works/OL498463W",
+      "image": "https://covers.openlibrary.org/b/id/997423-M.jpg"
     },
     {
       "id": "olOL86343W",
@@ -240,7 +269,8 @@
       "title": "A Portrait of the Artist as a Young Man",
       "year": "1818",
       "about": "by James Joyce. Subjects: Fiction, Artists, Young men, Facsimiles, Manuscripts, English Manuscripts, Autobiographical fiction, Literature",
-      "url": "https://openlibrary.org/works/OL86343W"
+      "url": "https://openlibrary.org/works/OL86343W",
+      "image": "https://covers.openlibrary.org/b/id/9328410-M.jpg"
     },
     {
       "id": "olOL20938W",
@@ -248,7 +278,8 @@
       "title": "The Mill on the Floss",
       "year": "1800",
       "about": "by George Eliot, Rosalyn Landor. Subjects: Brothers and sisters, Women clergy, Infanticide, Open Library Staff Picks, Vendetta, Fiction, Water mills, Loss (Psychology)",
-      "url": "https://openlibrary.org/works/OL20938W"
+      "url": "https://openlibrary.org/works/OL20938W",
+      "image": "https://covers.openlibrary.org/b/id/8236884-M.jpg"
     },
     {
       "id": "olOL1168083W",
@@ -256,7 +287,8 @@
       "title": "1984",
       "year": "1949",
       "about": "by George Orwell. Subjects: futurology, censorship, surveillance, rebels, sting operations, historical negationism, memory holes, thoughtcrime",
-      "url": "https://openlibrary.org/works/OL1168083W"
+      "url": "https://openlibrary.org/works/OL1168083W",
+      "image": "https://covers.openlibrary.org/b/id/9267242-M.jpg"
     },
     {
       "id": "olOL64365W",
@@ -264,7 +296,8 @@
       "title": "Brave New World",
       "year": "1932",
       "about": "by Aldous Huxley. Subjects: Utopias, Brainwashing, Moral and ethical aspects of Science, Fiction, Science and state, Social problems, Passivity (Psychology), Culture",
-      "url": "https://openlibrary.org/works/OL64365W"
+      "url": "https://openlibrary.org/works/OL64365W",
+      "image": "https://covers.openlibrary.org/b/id/8231823-M.jpg"
     },
     {
       "id": "olOL8193406W",
@@ -272,7 +305,8 @@
       "title": "The Mayor of Casterbridge",
       "year": "1800",
       "about": "by Thomas Hardy. Subjects: British and irish fiction (fictional works by one author), Wessex (england), fiction, Fathers and daughters, fiction, Long Now Manual for Civilization, Fiction, psychological, Psychological fiction, Fathers and daughters -- Fiction, Men -- England -- Fiction",
-      "url": "https://openlibrary.org/works/OL8193406W"
+      "url": "https://openlibrary.org/works/OL8193406W",
+      "image": "https://covers.openlibrary.org/b/id/1260617-M.jpg"
     },
     {
       "id": "olOL86318W",
@@ -280,7 +314,8 @@
       "title": "Ulysses",
       "year": "1914",
       "about": "by James Joyce. Subjects: Married people, Male friendship, Fiction, Historical Fiction, Psychological fiction, Alienation (Social psychology), Textual Criticism, Molly Bloom (Fictitious character)",
-      "url": "https://openlibrary.org/works/OL86318W"
+      "url": "https://openlibrary.org/works/OL86318W",
+      "image": "https://covers.openlibrary.org/b/id/13136548-M.jpg"
     },
     {
       "id": "olOL85875W",
@@ -288,7 +323,8 @@
       "title": "Bram Stoker's Dracula omnibus",
       "year": "1897",
       "about": "by Bram Stoker, Mary Shelley. Subjects: Fiction, horror, Children: Grades 3-4, Dracula, count (fictitious character), fiction, Frankenstein (fictitious character), fiction, Physicians, fiction, Jekyll, doctor (fictitious character), fiction, Vampires, fiction, FICTION / Classics",
-      "url": "https://openlibrary.org/works/OL85875W"
+      "url": "https://openlibrary.org/works/OL85875W",
+      "image": "https://covers.openlibrary.org/b/id/8028797-M.jpg"
     },
     {
       "id": "olOL455512W",
@@ -296,7 +332,8 @@
       "title": "The Blithedale Romance",
       "year": "1852",
       "about": "by Nathaniel Hawthorne. Subjects: Fiction, Communal living, Farm life, Collective farms, History, Utopias, Sources, Collective settlements",
-      "url": "https://openlibrary.org/works/OL455512W"
+      "url": "https://openlibrary.org/works/OL455512W",
+      "image": "https://covers.openlibrary.org/b/id/8245179-M.jpg"
     },
     {
       "id": "olOL52266W",
@@ -304,7 +341,8 @@
       "title": "The Invisible Man",
       "year": "",
       "about": "by H. G. Wells. Subjects: Ciencia-ficción, Classic Literature, Fiction, Mentally ill, Science Fiction & Fantasy, Science fiction, Scientists, English Science fiction",
-      "url": "https://openlibrary.org/works/OL52266W"
+      "url": "https://openlibrary.org/works/OL52266W",
+      "image": "https://covers.openlibrary.org/b/id/6419199-M.jpg"
     },
     {
       "id": "olOL276386W",
@@ -312,7 +350,8 @@
       "title": "The Turn of the Screw",
       "year": "1898",
       "about": "by Henry James. Subjects: Governesses, fiction, Children, fiction, Fiction, ghost, Fiction, fantasy, Social conditions, James, Henry , Ps2116 .t8 2010, 813.4, Fiction, Readers, Ghost stories",
-      "url": "https://openlibrary.org/works/OL276386W"
+      "url": "https://openlibrary.org/works/OL276386W",
+      "image": "https://covers.openlibrary.org/b/id/181493-M.jpg"
     },
     {
       "id": "olOL38663W",
@@ -320,7 +359,8 @@
       "title": "Heart of Darkness",
       "year": "1899",
       "about": "by Joseph Conrad. Subjects: form:novella, genre:historical fiction, Fiction, Romance, Degeneration, Literature, Description and travel, Diaries",
-      "url": "https://openlibrary.org/works/OL38663W"
+      "url": "https://openlibrary.org/works/OL38663W",
+      "image": "https://covers.openlibrary.org/b/id/12307847-M.jpg"
     },
     {
       "id": "olOL38684W",
@@ -328,7 +368,8 @@
       "title": "Lord Jim",
       "year": "1899",
       "about": "by Joseph Conrad. Subjects: Fiction, British, Officers, Merchant marine, Atonement, Cowardice, Fiction in English, Travel",
-      "url": "https://openlibrary.org/works/OL38684W"
+      "url": "https://openlibrary.org/works/OL38684W",
+      "image": "https://covers.openlibrary.org/b/id/8236295-M.jpg"
     },
     {
       "id": "olOL39396W",
@@ -336,7 +377,8 @@
       "title": "To the Lighthouse",
       "year": "1927",
       "about": "by Virginia Woolf. Subjects: Fiction, Married people, Death, Mothers, Summer resorts, Loss (Psychology), English, Lighthouses",
-      "url": "https://openlibrary.org/works/OL39396W"
+      "url": "https://openlibrary.org/works/OL39396W",
+      "image": "https://covers.openlibrary.org/b/id/8231846-M.jpg"
     },
     {
       "id": "olOL1095403W",
@@ -344,7 +386,8 @@
       "title": "Villette, a novel",
       "year": "1853",
       "about": "by Charlotte Brontë. Subjects: Fiction, Women teachers, Separation (Psychology), British, British and irish fiction (fictional works by one author), Belgium, fiction, Man-woman relationships, fiction, Teachers, fiction",
-      "url": "https://openlibrary.org/works/OL1095403W"
+      "url": "https://openlibrary.org/works/OL1095403W",
+      "image": "https://covers.openlibrary.org/b/id/5737854-M.jpg"
     },
     {
       "id": "olOL468362W",
@@ -352,7 +395,8 @@
       "title": "The Beautiful and Damned",
       "year": "1920",
       "about": "by F. Scott Fitzgerald. Subjects: Fiction, Inheritance and succession, fiction, Married people, fiction, Family life, fiction, Socialites, fiction, Young men, fiction, Alcoholics, fiction, Facsimiles",
-      "url": "https://openlibrary.org/works/OL468362W"
+      "url": "https://openlibrary.org/works/OL468362W",
+      "image": "https://covers.openlibrary.org/b/id/7152019-M.jpg"
     },
     {
       "id": "olOL39349W",
@@ -360,7 +404,8 @@
       "title": "Mrs. Dalloway",
       "year": "1925",
       "about": "by Virginia Woolf. Subjects: Fiction, Married women, Married women in fiction, Regret, Suicide victims in fiction, Middle-aged women, First loves, Parties in fiction",
-      "url": "https://openlibrary.org/works/OL39349W"
+      "url": "https://openlibrary.org/works/OL39349W",
+      "image": "https://covers.openlibrary.org/b/id/6397580-M.jpg"
     },
     {
       "id": "olOL51148W",
@@ -368,7 +413,8 @@
       "title": "Babbitt",
       "year": "1922",
       "about": "by Sinclair Lewis. Subjects: Fiction, Businessmen, Middle-aged men, Conformity, Classic Literature, Real estate agents, City and town life, Businesspeople",
-      "url": "https://openlibrary.org/works/OL51148W"
+      "url": "https://openlibrary.org/works/OL51148W",
+      "image": "https://covers.openlibrary.org/b/id/6376827-M.jpg"
     },
     {
       "id": "olOL276365W",
@@ -376,7 +422,8 @@
       "title": "The Portrait of a Lady",
       "year": "1881",
       "about": "by Henry James. Subjects: Social life and customs, Manners and customs, Fiction, Fathers and daughters, fiction, Italy, fiction, Man-woman relationships, fiction, Married people, fiction, Archer, isabel (fictitious character), fiction",
-      "url": "https://openlibrary.org/works/OL276365W"
+      "url": "https://openlibrary.org/works/OL276365W",
+      "image": "https://covers.openlibrary.org/b/id/3352367-M.jpg"
     },
     {
       "id": "olOL166923W",
@@ -384,7 +431,8 @@
       "title": "Игрокъ",
       "year": "1866",
       "about": "by Fiódor Dostoievski. Subjects: Translations into English, Continental european fiction (fictional works by one author), Gamblers, Fiction, Compulsive gamblers, Fiction, action & adventure, Fiction, general, Germany, fiction",
-      "url": "https://openlibrary.org/works/OL166923W"
+      "url": "https://openlibrary.org/works/OL166923W",
+      "image": "https://covers.openlibrary.org/b/id/3293339-M.jpg"
     },
     {
       "id": "olOL505740W",
@@ -392,7 +440,8 @@
       "title": "The moon and sixpence",
       "year": "1919",
       "about": "by William Somerset Maugham. Subjects: British and irish fiction (fictional works by one author), Fiction, psychological, Tahiti, fiction, Artists, fiction, American fiction, Classic Literature, England in fiction, Fiction",
-      "url": "https://openlibrary.org/works/OL505740W"
+      "url": "https://openlibrary.org/works/OL505740W",
+      "image": "https://covers.openlibrary.org/b/id/314604-M.jpg"
     },
     {
       "id": "olOL44990W",
@@ -400,7 +449,8 @@
       "title": "The Woodlanders",
       "year": "1800",
       "about": "by Thomas Hardy. Subjects: Fiction, Forests and forestry, Arranged marriage, Triangles (Interpersonal relations), Social classes, Social life and customs, Classic Literature, Drama",
-      "url": "https://openlibrary.org/works/OL44990W"
+      "url": "https://openlibrary.org/works/OL44990W",
+      "image": "https://covers.openlibrary.org/b/id/8243078-M.jpg"
     },
     {
       "id": "olOL24156W",
@@ -408,7 +458,8 @@
       "title": "The Strange Case of Dr. Jekyll and Mr. Hyde",
       "year": "1875",
       "about": "by Robert Louis Stevenson. Subjects: Fiction, Physicians, Physicians in fiction, Multiple personality in fiction, Multiple personality, Self-experimentation in medicine in fiction, Self-experimentation in medicine, Ficción",
-      "url": "https://openlibrary.org/works/OL24156W"
+      "url": "https://openlibrary.org/works/OL24156W",
+      "image": "https://covers.openlibrary.org/b/id/295773-M.jpg"
     },
     {
       "id": "olOL100237W",
@@ -416,7 +467,8 @@
       "title": "The Financier",
       "year": "1912",
       "about": "by Theodore Dreiser. Subjects: Classics, literature, Capitalists and financiers, Fiction, Psychological fiction, Trilogy of Desire, Fiction, psychological, American fiction (fictional works by one author)",
-      "url": "https://openlibrary.org/works/OL100237W"
+      "url": "https://openlibrary.org/works/OL100237W",
+      "image": "https://covers.openlibrary.org/b/id/8293120-M.jpg"
     },
     {
       "id": "olOL65430W",
@@ -424,7 +476,8 @@
       "title": "The Awakening",
       "year": "1899",
       "about": "by Kate Chopin. Subjects: Adultery, American literature, Classic Literature, Criticism and interpretation, Fiction, History, Interpersonal attraction, Interpersonal relations",
-      "url": "https://openlibrary.org/works/OL65430W"
+      "url": "https://openlibrary.org/works/OL65430W",
+      "image": "https://covers.openlibrary.org/b/id/8750241-M.jpg"
     },
     {
       "id": "olOL468485W",
@@ -432,7 +485,8 @@
       "title": "Tender is the Night",
       "year": "1933",
       "about": "by F. Scott Fitzgerald. Subjects: Fiction, Psychiatrists, Wealth, Moral and ethical aspects of Wealth, Facsimiles, American Manuscripts, Manuscripts, Moral and ethical aspects",
-      "url": "https://openlibrary.org/works/OL468485W"
+      "url": "https://openlibrary.org/works/OL468485W",
+      "image": "https://covers.openlibrary.org/b/id/6984433-M.jpg"
     },
     {
       "id": "olOL39329W",
@@ -440,7 +494,8 @@
       "title": "Jacob's Room",
       "year": "1922",
       "about": "by Virginia Woolf. Subjects: Fiction, Young men, World War, 1914-1918, Classic Literature, World War (1914-1918) fast (OCoLC)fst01180746, English fiction, British and irish fiction (fictional works by one author), England, fiction",
-      "url": "https://openlibrary.org/works/OL39329W"
+      "url": "https://openlibrary.org/works/OL39329W",
+      "image": "https://covers.openlibrary.org/b/id/2894970-M.jpg"
     },
     {
       "id": "olOL731737W",
@@ -448,7 +503,8 @@
       "title": "Anthem",
       "year": "1936",
       "about": "by Ayn Rand. Subjects: Fiction, Individuality, Time travel in fiction, Individuality in fiction, collectivism, Time travel, Psychology, Men",
-      "url": "https://openlibrary.org/works/OL731737W"
+      "url": "https://openlibrary.org/works/OL731737W",
+      "image": "https://covers.openlibrary.org/b/id/802982-M.jpg"
     },
     {
       "id": "olOL23204W",
@@ -456,7 +512,8 @@
       "title": "Of Mice and Men",
       "year": "1937",
       "about": "by John Steinbeck. Subjects: contemporary fiction, Labor Trilogy, Male friendship, Goal (Psychology), western stories, Fiction, Vida ranchera, Men",
-      "url": "https://openlibrary.org/works/OL23204W"
+      "url": "https://openlibrary.org/works/OL23204W",
+      "image": "https://covers.openlibrary.org/b/id/14319003-M.jpg"
     },
     {
       "id": "olOL240077W",
@@ -464,7 +521,8 @@
       "title": "The Private Memoirs and Confessions of A Justified Sinner (With A Detail of Curious Traditionary Facts, And Other Evidence, By The Editor)",
       "year": "1824",
       "about": "by James Hogg. Subjects: fiction, Scottish fiction, Murderers, Classics, Psychological, Criminals, fiction, Scotland, fiction, Fiction, psychological",
-      "url": "https://openlibrary.org/works/OL240077W"
+      "url": "https://openlibrary.org/works/OL240077W",
+      "image": "https://covers.openlibrary.org/b/id/2898574-M.jpg"
     },
     {
       "id": "olOL1230715W",
@@ -472,7 +530,8 @@
       "title": "La Peste",
       "year": "1942",
       "about": "by Albert Camus. Subjects: Fiction, Plague, Plague in literature, Epidemics, Peste bubónica, FICTION / Classics, FICTION / Psychological, FICTION / Literary",
-      "url": "https://openlibrary.org/works/OL1230715W"
+      "url": "https://openlibrary.org/works/OL1230715W",
+      "image": "https://covers.openlibrary.org/b/id/13151272-M.jpg"
     },
     {
       "id": "olOL1940374W",
@@ -480,7 +539,8 @@
       "title": "Trilby",
       "year": "1894",
       "about": "by George du Maurier. Subjects: Fiction, Artists' models, Women singers in fiction, Artists' models in fiction, Artists in fiction, Women singers, Artists, Hypnotists",
-      "url": "https://openlibrary.org/works/OL1940374W"
+      "url": "https://openlibrary.org/works/OL1940374W",
+      "image": "https://covers.openlibrary.org/b/id/13112944-M.jpg"
     }
   ]
 }
