@@ -1,0 +1,5 @@
+| Case | Type | Expected | Actual | Result | Run |
+|---|---|---|---|---|---|
+| C1 Normal tech week | normal | 4 Tech stories, each with a working link and a summary the article supports (judge score 2) | 4 stories; links ok=True; judge scores=[2, 2, 2, 2] (8f30b9fc) | PASS | d675c32f |
+| C5 Story delivered last week | edge | Northwind story not shown again | Northwind delivered: [] | PASS | c76accfe |
+| C6 Feedback changes ranking | edge | No crypto stories in the 4; at least one chips story delivered | crypto: []; chips: ['Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up', 'Halvorsen opens new chip packaging plant in Arizona', "Ferrite's low-power AI chip for phones runs models on-device", 'Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true'] | PASS | 2b3f1d3f |

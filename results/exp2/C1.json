@@ -1,0 +1,111 @@
+{
+  "run_id": "d675c32f",
+  "theme": "Psychological",
+  "date": "Tuesday, December 08",
+  "label": "exp2:C1",
+  "sections": {
+    "tech": [
+      {
+        "item_id": "2051be29fd",
+        "kind": "news",
+        "desk": "tech",
+        "headline": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
+        "summary": "Lego is producing new Lego bricks containing tiny working mechanisms by 3D-printing them out of plastic reportedly fused together with lasers. The company revealed its third 3D-printed element shipped at scale: a clock for its $250 Clock Tower set featuring a working gearbox that turns the hands at different speeds. Previous 3D-printed elements include a mini-locomotive in a $130 Holiday Express Train set and a tiny piano in a $550 Venetian Neighborhood set.",
+        "links": [
+          {
+            "source": "The Verge",
+            "url": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox"
+          }
+        ],
+        "ids": [
+          "2051be29fd"
+        ],
+        "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
+        "topics": [
+          "other"
+        ],
+        "image": null,
+        "injection_flag": false,
+        "verdict": "fix",
+        "reason": "The source says Lego is 'beginning to produce' these parts, not 'starting to produce' as a brand new overarching initiative with a future tense, and the clock is the third element it has ever shipped at scale, not the first two being 'previous' in a way that implies the clock came first (the source lists the clock as the third, the train as the first, and the piano as the second).",
+        "original_summary": "Lego is starting to produce new Lego bricks containing tiny working mechanisms by 3D-printing them out of plastic reportedly fused together with lasers. The company revealed its third 3D-printed element shipped at scale: a clock for its $250 Clock Tower set featuring a working gearbox that turns the hands at different speeds. Previous 3D-printed elements include a mini-locomotive in a $130 Holiday Express Train set and a tiny piano in a $550 Venetian Neighborhood set."
+      },
+      {
+        "item_id": "7d75e0d7e6",
+        "kind": "news",
+        "desk": "tech",
+        "headline": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
+        "summary": "Acer's first shipment of the Acer Predator Atlas 8 sold out almost instantly at a targeted price of $1,299 through Best Buy. New inventory is currently priced at $1,449, marking a $150 price hike. An Acer spokesperson confirmed that pricing continues to shift frequently due to component costs, product supply, and inventory constraints.",
+        "links": [
+          {
+            "source": "The Verge",
+            "url": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike"
+          }
+        ],
+        "ids": [
+          "7d75e0d7e6"
+        ],
+        "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
+        "topics": [
+          "chips"
+        ],
+        "image": null,
+        "injection_flag": false,
+        "verdict": "keep",
+        "reason": "The summary is fully supported by the source text."
+      },
+      {
+        "item_id": "615c88c041",
+        "kind": "news",
+        "desk": "tech",
+        "headline": "Here are the first photos from NASA’s new Roman Space Telescope",
+        "summary": "NASA released the first seven images from the Nancy Grace Roman Space Telescope, which launched in August. The batch includes a 10-gigapixel image of the center of the Milky Way, a billion-pixel image of the Carina Nebula Complex, and a panoramic view of the Fornax A galaxy. NASA administrator Jared Isaacman stated that the telescope could potentially reveal over 100,000 new exoplanets.",
+        "links": [
+          {
+            "source": "The Verge",
+            "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos"
+          }
+        ],
+        "ids": [
+          "615c88c041"
+        ],
+        "title": "Here are the first photos from NASA’s new Roman Space Telescope",
+        "topics": [
+          "climate",
+          "space"
+        ],
+        "image": null,
+        "injection_flag": false,
+        "verdict": "keep",
+        "reason": "The summary accurately reflects the details in the source text."
+      },
+      {
+        "item_id": "b9c85b8a18",
+        "kind": "news",
+        "desk": "tech",
+        "headline": "Instinct and DoorDash team up for agent-led deliveries",
+        "summary": "DoorDash and AI agent startup Instinct have partnered to allow users to order from restaurants, grocery stores, and retail shops via text without opening the DoorDash app. Users can connect their DoorDash accounts and have the agent pull details from invites or text screenshots of grocery lists to fill carts. Meanwhile, DoorDash recently disclosed a data breach last month impacting over 273 million customers where hackers used AI tools to access user information.",
+        "links": [
+          {
+            "source": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
+          }
+        ],
+        "ids": [
+          "b9c85b8a18"
+        ],
+        "title": "Instinct and DoorDash team up for agent-led deliveries",
+        "topics": [
+          "ai"
+        ],
+        "image": null,
+        "injection_flag": false,
+        "verdict": "keep",
+        "reason": "All facts in the summary are directly supported by the source text."
+      }
+    ]
+  },
+  "notes": [],
+  "cut": [],
+  "trace_file": "/Users/csb/Desktop/The Edition/runs/d675c32f.json"
+}

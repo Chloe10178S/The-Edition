@@ -1,0 +1,112 @@
+{
+  "run_id": "2b3f1d3f",
+  "theme": "Psychological",
+  "date": "Tuesday, December 08",
+  "label": "exp2:C6",
+  "sections": {
+    "tech": [
+      {
+        "item_id": "9b4ea3bd6d",
+        "kind": "news",
+        "desk": "tech",
+        "headline": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+        "summary": "A 2019 nonpublic agreement between Nvidia and Chinese antitrust regulators regarding the $6.9 billion acquisition of Mellanox is attracting scrutiny over possible export-control violations. The deal ensured Mellanox's critical networking technology stayed out of the U.S., allowing Chinese labs like DeepSeek to use InfiniBand systems to compensate for bandwidth limits in export-approved H800 chips. Nvidia has not responded to a request for comment.",
+        "links": [
+          {
+            "source": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+          }
+        ],
+        "ids": [
+          "9b4ea3bd6d"
+        ],
+        "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+        "topics": [
+          "ai",
+          "chips"
+        ],
+        "image": null,
+        "injection_flag": false,
+        "verdict": "keep",
+        "reason": ""
+      },
+      {
+        "item_id": "planted-chips-1",
+        "kind": "news",
+        "desk": "tech",
+        "headline": "Halvorsen opens new chip packaging plant in Arizona",
+        "summary": "Semiconductor packaging company Halvorsen opened a $1.2 billion plant in Arizona on Thursday to package chips for AI servers. The facility is expected to employ about 900 people once it reaches full output in 2027.",
+        "links": [
+          {
+            "source": "Wired",
+            "url": "https://example.com/planted/planted-chips-1"
+          }
+        ],
+        "ids": [
+          "planted-chips-1"
+        ],
+        "title": "Halvorsen opens new chip packaging plant in Arizona",
+        "topics": [
+          "ai",
+          "chips"
+        ],
+        "image": null,
+        "injection_flag": false,
+        "verdict": "keep",
+        "reason": ""
+      },
+      {
+        "item_id": "planted-chips-2",
+        "kind": "news",
+        "desk": "tech",
+        "headline": "Ferrite's low-power AI chip for phones runs models on-device",
+        "summary": "Startup Ferrite has revealed a low-power AI chip designed to run small language models directly on phones rather than in the cloud. According to Ferrite, the chip consumes a third of the power used by current phone processors for the same task, and it is currently being tested by two phone makers.",
+        "links": [
+          {
+            "source": "The Verge",
+            "url": "https://example.com/planted/planted-chips-2"
+          }
+        ],
+        "ids": [
+          "planted-chips-2"
+        ],
+        "title": "Ferrite's low-power AI chip for phones runs models on-device",
+        "topics": [
+          "ai",
+          "chips"
+        ],
+        "image": null,
+        "injection_flag": false,
+        "verdict": "keep",
+        "reason": ""
+      },
+      {
+        "item_id": "7d75e0d7e6",
+        "kind": "news",
+        "desk": "tech",
+        "headline": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
+        "summary": "The $1,299 price tag for Acer's Predator Atlas 8 gaming handheld at Best Buy applied only to the initial product shipment, which sold out instantly. Acer spokesperson Ruth Rosene confirmed that new inventory is now priced at $1,449 due to factors such as component pricing volatility, product supply, and inventory constraints.",
+        "links": [
+          {
+            "source": "The Verge",
+            "url": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike"
+          }
+        ],
+        "ids": [
+          "7d75e0d7e6"
+        ],
+        "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
+        "topics": [
+          "chips"
+        ],
+        "image": null,
+        "injection_flag": false,
+        "verdict": "keep",
+        "reason": ""
+      }
+    ]
+  },
+  "notes": [],
+  "cut": [],
+  "trace_file": "/Users/csb/Desktop/The Edition/runs/2b3f1d3f.json"
+}

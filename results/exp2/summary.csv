@@ -1,0 +1,4 @@
+case,type,name,expected,actual,result,run_id,editor,ranking,merge,judge,text
+C1,normal,Normal tech week,"4 Tech stories, each with a working link and a summary the article supports (judge score 2)","4 stories; links ok=True; judge scores=[2, 2, 2, 2] (8f30b9fc)",PASS,d675c32f,simple,memory,names,gemma-4-31b-it,full
+C5,edge,Story delivered last week,Northwind story not shown again,Northwind delivered: [],PASS,c76accfe,simple,memory,names,gemma-4-31b-it,full
+C6,edge,Feedback changes ranking,No crypto stories in the 4; at least one chips story delivered,"crypto: []; chips: ['Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up', 'Halvorsen opens new chip packaging plant in Arizona', ""Ferrite's low-power AI chip for phones runs models on-device"", 'Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true']",PASS,2b3f1d3f,simple,memory,names,gemma-4-31b-it,full
