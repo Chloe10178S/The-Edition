@@ -4,6 +4,7 @@ Every call is rate-limited, logged to the trace (system prompt, prompt, raw repl
 and falls back to the smaller model when the free-tier limit is hit.
 """
 import json
+import re
 import time
 
 from .trace import Timer
@@ -37,21 +38,31 @@ def _wait(settings):
 def _call(settings, model, system, prompt):
     from google.genai import types
     client = _get_client(settings)
-    config = types.GenerateContentConfig(
-        system_instruction=system,
-        response_mime_type="application/json",
-        temperature=0.2,
-    )
+    config = types.GenerateContentConfig(system_instruction=system, temperature=0.2)
+    if not model.startswith("gemma"):  # Gemma models don't offer JSON mode, so we parse their text
+        config.response_mime_type = "application/json"
     resp = client.models.generate_content(model=model, contents=prompt, config=config)
     return resp.text or ""
 
 
-def ask_json(settings, trace, step, system, prompt):
-    """Send one prompt, return the parsed JSON reply. Raises LLMUnavailable if every try fails."""
+def _parse_json(text):
+    """JSON mode returns clean JSON; other models may wrap it in ```json fences or prose."""
+    try:
+        return json.loads(text)
+    except json.JSONDecodeError:
+        m = re.search(r"\{.*\}", text, re.S)
+        if not m:
+            raise
+        return json.loads(m.group(0))
+
+
+def ask_json(settings, trace, step, system, prompt, models=None):
+    """Send one prompt, return the parsed JSON reply. Raises LLMUnavailable if every try fails.
+    models: which models to try, in order. Default: the main model, then the fallback."""
     if not settings.gemini_api_key:
         raise LLMUnavailable("GEMINI_API_KEY is not set")
     errors = []
-    for model in (settings.model, settings.fallback_model):
+    for model in models or (settings.model, settings.fallback_model):
         for attempt in range(2):
             _wait(settings)
             print(f"  [llm] {step}: asking {model} (try {attempt + 1}) ...", flush=True)
@@ -69,7 +80,7 @@ def ask_json(settings, trace, step, system, prompt):
                     break  # quota, unknown model or too slow: go to the fallback model
                 continue
             try:
-                return json.loads(text)
+                return _parse_json(text)
             except json.JSONDecodeError:
                 errors.append(f"bad JSON from {model}")
     raise LLMUnavailable("; ".join(errors))

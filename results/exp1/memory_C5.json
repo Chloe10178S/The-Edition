@@ -1,0 +1,25 @@
+{
+  "seen": {
+    "planted-seen": {
+      "title": "Northwind Robotics' new warehouse robot can sort 2,000 packages an hour",
+      "kind": "news",
+      "topics": [
+        "other"
+      ],
+      "run_id": "seed",
+      "date": "last week"
+    },
+    "oldnw00001": {
+      "title": "Northwind Robotics launches Sorter One warehouse robot",
+      "kind": "news",
+      "topics": [
+        "other"
+      ],
+      "run_id": "seed",
+      "date": "last week"
+    }
+  },
+  "feedback": [],
+  "watched_read": [],
+  "chat_id": null
+}

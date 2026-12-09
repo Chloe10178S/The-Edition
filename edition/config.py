@@ -40,6 +40,9 @@ class Settings:
     gemini_api_key: str = os.getenv("GEMINI_API_KEY", "")
     model: str = os.getenv("GEMINI_MODEL", "gemini-flash-latest")
     fallback_model: str = os.getenv("GEMINI_FALLBACK_MODEL", "gemini-flash-lite-latest")
+    # Grader for eval scores. Empty = same models as the desks. A different model
+    # (e.g. gemma-4-31b-it) avoids a model grading its own writing.
+    judge_model: str = os.getenv("JUDGE_MODEL", "")
     tmdb_api_key: str = os.getenv("TMDB_API_KEY", "")
     telegram_token: str = os.getenv("TELEGRAM_TOKEN", "")
 

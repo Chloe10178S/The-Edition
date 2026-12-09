@@ -119,7 +119,7 @@ def rare_words(articles, max_titles=4):
     """Words that appear in only a few titles this week, like company names (Parsec, Fieldnote).
     Common words such as "funding" or "startup" appear in many titles, so they are left out."""
     counts = Counter(w for a in articles for w in title_words(a["title"]))
-    return {w for w, n in counts.items() if n <= max_titles}
+    return {w for w, n in counts.items() if n <= max_titles and len(w) > 2}
 
 
 def same_story(a, b, merge_mode, rare):

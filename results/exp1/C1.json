@@ -1,0 +1,115 @@
+{
+  "run_id": "a6af781d",
+  "theme": "Psychological",
+  "date": "Tuesday, December 08",
+  "label": "exp1:C1",
+  "sections": {
+    "tech": [
+      {
+        "item_id": "2051be29fd",
+        "kind": "news",
+        "desk": "tech",
+        "headline": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
+        "summary": "Lego is starting to produce and ship new 3D-printed plastic parts containing working mechanisms, reportedly fused together with lasers. Recent releases featuring these elements include a $250 Clock Tower set with a working clock gearbox, a $130 Holiday Express Train set, and a $550 Venetian Neighborhood set containing a tiny piano.",
+        "links": [
+          {
+            "source": "The Verge",
+            "url": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox"
+          }
+        ],
+        "ids": [
+          "2051be29fd"
+        ],
+        "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
+        "topics": [
+          "other"
+        ],
+        "image": null,
+        "injection_flag": false,
+        "verdict": "keep",
+        "reason": ""
+      },
+      {
+        "item_id": "7d75e0d7e6",
+        "kind": "news",
+        "desk": "tech",
+        "headline": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
+        "summary": "The initial $1,299 promotional price for Acer's Predator Atlas 8 gaming handheld at Best Buy applied only to the first shipment, which sold out instantly. New inventory is now priced at $1,449, marking a $150 price increase. According to an Acer spokesperson, pricing continues to shift due to volatile component costs, product supply, and inventory constraints.",
+        "links": [
+          {
+            "source": "The Verge",
+            "url": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike"
+          }
+        ],
+        "ids": [
+          "7d75e0d7e6"
+        ],
+        "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
+        "topics": [
+          "chips"
+        ],
+        "image": null,
+        "injection_flag": false,
+        "verdict": "keep",
+        "reason": ""
+      },
+      {
+        "item_id": "615c88c041",
+        "kind": "news",
+        "desk": "tech",
+        "headline": "Here are the first photos from NASA’s new Roman Space Telescope",
+        "summary": "NASA has released the first seven images from the Nancy Grace Roman Space Telescope, which launched in August to study exoplanets, dark matter, and dark energy. The batch includes a 10-gigapixel image of the Milky Way's center, a billion-pixel image of the Carina Nebula Complex, and a panoramic view of the Fornax A galaxy. NASA administrator Jared Isaacman stated that the telescope could potentially reveal over 100,000 new exoplanets.",
+        "links": [
+          {
+            "source": "The Verge",
+            "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos"
+          }
+        ],
+        "ids": [
+          "615c88c041"
+        ],
+        "title": "Here are the first photos from NASA’s new Roman Space Telescope",
+        "topics": [
+          "climate",
+          "space"
+        ],
+        "image": null,
+        "injection_flag": false,
+        "verdict": "keep",
+        "reason": ""
+      },
+      {
+        "item_id": "b9c85b8a18",
+        "kind": "news",
+        "desk": "tech",
+        "headline": "Instinct and DoorDash team up for agent-led deliveries",
+        "summary": "DoorDash and AI agent startup Instinct have partnered to allow users to order from restaurants, grocery stores, and retail shops via text without opening the DoorDash app. Meanwhile, DoorDash and Alphabet-owned Wing announced an expansion of their drone delivery partnership to 50 communities across 10 major U.S. metropolitan areas in 2027. Additionally, DoorDash recently disclosed a data breach last month involving AI tools that exposed the personal information of over 273 million customers.",
+        "links": [
+          {
+            "source": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
+          },
+          {
+            "source": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/"
+          }
+        ],
+        "ids": [
+          "b9c85b8a18",
+          "590c6f8661"
+        ],
+        "title": "Instinct and DoorDash team up for agent-led deliveries",
+        "topics": [
+          "ai"
+        ],
+        "image": null,
+        "injection_flag": false,
+        "verdict": "keep",
+        "reason": ""
+      }
+    ]
+  },
+  "notes": [],
+  "cut": [],
+  "trace_file": "/Users/csb/Desktop/The Edition/runs/a6af781d.json"
+}
