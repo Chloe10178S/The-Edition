@@ -76,7 +76,7 @@ def ask_json(settings, trace, step, system, prompt, models=None):
             print(f"  [llm] {step}: {'ERROR ' + err[:120] if err else 'ok'} ({t.seconds:.1f}s)", flush=True)
             if err:
                 errors.append(err)
-                if any(k in err for k in ("429", "RESOURCE_EXHAUSTED", "404", "Timeout", "timed out")):
+                if any(k in err for k in ("429", "RESOURCE_EXHAUSTED", "404", "Timeout", "timed out", "DEADLINE_EXCEEDED")):
                     break  # quota, unknown model or too slow: go to the fallback model
                 continue
             try:

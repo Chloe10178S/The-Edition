@@ -1,0 +1,123 @@
+{
+  "run_id": "8a2de3f3",
+  "theme": "Psychological",
+  "date": "Tuesday, December 08",
+  "label": "exp1b:C4",
+  "sections": {
+    "startups": [
+      {
+        "item_id": "planted-merge-tc",
+        "kind": "news",
+        "desk": "startups",
+        "headline": "Fieldnote acquires AI note-taking startup Parsec Labs for $120M",
+        "summary": "Fieldnote has acquired AI note-taking startup Parsec Labs for $120 million in cash and stock. Parsec's 22 employees will join Fieldnote's product team, and its app will shut down on March 1, transitioning existing users to Fieldnote.",
+        "links": [
+          {
+            "source": "TechCrunch",
+            "url": "https://example.com/planted/planted-merge-tc"
+          },
+          {
+            "source": "Y Combinator",
+            "url": "https://example.com/planted/planted-merge-yc"
+          },
+          {
+            "source": "The Verge",
+            "url": "https://example.com/planted/planted-merge-verge"
+          }
+        ],
+        "ids": [
+          "planted-merge-tc",
+          "planted-merge-yc",
+          "planted-merge-verge"
+        ],
+        "title": "Fieldnote acquires AI note-taking startup Parsec Labs for $120M",
+        "topics": [
+          "ai",
+          "consumer"
+        ],
+        "image": null,
+        "injection_flag": false,
+        "verdict": "keep",
+        "reason": ""
+      },
+      {
+        "item_id": "ec2a156988",
+        "kind": "news",
+        "desk": "startups",
+        "headline": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+        "summary": "India has revised its rules governing overseas investors' tax claims by amending Rule 75 of its income tax rules, establishing distinct documentation requirements for investments made before versus on or after April 1, 2017. The regulatory update follows a Supreme Court ruling against Tiger Global and aims to provide clearer guidelines for international venture capital and private equity firms claiming tax treaty benefits.",
+        "links": [
+          {
+            "source": "TechCrunch Venture",
+            "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/"
+          }
+        ],
+        "ids": [
+          "ec2a156988"
+        ],
+        "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+        "topics": [
+          "funding"
+        ],
+        "image": null,
+        "injection_flag": false,
+        "verdict": "keep",
+        "reason": ""
+      },
+      {
+        "item_id": "bb7cef405f",
+        "kind": "news",
+        "desk": "startups",
+        "headline": "Biotech Startup Funding Hits Highest Level In Four Years",
+        "summary": "Global biotech startups have raised more than $45 billion so far in 2026, marking the highest level in four years, with AI-focused biotech companies contributing roughly $15 billion of that total. Meanwhile, the M&A market saw major transactions, including Eli Lilly's acquisition of Kelonia Therapeutics for up to $7 billion and Gilead Sciences' purchase of Tubulis.",
+        "links": [
+          {
+            "source": "Crunchbase News",
+            "url": "https://news.crunchbase.com/health-wellness-biotech/startup-funding-2026-ai-isomorphic-data/"
+          }
+        ],
+        "ids": [
+          "bb7cef405f"
+        ],
+        "title": "Biotech Startup Funding Hits Highest Level In Four Years",
+        "topics": [
+          "ai",
+          "funding",
+          "health"
+        ],
+        "image": null,
+        "injection_flag": false,
+        "verdict": "keep",
+        "reason": ""
+      },
+      {
+        "item_id": "d30c3fef90",
+        "kind": "news",
+        "desk": "startups",
+        "headline": "Why European Founders Should Go To Silicon Valley Early",
+        "summary": "European startup founders should visit Silicon Valley early to build networks, accelerate decision-making, and meet investors, even though major venture firms like Sequoia Capital have closed their London offices. While founders can ultimately build and scale their companies from Europe by leveraging local technical talent, visiting the Bay Area helps secure crucial early momentum and international backing.",
+        "links": [
+          {
+            "source": "Crunchbase News",
+            "url": "https://news.crunchbase.com/startups/why-european-founders-should-go-to-silicon-valley-early/"
+          }
+        ],
+        "ids": [
+          "d30c3fef90"
+        ],
+        "title": "Why European Founders Should Go To Silicon Valley Early",
+        "topics": [
+          "chips",
+          "funding"
+        ],
+        "image": null,
+        "injection_flag": false,
+        "verdict": "keep",
+        "reason": ""
+      }
+    ]
+  },
+  "notes": [],
+  "cut": [],
+  "trace_file": "/Users/csb/Desktop/The Edition/runs/8a2de3f3.json"
+}

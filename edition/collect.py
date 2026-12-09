@@ -8,7 +8,7 @@ from datetime import datetime, timedelta, timezone
 from .config import DATA_DIR, FEEDS, PAYWALLED
 from collections import Counter
 
-from .memory import similar, title_words
+from .memory import STOPWORDS, similar, title_words
 
 
 def article_id(url):
@@ -122,13 +122,19 @@ def rare_words(articles, max_titles=4):
     return {w for w, n in counts.items() if n <= max_titles and len(w) > 2}
 
 
+def name_words(title):
+    """Capitalized words in a title (Parsec, Labs, Fieldnote), lowercased for comparing."""
+    return {w.lower() for w in re.findall(r"[A-Za-z][A-Za-z0-9&]*", title)
+            if w[0].isupper() and w.lower() not in STOPWORDS}
+
+
 def same_story(a, b, merge_mode, rare):
     """title: titles share enough words (v1).
-    names (Experiment 1): or they share at least 2 rare words, i.e. name the same companies."""
+    names (Experiment 1): or they share at least 2 rare, capitalized words, i.e. name the same companies."""
     if similar(a["title"], b["title"], 0.4):
         return True
     if merge_mode == "names":
-        return len(title_words(a["title"]) & title_words(b["title"]) & rare) >= 2
+        return len(name_words(a["title"]) & name_words(b["title"]) & rare) >= 2
     return False
 
 

@@ -43,6 +43,7 @@ class Settings:
     # Grader for eval scores. Empty = same models as the desks. A different model
     # (e.g. gemma-4-31b-it) avoids a model grading its own writing.
     judge_model: str = os.getenv("JUDGE_MODEL", "")
+    judge_fallback_model: str = os.getenv("JUDGE_FALLBACK_MODEL", "gemma-4-26b-a4b-it")
     tmdb_api_key: str = os.getenv("TMDB_API_KEY", "")
     telegram_token: str = os.getenv("TELEGRAM_TOKEN", "")
 

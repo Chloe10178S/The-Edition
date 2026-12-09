@@ -36,7 +36,7 @@ def judge(story, bench_by_id, settings, trace):
     try:
         r = ask_json(settings, trace, "judge", JUDGE_SYSTEM,
                      f"SUMMARY: {story['summary']}\n<source>\n{src[:8000]}\n</source>",
-                     models=(settings.judge_model,) if settings.judge_model else None)
+                     models=(settings.judge_model, settings.judge_fallback_model) if settings.judge_model else None)
         return int(r.get("score", 0)), r.get("reason", "")
     except LLMUnavailable as e:
         return None, str(e)
