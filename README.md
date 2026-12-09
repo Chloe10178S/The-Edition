@@ -36,6 +36,9 @@ Every step is written to runs/<run_id>.json and data/trace_log.csv
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
+# PDF publishing (WeasyPrint) needs Pango. On Apple Silicon Macs:
+brew install pango
+echo 'export DYLD_FALLBACK_LIBRARY_PATH=/opt/homebrew/lib' >> .venv/bin/activate
 cp .env.example .env        # then fill in the keys
 ```
 

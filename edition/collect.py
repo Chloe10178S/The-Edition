@@ -6,7 +6,9 @@ import re
 from datetime import datetime, timedelta, timezone
 
 from .config import DATA_DIR, FEEDS, PAYWALLED
-from .memory import similar
+from collections import Counter
+
+from .memory import similar, title_words
 
 
 def article_id(url):
@@ -113,13 +115,31 @@ def is_promo(a):
     return any(w in text for w in PROMO_WORDS)
 
 
-def cluster(articles):
-    """Group articles whose titles overlap enough. One cluster = one story."""
+def rare_words(articles, max_titles=4):
+    """Words that appear in only a few titles this week, like company names (Parsec, Fieldnote).
+    Common words such as "funding" or "startup" appear in many titles, so they are left out."""
+    counts = Counter(w for a in articles for w in title_words(a["title"]))
+    return {w for w, n in counts.items() if n <= max_titles}
+
+
+def same_story(a, b, merge_mode, rare):
+    """title: titles share enough words (v1).
+    names (Experiment 1): or they share at least 2 rare words, i.e. name the same companies."""
+    if similar(a["title"], b["title"], 0.4):
+        return True
+    if merge_mode == "names":
+        return len(title_words(a["title"]) & title_words(b["title"]) & rare) >= 2
+    return False
+
+
+def cluster(articles, merge_mode="title"):
+    """Group articles about the same story. One cluster = one story."""
     clusters = []
     kept = [a for a in articles if not is_promo(a)]
+    rare = rare_words(kept)
     for a in sorted(kept, key=lambda a: a["published"], reverse=True):
         for c in clusters:
-            if c["desk"] == a["desk"] and any(similar(a["title"], s["title"], 0.4) for s in c["sources"]):
+            if c["desk"] == a["desk"] and any(same_story(a, s, merge_mode, rare) for s in c["sources"]):
                 c["sources"].append(a)
                 break
         else:

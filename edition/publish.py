@@ -31,8 +31,17 @@ def page_data(edition):
     }
 
 
+def short(text, limit):
+    """Fit a summary in its box: keep whole sentences up to `limit` characters."""
+    if len(text) <= limit:
+        return text
+    cut = text[:limit].rfind(". ")
+    return text[:cut + 1] if cut > 0 else text[:limit].rsplit(" ", 1)[0] + "…"
+
+
 def to_html(edition):
     env = jinja2.Environment(loader=jinja2.FileSystemLoader(ROOT / "templates"), autoescape=True)
+    env.filters["short"] = short
     return env.get_template("edition.html").render(ed=page_data(edition))
 
 

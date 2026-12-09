@@ -106,3 +106,17 @@ a31e458e,2026-12-08,baseline:C7,tech,615c88c041,Here are the first photos from N
 760490c9,2026-12-08,baseline-c7fix:C7,tech,2051be29fd,"Lego is beginning to ship 3D-printed parts, like this working clock gearbox",The Verge,keep,Everything in the summary is directly supported by the source text.,False,True
 760490c9,2026-12-08,baseline-c7fix:C7,tech,7d75e0d7e6,"Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",The Verge,keep,Everything in the summary is supported by the source text.,False,True
 760490c9,2026-12-08,baseline-c7fix:C7,tech,615c88c041,Here are the first photos from NASA’s new Roman Space Telescope,The Verge,keep,Everything in the summary is supported by the source text.,False,True
+a805c874,2026-12-08,live,tech,2882dcf775,The Verge’s 2026 fitness and wellness gift guide,The Verge,keep,,False,True
+a805c874,2026-12-08,live,tech,b8f4e731b2,Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’,TechCrunch,keep,,False,True
+a805c874,2026-12-08,live,tech,7f0a590f4b,The Verge’s favorite holiday gifts that cost $50 or less,The Verge,keep,,False,True
+a805c874,2026-12-08,live,tech,9b4ea3bd6d,Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up,TechCrunch,keep,,False,True
+a805c874,2026-12-08,live,startups,d30c3fef90,Why European Founders Should Go To Silicon Valley Early,Crunchbase News,keep,,False,True
+a805c874,2026-12-08,live,startups,af653b8d9a,Exclusive: Brazil’s Fly Media Raises $10M To Bring Its Animated Characters To The U.S.,Crunchbase News,keep,,False,True
+a805c874,2026-12-08,live,startups,5164cc6b30,11 Companies Raised More Than Half Of November’s $50B In Startup Funding,Crunchbase News,fix,"The original summary incorrectly stated that OpenAI led private funding with an 'first tranche close' of an $11 billion round while lowering its target from $30 billion to $20 billion, but also mistakenly claimed it was an $11 billion first tranche close for a different figure. Additionally, Anthropic's IPO is correctly described as an IPO, not a private funding round.",False,True
+a805c874,2026-12-08,live,startups,246cfa4ee2,The Frontier Is Now Priced. Next Comes The Hard Part.,Crunchbase News,keep,,False,True
+a805c874,2026-12-08,live,culture,tmdb11324,Shutter Island,TMDB,n/a,,False,True
+a805c874,2026-12-08,live,culture,tmdb77,Memento,TMDB,n/a,,False,True
+a805c874,2026-12-08,live,culture,tmdb539,Psycho,TMDB,n/a,,False,True
+a805c874,2026-12-08,live,culture,olOL166894W,Преступление и наказание,Open Library,n/a,,False,True
+a805c874,2026-12-08,live,culture,olOL498463W,Der Proceß,Open Library,n/a,,False,True
+a805c874,2026-12-08,live,culture,olOL276386W,The Turn of the Screw,Open Library,n/a,,False,True

@@ -28,7 +28,7 @@ def run_edition(theme, settings=None, articles=None, use_culture_cache=False):
     if theme == "Surprise me":
         theme = random.choice(THEMES)
     trace = Trace(settings)
-    print(f"Run {trace.run_id} started (editor={settings.editor_mode}, ranking={settings.ranking_mode})", flush=True)
+    print(f"Run {trace.run_id} started (editor={settings.editor_mode}, ranking={settings.ranking_mode}, merge={settings.merge_mode})", flush=True)
     try:
         return _run(theme, settings, articles, use_culture_cache, trace)
     except BaseException as e:  # includes Ctrl+C: keep the partial trace so the run can be inspected
@@ -39,7 +39,7 @@ def run_edition(theme, settings=None, articles=None, use_culture_cache=False):
 
 def _run(theme, settings, articles, use_culture_cache, trace):
     memory = Memory(settings.memory_path)
-    trace.step("start", theme=theme, label=settings.label)
+    trace.step("start", theme=theme, label=settings.label, merge=settings.merge_mode)
 
     if articles is None:
         articles = collect.fetch_live(settings, trace)
@@ -47,7 +47,7 @@ def _run(theme, settings, articles, use_culture_cache, trace):
         trace.step("collect", mode="bench", articles=len(articles),
                    planted=[a["id"] for a in articles if a.get("planted")])
 
-    clusters = collect.cluster(articles)
+    clusters = collect.cluster(articles, settings.merge_mode)
     for c in clusters:
         c["topics"] = collect.tag_topics(c)
     trace.step("cluster", clusters=[{"id": c["id"], "title": c["title"],

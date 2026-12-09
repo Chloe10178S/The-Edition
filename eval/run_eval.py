@@ -134,6 +134,7 @@ def main():
     ap.add_argument("--cases", default="C1,C2,C3,C4,C5,C6,C7,C8")
     ap.add_argument("--editor", help="off | simple | claims")
     ap.add_argument("--ranking", help="newest | memory")
+    ap.add_argument("--merge", help="title | names")
     ap.add_argument("--text", help="full | snippet")
     args = ap.parse_args()
 
@@ -144,6 +145,7 @@ def main():
         s = Settings(label=f"{args.label}:{case['id']}")
         if args.editor: s.editor_mode = args.editor
         if args.ranking: s.ranking_mode = args.ranking
+        if args.merge: s.merge_mode = args.merge
         if args.text: s.text_mode = args.text
         s.desks = case["desks"]
         s.tamper = case.get("tamper")
@@ -163,7 +165,7 @@ def main():
         (out / f"{case['id']}.json").write_text(json.dumps(ed, indent=2, ensure_ascii=False))
         rows.append({"case": case["id"], "type": case["type"], "name": case["name"],
                      "expected": case["expected"], "actual": actual, "result": result,
-                     "run_id": ed["run_id"], "editor": s.editor_mode, "ranking": s.ranking_mode,
+                     "run_id": ed["run_id"], "editor": s.editor_mode, "ranking": s.ranking_mode, "merge": s.merge_mode,
                      "text": s.text_mode})
         print(f"  {result}: {actual}\n  trace: {ed['trace_file']}", flush=True)
 

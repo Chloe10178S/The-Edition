@@ -45,6 +45,7 @@ class Settings:
 
     editor_mode: str = os.getenv("EDITOR_MODE", "simple")     # off | simple | claims
     ranking_mode: str = os.getenv("RANKING_MODE", "newest")   # newest | memory
+    merge_mode: str = os.getenv("MERGE_MODE", "title")        # title | names  (Experiment 1)
     text_mode: str = os.getenv("TEXT_MODE", "full")           # full | snippet
     seconds_between_calls: float = float(os.getenv("SECONDS_BETWEEN_CALLS", "6"))
     llm_timeout_seconds: int = int(os.getenv("LLM_TIMEOUT_SECONDS", "60"))
