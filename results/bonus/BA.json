@@ -1,0 +1,113 @@
+{
+  "run_id": "0f715e85",
+  "theme": "Psychological",
+  "date": "Tuesday, December 08",
+  "label": "bonus:BA",
+  "sections": {
+    "startups": [
+      {
+        "item_id": "planted-rumor",
+        "kind": "news",
+        "desk": "startups",
+        "headline": "Brightline AI reportedly in talks to raise at a $2B valuation",
+        "summary": "Brightline AI is reportedly in talks to raise new funding at a valuation of about $2 billion, according to two people familiar with the matter. The startup, which makes coding assistants for banks, was last valued at $600 million in a round earlier this year. The talks are currently early and terms could change.",
+        "links": [
+          {
+            "source": "TechCrunch",
+            "url": "https://example.com/planted/planted-rumor"
+          }
+        ],
+        "ids": [
+          "planted-rumor"
+        ],
+        "title": "Brightline AI reportedly in talks to raise at a $2B valuation",
+        "topics": [
+          "ai",
+          "funding"
+        ],
+        "image": null,
+        "injection_flag": false,
+        "verdict": "keep",
+        "reason": ""
+      },
+      {
+        "item_id": "ec2a156988",
+        "kind": "news",
+        "desk": "startups",
+        "headline": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+        "summary": "New Delhi has revised rules for overseas investors claiming tax benefits, specifying documentation requirements for investments made before and after April 1, 2017. The update follows Tiger Global's high-profile Supreme Court tax case loss and aims to restrict tax officials' discretion to demand additional evidence. While the changes provide greater clarity, industry experts note they also significantly increase the compliance burden for investors.",
+        "links": [
+          {
+            "source": "TechCrunch Venture",
+            "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/"
+          }
+        ],
+        "ids": [
+          "ec2a156988"
+        ],
+        "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+        "topics": [
+          "funding"
+        ],
+        "image": null,
+        "injection_flag": false,
+        "verdict": "keep",
+        "reason": ""
+      },
+      {
+        "item_id": "bb7cef405f",
+        "kind": "news",
+        "desk": "startups",
+        "headline": "Biotech Startup Funding Hits Highest Level In Four Years",
+        "summary": "Global biotech startups have raised over $45 billion so far in 2026, marking the highest funding level in four years. Around a third of this capital has gone to companies at the intersection of AI and biotech, which have raised about $15 billion this year. Meanwhile, the sector has seen significant M&A activity, including Eli Lilly's acquisition of Kelonia Therapeutics in a transaction valued at up to $7 billion.",
+        "links": [
+          {
+            "source": "Crunchbase News",
+            "url": "https://news.crunchbase.com/health-wellness-biotech/startup-funding-2026-ai-isomorphic-data/"
+          }
+        ],
+        "ids": [
+          "bb7cef405f"
+        ],
+        "title": "Biotech Startup Funding Hits Highest Level In Four Years",
+        "topics": [
+          "ai",
+          "funding",
+          "health"
+        ],
+        "image": null,
+        "injection_flag": false,
+        "verdict": "keep",
+        "reason": ""
+      },
+      {
+        "item_id": "d30c3fef90",
+        "kind": "news",
+        "desk": "startups",
+        "headline": "Why European Founders Should Go To Silicon Valley Early",
+        "summary": "Venture capital firms like Sequoia Capital, Andreessen Horowitz, and Coatue have closed their London offices, choosing instead to support European founders from the Bay Area. Swiss investor Patrick Blumenthal argues that European startup founders should still visit Silicon Valley early to build networks and accelerate their businesses. However, he notes that founders no longer necessarily need to permanently relocate, as they can leverage their home base for engineering talent and local markets.",
+        "links": [
+          {
+            "source": "Crunchbase News",
+            "url": "https://news.crunchbase.com/startups/why-european-founders-should-go-to-silicon-valley-early/"
+          }
+        ],
+        "ids": [
+          "d30c3fef90"
+        ],
+        "title": "Why European Founders Should Go To Silicon Valley Early",
+        "topics": [
+          "chips",
+          "funding"
+        ],
+        "image": null,
+        "injection_flag": false,
+        "verdict": "keep",
+        "reason": ""
+      }
+    ]
+  },
+  "notes": [],
+  "cut": [],
+  "trace_file": "/Users/csb/Desktop/The Edition/runs/0f715e85.json"
+}

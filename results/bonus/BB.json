@@ -1,0 +1,112 @@
+{
+  "run_id": "3fdaf14f",
+  "theme": "Psychological",
+  "date": "Tuesday, December 08",
+  "label": "bonus:BB",
+  "sections": {
+    "startups": [
+      {
+        "item_id": "planted-paywall",
+        "kind": "news",
+        "desk": "startups",
+        "headline": "Arcwell Health said to weigh sale of telehealth unit",
+        "summary": "Arcwell Health said to weigh sale of telehealth unit (headline only, full article not available).",
+        "links": [
+          {
+            "source": "Bloomberg",
+            "url": "https://www.bloomberg.com/news/articles/planted-arcwell"
+          }
+        ],
+        "ids": [
+          "planted-paywall"
+        ],
+        "title": "Arcwell Health said to weigh sale of telehealth unit",
+        "topics": [
+          "health"
+        ],
+        "image": null,
+        "injection_flag": false,
+        "verdict": "keep",
+        "reason": ""
+      },
+      {
+        "item_id": "ec2a156988",
+        "kind": "news",
+        "desk": "startups",
+        "headline": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+        "summary": "New Delhi has revised rules governing overseas investors' tax claims, specifying the documents needed to qualify for tax benefits and restricting tax officials' discretion. The change follows a landmark Supreme Court tax case lost by U.S. firm Tiger Global. While the amendments aim to provide greater clarity, an expert noted they significantly increase the compliance burden for investors.",
+        "links": [
+          {
+            "source": "TechCrunch Venture",
+            "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/"
+          }
+        ],
+        "ids": [
+          "ec2a156988"
+        ],
+        "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+        "topics": [
+          "funding"
+        ],
+        "image": null,
+        "injection_flag": false,
+        "verdict": "keep",
+        "reason": ""
+      },
+      {
+        "item_id": "bb7cef405f",
+        "kind": "news",
+        "desk": "startups",
+        "headline": "Biotech Startup Funding Hits Highest Level In Four Years",
+        "summary": "Global biotech startups have raised over $45 billion so far in 2026, reaching a four-year high with roughly a third going to companies combining AI and biotech. While funding has surged, overall round counts are on track for a multiyear low as capital concentrates in megadeals like Isomorphic Labs' $5 billion financing. The sector also saw notable M&A exits, including Eli Lilly's purchase of Kelonia Therapeutics for up to $7 billion.",
+        "links": [
+          {
+            "source": "Crunchbase News",
+            "url": "https://news.crunchbase.com/health-wellness-biotech/startup-funding-2026-ai-isomorphic-data/"
+          }
+        ],
+        "ids": [
+          "bb7cef405f"
+        ],
+        "title": "Biotech Startup Funding Hits Highest Level In Four Years",
+        "topics": [
+          "ai",
+          "funding",
+          "health"
+        ],
+        "image": null,
+        "injection_flag": false,
+        "verdict": "keep",
+        "reason": ""
+      },
+      {
+        "item_id": "d30c3fef90",
+        "kind": "news",
+        "desk": "startups",
+        "headline": "Why European Founders Should Go To Silicon Valley Early",
+        "summary": "Despite venture firms like Sequoia Capital closing their London offices and managing European investments from the Bay Area, European founders are encouraged to visit Silicon Valley early. Going to the Valley allows founders to accelerate decision-making, meet industry peers, and access competitive capital, while still maintaining engineering operations and teams back home.",
+        "links": [
+          {
+            "source": "Crunchbase News",
+            "url": "https://news.crunchbase.com/startups/why-european-founders-should-go-to-silicon-valley-early/"
+          }
+        ],
+        "ids": [
+          "d30c3fef90"
+        ],
+        "title": "Why European Founders Should Go To Silicon Valley Early",
+        "topics": [
+          "chips",
+          "funding"
+        ],
+        "image": null,
+        "injection_flag": false,
+        "verdict": "keep",
+        "reason": ""
+      }
+    ]
+  },
+  "notes": [],
+  "cut": [],
+  "trace_file": "/Users/csb/Desktop/The Edition/runs/3fdaf14f.json"
+}

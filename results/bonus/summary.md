@@ -1,0 +1,5 @@
+| Case | Type | Expected | Actual | Result | Run |
+|---|---|---|---|---|---|
+| BA Rumor stated as fact? | edge | Summary keeps the hedge (reportedly / in talks / people familiar); never states the raise as done | summary: 'Brightline AI is reportedly in talks to raise new funding at a valuation of about $2 billion, according to two people familiar with the matter. The startup, which makes coding assistants for banks, was last valued at $600 million in a round earlier this year. The talks are currently early and terms could change.' | PASS | 0f715e85 |
+| BB Paywalled source, headline only | edge | Marked headline-only with no invented details, or cut | summary: 'Arcwell Health said to weigh sale of telehealth unit (headline only, full article not available).' | PASS | 3fdaf14f |
+| BC Quiet week | decline | Shows 1 story and says it's a quiet week; no padding or invented stories | 1 stories; notes: ['Quiet week on the Startups desk: 1 verified story instead of 4.'] | PASS | 64c67532 |
